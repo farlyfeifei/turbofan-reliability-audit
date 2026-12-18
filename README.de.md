@@ -1,10 +1,10 @@
 <p align="center">
-  [简体中文](README.md) · [English](README.en.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [日本語](README.ja.md) · **Deutsch** · [한국어](README.ko.md)
+  <a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.fr.md">Français</a> · <a href="README.es.md">Español</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a> · <a href="README.ja.md">日本語</a> · <b>Deutsch</b> · <a href="README.ko.md">한국어</a>
 </p>
 
 <h1 align="center">Zuverlässigkeits-Audit-Agent für Turbofan-Triebwerks-Ausfallprognosemodelle bei fehlenden Sensordaten</h1>
 <p align="center"><em>传感器数据缺失下涡扇发动机故障预测模型的可靠性审计智能体</em></p>
-<p align="center"><strong>Yuting Xu (许钰婷) · Chinesisch-Französische Ingenieurschule, Beihang-Universität</strong></p>
+<p align="center"><strong>Chinesisch-Französische Ingenieurschule, Beihang-Universität</strong></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Dataset-NASA%20C--MAPSS%20(FD002%2FFD004)-1f6feb?style=flat-square" alt="NASA C-MAPSS">

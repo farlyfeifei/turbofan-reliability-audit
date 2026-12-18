@@ -1,10 +1,10 @@
 <p align="center">
-  **简体中文** · [English](README.en.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [한국어](README.ko.md)
+  <b>简体中文</b> · <a href="README.en.md">English</a> · <a href="README.fr.md">Français</a> · <a href="README.es.md">Español</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a> · <a href="README.ja.md">日本語</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ko.md">한국어</a>
 </p>
 
 <h1 align="center">传感器数据缺失下涡扇发动机故障预测模型的可靠性审计智能体</h1>
 <p align="center"><em>Reliability Auditing Agent for Turbofan Engine Failure Prediction Models Under Missing Sensor Data</em></p>
-<p align="center"><strong>许钰婷 · 北京航空航天大学 中法航空学院</strong></p>
+<p align="center"><strong>北京航空航天大学 中法航空学院</strong></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Dataset-NASA%20C--MAPSS%20(FD002%2FFD004)-1f6feb?style=flat-square" alt="NASA C-MAPSS">
