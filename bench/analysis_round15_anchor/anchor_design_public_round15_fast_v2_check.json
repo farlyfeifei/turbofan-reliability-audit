@@ -1,0 +1,450 @@
+{
+ "note": "Round-15 PUBLIC-ONLY anchor-arrangement design calculation, vectorised (new file v2; fixes a numpy bool inversion error in v1 which crashed before output; same model and definitions as\nanchor_design_public_round15.py, which was too slow in pure Python and was stopped before output).\nReads only public/ files. Planning model Y ~ independent Bernoulli(public prob_full).\nPer anchor choice (a2, a4) and size measure (Q5, Q4): planning P(all 18 scenarios correct definite), and per dataset\nP(drop_s11 correct) and P(all 9 correct); also conditional on both anchors returning 0.\nStructure: engines grouped by scenario-membership signature; 'exclusive' engines (only in drop_s11) enter only through\ncounts; 'special' engines enumerated exactly. Vectorised over all n-subsets of the drop_s11 frame.",
+ "mode": "check",
+ "results": {
+  "Q5|62|67": {
+   "FD002": {
+    "P_s11": 0.9915504440739598,
+    "P_all": 0.6913069478769192,
+    "P_anchors0": 0.32649713129426267,
+    "P_all_anchors0": 0.32373837552370005,
+    "patterns": [
+     {
+      "anchor_outcomes": {
+       "FD002": 0,
+       "FD004": 0
+      },
+      "p": 0.32649713129426267,
+      "n": 4,
+      "frame_M": 20,
+      "k_prev": 0,
+      "targets": [
+       "FD002",
+       "FD004"
+      ],
+      "rejection_region_f": [
+       3,
+       4
+      ],
+      "max_p_by_f": [
+       1.0,
+       0.7825312979249831,
+       0.3194473696102542,
+       0.049943155267706665,
+       0.001971000527578913
+      ]
+     },
+     {
+      "anchor_outcomes": {
+       "FD002": 0,
+       "FD004": 1
+      },
+      "p": 0.31174450911935586,
+      "n": 4,
+      "frame_M": 20,
+      "k_prev": 0,
+      "targets": [
+       "FD002",
+       "FD004"
+      ],
+      "rejection_region_f": [
+       3,
+       4
+      ],
+      "max_p_by_f": [
+       1.0,
+       0.7825312979249831,
+       0.3194473696102542,
+       0.049943155267706665,
+       0.001971000527578913
+      ]
+     },
+     {
+      "anchor_outcomes": {
+       "FD002": 1,
+       "FD004": 0
+      },
+      "p": 0.18506010756384933,
+      "n": 4,
+      "frame_M": 20,
+      "k_prev": 1,
+      "targets": [
+       "FD002",
+       "FD004"
+      ],
+      "rejection_region_f": [
+       3,
+       4
+      ],
+      "max_p_by_f": [
+       1.0,
+       0.6899145122620374,
+       0.2116456838732352,
+       0.021159862423630015,
+       0.0003942001055157826
+      ]
+     },
+     {
+      "anchor_outcomes": {
+       "FD002": 1,
+       "FD004": 1
+      },
+      "p": 0.17669825202253214,
+      "n": 4,
+      "frame_M": 20,
+      "k_prev": 1,
+      "targets": [
+       "FD002",
+       "FD004"
+      ],
+      "rejection_region_f": [
+       3,
+       4
+      ],
+      "max_p_by_f": [
+       1.0,
+       0.6899145122620374,
+       0.2116456838732352,
+       0.021159862423630015,
+       0.0003942001055157826
+      ]
+     }
+    ],
+    "P_all_given_anchors0": 0.9915504440739596
+   },
+   "FD004": {
+    "P_s11": 0.9913081842197001,
+    "P_all": 0.554808966624882,
+    "P_anchors0": 0.32649713129426267,
+    "P_all_anchors0": 0.3236592783762565,
+    "patterns": [
+     {
+      "anchor_outcomes": {
+       "FD002": 0,
+       "FD004": 0
+      },
+      "p": 0.32649713129426267,
+      "n": 4,
+      "frame_M": 19,
+      "k_prev": 0,
+      "targets": [
+       "FD002",
+       "FD004"
+      ],
+      "rejection_region_f": [
+       3,
+       4
+      ],
+      "max_p_by_f": [
+       1.0,
+       0.808708768928881,
+       0.3398656458056236,
+       0.04957602615558724,
+       0.0013681805087581347
+      ]
+     },
+     {
+      "anchor_outcomes": {
+       "FD002": 0,
+       "FD004": 1
+      },
+      "p": 0.31174450911935586,
+      "n": 4,
+      "frame_M": 19,
+      "k_prev": 1,
+      "targets": [
+       "FD002",
+       "FD004"
+      ],
+      "rejection_region_f": [
+       3,
+       4
+      ],
+      "max_p_by_f": [
+       1.0,
+       0.6914979881480666,
+       0.19472083598060544,
+       0.01342014192046541,
+       0.0
+      ]
+     },
+     {
+      "anchor_outcomes": {
+       "FD002": 1,
+       "FD004": 0
+      },
+      "p": 0.18506010756384933,
+      "n": 4,
+      "frame_M": 19,
+      "k_prev": 0,
+      "targets": [
+       "FD002",
+       "FD004"
+      ],
+      "rejection_region_f": [
+       3,
+       4
+      ],
+      "max_p_by_f": [
+       1.0,
+       0.808708768928881,
+       0.3398656458056236,
+       0.04957602615558724,
+       0.0013681805087581347
+      ]
+     },
+     {
+      "anchor_outcomes": {
+       "FD002": 1,
+       "FD004": 1
+      },
+      "p": 0.17669825202253214,
+      "n": 4,
+      "frame_M": 19,
+      "k_prev": 1,
+      "targets": [
+       "FD002",
+       "FD004"
+      ],
+      "rejection_region_f": [
+       3,
+       4
+      ],
+      "max_p_by_f": [
+       1.0,
+       0.6914979881480666,
+       0.19472083598060544,
+       0.01342014192046541,
+       0.0
+      ]
+     }
+    ],
+    "P_all_given_anchors0": 0.9913081842197
+   },
+   "joint_P_all18": 0.38354329337219467,
+   "joint_P_all18_given_anchors0": 0.9829320702771942
+  },
+  "Q4|62|67": {
+   "FD002": {
+    "P_s11": 0.9854590171753217,
+    "P_all": 0.7025701288947479,
+    "P_anchors0": 0.32649713129426267,
+    "P_all_anchors0": 0.3217495421158061,
+    "patterns": [
+     {
+      "anchor_outcomes": {
+       "FD002": 0,
+       "FD004": 0
+      },
+      "p": 0.32649713129426267,
+      "n": 4,
+      "frame_M": 20,
+      "k_prev": 0,
+      "targets": [
+       "FD002",
+       "FD004"
+      ],
+      "rejection_region_f": [
+       3,
+       4
+      ],
+      "max_p_by_f": [
+       1.0,
+       0.7803407955123199,
+       0.31736565683286194,
+       0.04952280073301119,
+       0.0019559059277730988
+      ]
+     },
+     {
+      "anchor_outcomes": {
+       "FD002": 0,
+       "FD004": 1
+      },
+      "p": 0.31174450911935586,
+      "n": 4,
+      "frame_M": 20,
+      "k_prev": 0,
+      "targets": [
+       "FD002",
+       "FD004"
+      ],
+      "rejection_region_f": [
+       3,
+       4
+      ],
+      "max_p_by_f": [
+       1.0,
+       0.7803407955123199,
+       0.31736565683286194,
+       0.04952280073301119,
+       0.0019559059277730988
+      ]
+     },
+     {
+      "anchor_outcomes": {
+       "FD002": 1,
+       "FD004": 0
+      },
+      "p": 0.18506010756384933,
+      "n": 4,
+      "frame_M": 20,
+      "k_prev": 1,
+      "targets": [
+       "FD002",
+       "FD004"
+      ],
+      "rejection_region_f": [
+       3,
+       4
+      ],
+      "max_p_by_f": [
+       1.0,
+       0.6877457677764283,
+       0.21022851439292164,
+       0.020982663849868338,
+       0.00039118118555461973
+      ]
+     },
+     {
+      "anchor_outcomes": {
+       "FD002": 1,
+       "FD004": 1
+      },
+      "p": 0.17669825202253214,
+      "n": 4,
+      "frame_M": 20,
+      "k_prev": 1,
+      "targets": [
+       "FD002",
+       "FD004"
+      ],
+      "rejection_region_f": [
+       3,
+       4
+      ],
+      "max_p_by_f": [
+       1.0,
+       0.6877457677764283,
+       0.21022851439292164,
+       0.020982663849868338,
+       0.00039118118555461973
+      ]
+     }
+    ],
+    "P_all_given_anchors0": 0.9854590171753218
+   },
+   "FD004": {
+    "P_s11": 0.9881097190463923,
+    "P_all": 0.5668519505936246,
+    "P_anchors0": 0.32649713129426267,
+    "P_all_anchors0": 0.32261498867262695,
+    "patterns": [
+     {
+      "anchor_outcomes": {
+       "FD002": 0,
+       "FD004": 0
+      },
+      "p": 0.32649713129426267,
+      "n": 4,
+      "frame_M": 19,
+      "k_prev": 0,
+      "targets": [
+       "FD002",
+       "FD004"
+      ],
+      "rejection_region_f": [
+       3,
+       4
+      ],
+      "max_p_by_f": [
+       1.0,
+       0.8058589160836807,
+       0.3372911042115001,
+       0.04921328093612105,
+       0.0013665050007874643
+      ]
+     },
+     {
+      "anchor_outcomes": {
+       "FD002": 0,
+       "FD004": 1
+      },
+      "p": 0.31174450911935586,
+      "n": 4,
+      "frame_M": 19,
+      "k_prev": 1,
+      "targets": [
+       "FD002",
+       "FD004"
+      ],
+      "rejection_region_f": [
+       3,
+       4
+      ],
+      "max_p_by_f": [
+       1.0,
+       0.6887169631156355,
+       0.19325219257381057,
+       0.013328198984620862,
+       0.0
+      ]
+     },
+     {
+      "anchor_outcomes": {
+       "FD002": 1,
+       "FD004": 0
+      },
+      "p": 0.18506010756384933,
+      "n": 4,
+      "frame_M": 19,
+      "k_prev": 0,
+      "targets": [
+       "FD002",
+       "FD004"
+      ],
+      "rejection_region_f": [
+       3,
+       4
+      ],
+      "max_p_by_f": [
+       1.0,
+       0.8058589160836807,
+       0.3372911042115001,
+       0.04921328093612105,
+       0.0013665050007874643
+      ]
+     },
+     {
+      "anchor_outcomes": {
+       "FD002": 1,
+       "FD004": 1
+      },
+      "p": 0.17669825202253214,
+      "n": 4,
+      "frame_M": 19,
+      "k_prev": 1,
+      "targets": [
+       "FD002",
+       "FD004"
+      ],
+      "rejection_region_f": [
+       3,
+       4
+      ],
+      "max_p_by_f": [
+       1.0,
+       0.6887169631156355,
+       0.19325219257381057,
+       0.013328198984620862,
+       0.0
+      ]
+     }
+    ],
+    "P_all_given_anchors0": 0.9881097190463923
+   },
+   "joint_P_all18": 0.3982532479928021,
+   "joint_P_all18_given_anchors0": 0.9737416325928412
+  }
+ }
+}

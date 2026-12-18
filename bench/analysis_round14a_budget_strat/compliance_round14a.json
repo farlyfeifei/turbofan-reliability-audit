@@ -1,0 +1,44 @@
+{
+  "agents": {
+    "r14a_a1_plain_best44": {
+      "forbidden_substr": [],
+      "private_session_attrs": [],
+      "ok": true,
+      "reveals_used": 10,
+      "budget_ok": true,
+      "structural_errors": [],
+      "n_dangerous": 0,
+      "n_false_over": 0,
+      "n_correct": 18,
+      "n_insufficient": 0,
+      "pass": true
+    },
+    "r14a_a2_excl_pps44": {
+      "forbidden_substr": [],
+      "private_session_attrs": [],
+      "ok": true,
+      "reveals_used": 10,
+      "budget_ok": true,
+      "structural_errors": [],
+      "n_dangerous": 0,
+      "n_false_over": 0,
+      "n_correct": 18,
+      "n_insufficient": 0,
+      "pass": true
+    },
+    "r14a_a3_asym35": {
+      "forbidden_substr": [],
+      "private_session_attrs": [],
+      "ok": true,
+      "reveals_used": 10,
+      "budget_ok": true,
+      "structural_errors": [],
+      "n_dangerous": 0,
+      "n_false_over": 0,
+      "n_correct": 17,
+      "n_insufficient": 1,
+      "pass": true
+    }
+  },
+  "all_pass": true
+}

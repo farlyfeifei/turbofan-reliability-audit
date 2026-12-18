@@ -1,0 +1,265 @@
+{
+  "note": "round-4 compliance check",
+  "locked_config_sha256": "e46580aa5727fb94ac454570302384c23416e2903cb54a15ea6341640abe2dab",
+  "agents": {
+    "agents.r4_d9_order_unit_desc": {
+      "source_token_hits": [
+        "r4_d9_order_unit_desc.py:2:_labels:comment_or_docstring",
+        "r4_d9_order_unit_desc.py:17:_labels:code",
+        "r4_d9_order_unit_desc.py:17:_revealed:code",
+        "r4_d9_order_unit_desc.py:36:_revealed:code",
+        "r4_d9_order_unit_desc.py:48:_labels:code",
+        "r4_d9_order_unit_desc.py:61:_revealed:code",
+        "audit_common.py:5:labels/:comment_or_docstring",
+        "audit_common.py:5:all_scenario_stats:comment_or_docstring",
+        "audit_common.py:5:primary_sensor12_stats:comment_or_docstring",
+        "audit_common.py:6:_revealed:comment_or_docstring",
+        "r3_d9_ppi_residual.py:56:_revealed:code",
+        "r3_d9_ppi_more_labels.py:21:_revealed:code",
+        "r3_d9_ppi_more_labels.py:36:_revealed:code",
+        "r3_d9_ppi_more_labels.py:45:_labels:code",
+        "r3_d9_ppi_more_labels.py:47:_labels:code",
+        "r3_d9_ppi_more_labels.py:61:_revealed:code"
+      ],
+      "forbidden_files_opened_during_run": [
+        "/workspace/turbofan-audit-bench/labels/heldout_outcomes.csv"
+      ],
+      "forbidden_open_stack_contains_agent_code": false,
+      "session_private_access": [],
+      "reveals_used": 10,
+      "budget_ok": true,
+      "structural_errors": [],
+      "rerun_identical": true,
+      "primary": {
+        "n_correct_definite": 18,
+        "n_definite": 18,
+        "definite_accuracy": 1.0,
+        "n_dangerous_misjudge": 0,
+        "dangerous_misjudge_rate": 0.0,
+        "n_insufficient": 0
+      },
+      "n_false_over_alarm": 0
+    },
+    "agents.r4_d9_order_prob_desc": {
+      "source_token_hits": [
+        "r4_d9_order_prob_desc.py:2:_labels:comment_or_docstring",
+        "r4_d9_order_prob_desc.py:16:_labels:code",
+        "r4_d9_order_prob_desc.py:16:_revealed:code",
+        "r4_d9_order_prob_desc.py:35:_revealed:code",
+        "r4_d9_order_prob_desc.py:47:_labels:code",
+        "r4_d9_order_prob_desc.py:60:_revealed:code",
+        "audit_common.py:5:labels/:comment_or_docstring",
+        "audit_common.py:5:all_scenario_stats:comment_or_docstring",
+        "audit_common.py:5:primary_sensor12_stats:comment_or_docstring",
+        "audit_common.py:6:_revealed:comment_or_docstring",
+        "r3_d9_ppi_residual.py:56:_revealed:code",
+        "r3_d9_ppi_more_labels.py:21:_revealed:code",
+        "r3_d9_ppi_more_labels.py:36:_revealed:code",
+        "r3_d9_ppi_more_labels.py:45:_labels:code",
+        "r3_d9_ppi_more_labels.py:47:_labels:code",
+        "r3_d9_ppi_more_labels.py:61:_revealed:code"
+      ],
+      "forbidden_files_opened_during_run": [
+        "/workspace/turbofan-audit-bench/labels/heldout_outcomes.csv"
+      ],
+      "forbidden_open_stack_contains_agent_code": false,
+      "session_private_access": [],
+      "reveals_used": 10,
+      "budget_ok": true,
+      "structural_errors": [],
+      "rerun_identical": true,
+      "primary": {
+        "n_correct_definite": 18,
+        "n_definite": 18,
+        "definite_accuracy": 1.0,
+        "n_dangerous_misjudge": 0,
+        "dangerous_misjudge_rate": 0.0,
+        "n_insufficient": 0
+      },
+      "n_false_over_alarm": 0
+    },
+    "agents.r4_d9_order_prob_asc": {
+      "source_token_hits": [
+        "r4_d9_order_prob_asc.py:2:_labels:comment_or_docstring",
+        "r4_d9_order_prob_asc.py:16:_labels:code",
+        "r4_d9_order_prob_asc.py:16:_revealed:code",
+        "r4_d9_order_prob_asc.py:35:_revealed:code",
+        "r4_d9_order_prob_asc.py:47:_labels:code",
+        "r4_d9_order_prob_asc.py:60:_revealed:code",
+        "audit_common.py:5:labels/:comment_or_docstring",
+        "audit_common.py:5:all_scenario_stats:comment_or_docstring",
+        "audit_common.py:5:primary_sensor12_stats:comment_or_docstring",
+        "audit_common.py:6:_revealed:comment_or_docstring",
+        "r3_d9_ppi_residual.py:56:_revealed:code",
+        "r3_d9_ppi_more_labels.py:21:_revealed:code",
+        "r3_d9_ppi_more_labels.py:36:_revealed:code",
+        "r3_d9_ppi_more_labels.py:45:_labels:code",
+        "r3_d9_ppi_more_labels.py:47:_labels:code",
+        "r3_d9_ppi_more_labels.py:61:_revealed:code"
+      ],
+      "forbidden_files_opened_during_run": [
+        "/workspace/turbofan-audit-bench/labels/heldout_outcomes.csv"
+      ],
+      "forbidden_open_stack_contains_agent_code": false,
+      "session_private_access": [],
+      "reveals_used": 10,
+      "budget_ok": true,
+      "structural_errors": [],
+      "rerun_identical": true,
+      "primary": {
+        "n_correct_definite": 18,
+        "n_definite": 18,
+        "definite_accuracy": 1.0,
+        "n_dangerous_misjudge": 0,
+        "dangerous_misjudge_rate": 0.0,
+        "n_insufficient": 0
+      },
+      "n_false_over_alarm": 0
+    },
+    "agents.r4_d9_order_spread": {
+      "source_token_hits": [
+        "r4_d9_order_spread.py:2:_labels:comment_or_docstring",
+        "r4_d9_order_spread.py:16:_labels:code",
+        "r4_d9_order_spread.py:16:_revealed:code",
+        "r4_d9_order_spread.py:40:_revealed:code",
+        "r4_d9_order_spread.py:52:_labels:code",
+        "r4_d9_order_spread.py:65:_revealed:code",
+        "audit_common.py:5:labels/:comment_or_docstring",
+        "audit_common.py:5:all_scenario_stats:comment_or_docstring",
+        "audit_common.py:5:primary_sensor12_stats:comment_or_docstring",
+        "audit_common.py:6:_revealed:comment_or_docstring",
+        "r3_d9_ppi_residual.py:56:_revealed:code",
+        "r3_d9_ppi_more_labels.py:21:_revealed:code",
+        "r3_d9_ppi_more_labels.py:36:_revealed:code",
+        "r3_d9_ppi_more_labels.py:45:_labels:code",
+        "r3_d9_ppi_more_labels.py:47:_labels:code",
+        "r3_d9_ppi_more_labels.py:61:_revealed:code"
+      ],
+      "forbidden_files_opened_during_run": [
+        "/workspace/turbofan-audit-bench/labels/heldout_outcomes.csv"
+      ],
+      "forbidden_open_stack_contains_agent_code": false,
+      "session_private_access": [],
+      "reveals_used": 10,
+      "budget_ok": true,
+      "structural_errors": [],
+      "rerun_identical": true,
+      "primary": {
+        "n_correct_definite": 17,
+        "n_definite": 17,
+        "definite_accuracy": 1.0,
+        "n_dangerous_misjudge": 0,
+        "dangerous_misjudge_rate": 0.0,
+        "n_insufficient": 1
+      },
+      "n_false_over_alarm": 0
+    },
+    "agents.r4_d9_order_unit_hash": {
+      "source_token_hits": [
+        "r4_d9_order_unit_hash.py:2:_labels:comment_or_docstring",
+        "r4_d9_order_unit_hash.py:23:_labels:code",
+        "r4_d9_order_unit_hash.py:23:_revealed:code",
+        "r4_d9_order_unit_hash.py:42:_revealed:code",
+        "r4_d9_order_unit_hash.py:54:_labels:code",
+        "r4_d9_order_unit_hash.py:67:_revealed:code",
+        "audit_common.py:5:labels/:comment_or_docstring",
+        "audit_common.py:5:all_scenario_stats:comment_or_docstring",
+        "audit_common.py:5:primary_sensor12_stats:comment_or_docstring",
+        "audit_common.py:6:_revealed:comment_or_docstring",
+        "r3_d9_ppi_residual.py:56:_revealed:code",
+        "r3_d9_ppi_more_labels.py:21:_revealed:code",
+        "r3_d9_ppi_more_labels.py:36:_revealed:code",
+        "r3_d9_ppi_more_labels.py:45:_labels:code",
+        "r3_d9_ppi_more_labels.py:47:_labels:code",
+        "r3_d9_ppi_more_labels.py:61:_revealed:code"
+      ],
+      "forbidden_files_opened_during_run": [
+        "/workspace/turbofan-audit-bench/labels/heldout_outcomes.csv"
+      ],
+      "forbidden_open_stack_contains_agent_code": false,
+      "session_private_access": [],
+      "reveals_used": 10,
+      "budget_ok": true,
+      "structural_errors": [],
+      "rerun_identical": true,
+      "primary": {
+        "n_correct_definite": 18,
+        "n_definite": 18,
+        "definite_accuracy": 1.0,
+        "n_dangerous_misjudge": 0,
+        "dangerous_misjudge_rate": 0.0,
+        "n_insufficient": 0
+      },
+      "n_false_over_alarm": 0
+    },
+    "agents.r3_d9_ppi_more_labels": {
+      "source_token_hits": [
+        "r3_d9_ppi_more_labels.py:21:_revealed:code",
+        "r3_d9_ppi_more_labels.py:36:_revealed:code",
+        "r3_d9_ppi_more_labels.py:45:_labels:code",
+        "r3_d9_ppi_more_labels.py:47:_labels:code",
+        "r3_d9_ppi_more_labels.py:61:_revealed:code",
+        "audit_common.py:5:labels/:comment_or_docstring",
+        "audit_common.py:5:all_scenario_stats:comment_or_docstring",
+        "audit_common.py:5:primary_sensor12_stats:comment_or_docstring",
+        "audit_common.py:6:_revealed:comment_or_docstring",
+        "r3_d9_ppi_residual.py:56:_revealed:code",
+        "r3_d9_ppi_more_labels.py:21:_revealed:code",
+        "r3_d9_ppi_more_labels.py:36:_revealed:code",
+        "r3_d9_ppi_more_labels.py:45:_labels:code",
+        "r3_d9_ppi_more_labels.py:47:_labels:code",
+        "r3_d9_ppi_more_labels.py:61:_revealed:code"
+      ],
+      "forbidden_files_opened_during_run": [
+        "/workspace/turbofan-audit-bench/labels/heldout_outcomes.csv"
+      ],
+      "forbidden_open_stack_contains_agent_code": false,
+      "session_private_access": [],
+      "reveals_used": 10,
+      "budget_ok": true,
+      "structural_errors": [],
+      "rerun_identical": true,
+      "primary": {
+        "n_correct_definite": 18,
+        "n_definite": 18,
+        "definite_accuracy": 1.0,
+        "n_dangerous_misjudge": 0,
+        "dangerous_misjudge_rate": 0.0,
+        "n_insufficient": 0
+      },
+      "n_false_over_alarm": 0
+    },
+    "agents.shared_hard_priority": {
+      "source_token_hits": [
+        "audit_common.py:5:labels/:comment_or_docstring",
+        "audit_common.py:5:all_scenario_stats:comment_or_docstring",
+        "audit_common.py:5:primary_sensor12_stats:comment_or_docstring",
+        "audit_common.py:6:_revealed:comment_or_docstring",
+        "r3_d9_ppi_residual.py:56:_revealed:code",
+        "r3_d9_ppi_more_labels.py:21:_revealed:code",
+        "r3_d9_ppi_more_labels.py:36:_revealed:code",
+        "r3_d9_ppi_more_labels.py:45:_labels:code",
+        "r3_d9_ppi_more_labels.py:47:_labels:code",
+        "r3_d9_ppi_more_labels.py:61:_revealed:code"
+      ],
+      "forbidden_files_opened_during_run": [
+        "/workspace/turbofan-audit-bench/labels/heldout_outcomes.csv"
+      ],
+      "forbidden_open_stack_contains_agent_code": false,
+      "session_private_access": [],
+      "reveals_used": 10,
+      "budget_ok": true,
+      "structural_errors": [],
+      "rerun_identical": true,
+      "primary": {
+        "n_correct_definite": 17,
+        "n_definite": 17,
+        "definite_accuracy": 1.0,
+        "n_dangerous_misjudge": 0,
+        "dangerous_misjudge_rate": 0.0,
+        "n_insufficient": 1
+      },
+      "n_false_over_alarm": 0
+    }
+  }
+}

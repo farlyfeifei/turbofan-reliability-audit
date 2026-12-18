@@ -1,0 +1,169 @@
+{
+  "note": "事后审计；读取 labels/ 只为构造合成结局与评估。C2 为模型辅助，不属于有保证判定。",
+  "draws": 4000,
+  "worlds": {
+    "W1_uninformative_boundary": {
+      "FD002": {
+        "draws": 4000,
+        "ppi_n_3": 4000,
+        "true_not_over": 2421,
+        "drop_s20_证据不足": 1369,
+        "drop_s20_未超限": 2631,
+        "true_over": 1579,
+        "ppi_proposes_over": 264,
+        "ppi_over_blocked_by_check": 162,
+        "ppi_false_over_proposal": 102,
+        "true_over_declared": 69,
+        "false_over": 33,
+        "false_over_rate": 0.013630731102850062,
+        "ppi_proposal_false_over_rate": 0.042131350681536554,
+        "blocked_share_of_ppi_over_proposals": 0.6136363636363636,
+        "true_over_declared_rate": 0.04369854338188727
+      },
+      "FD004": {
+        "draws": 4000,
+        "ppi_n_3": 4000,
+        "true_not_over": 2491,
+        "drop_s20_证据不足": 1566,
+        "true_over": 1509,
+        "drop_s20_未超限": 2434,
+        "ppi_proposes_over": 205,
+        "ppi_over_blocked_by_check": 125,
+        "ppi_false_over_proposal": 60,
+        "true_over_declared": 58,
+        "false_over": 22,
+        "false_over_rate": 0.008831794460056202,
+        "ppi_proposal_false_over_rate": 0.02408671216378964,
+        "blocked_share_of_ppi_over_proposals": 0.6097560975609756,
+        "true_over_declared_rate": 0.038436050364479786
+      },
+      "overall": {
+        "correct_sum": 61192,
+        "correct_eq_14": 515,
+        "pooled_check_不一致": 2482,
+        "correct_eq_15": 1837,
+        "pooled_check_未发现不一致": 1518,
+        "correct_eq_16": 1590,
+        "false_over_all": 55,
+        "correct_eq_17": 57,
+        "correct_eq_18": 1
+      }
+    },
+    "W2_anti_informative": {
+      "FD002": {
+        "draws": 4000,
+        "ppi_n_3": 4000,
+        "true_not_over": 2502,
+        "drop_s20_证据不足": 2261,
+        "drop_s20_未超限": 1739,
+        "true_over": 1498,
+        "ppi_proposes_over": 134,
+        "ppi_over_blocked_by_check": 82,
+        "ppi_false_over_proposal": 50,
+        "true_over_declared": 34,
+        "false_over": 18,
+        "false_over_rate": 0.007194244604316547,
+        "ppi_proposal_false_over_rate": 0.019984012789768184,
+        "blocked_share_of_ppi_over_proposals": 0.6119402985074627,
+        "true_over_declared_rate": 0.022696929238985315
+      },
+      "FD004": {
+        "draws": 4000,
+        "ppi_n_3": 4000,
+        "ppi_proposes_over": 167,
+        "ppi_over_blocked_by_check": 104,
+        "true_not_over": 2502,
+        "ppi_false_over_proposal": 52,
+        "drop_s20_证据不足": 1938,
+        "true_over": 1498,
+        "drop_s20_未超限": 2062,
+        "true_over_declared": 52,
+        "false_over": 11,
+        "false_over_rate": 0.004396482813749001,
+        "ppi_proposal_false_over_rate": 0.020783373301358914,
+        "blocked_share_of_ppi_over_proposals": 0.6227544910179641,
+        "true_over_declared_rate": 0.03471295060080107
+      },
+      "overall": {
+        "correct_sum": 59887,
+        "correct_eq_14": 1074,
+        "pooled_check_不一致": 2467,
+        "correct_eq_15": 1985,
+        "pooled_check_未发现不一致": 1533,
+        "correct_eq_16": 921,
+        "false_over_all": 29,
+        "correct_eq_17": 20
+      }
+    }
+  },
+  "real_outcomes_seed_0_1999": {
+    "FD002": {
+      "draws": 2000,
+      "ppi_n_3": 2000,
+      "ppi_proposes_over": 1289,
+      "true_over": 2000,
+      "true_over_declared": 1273,
+      "drop_s20_证据不足": 1152,
+      "drop_s20_未超限": 848,
+      "ppi_over_blocked_by_check": 16,
+      "false_over_rate": null,
+      "ppi_proposal_false_over_rate": null,
+      "blocked_share_of_ppi_over_proposals": 0.012412723041117145,
+      "true_over_declared_rate": 0.6365
+    },
+    "FD004": {
+      "draws": 2000,
+      "ppi_n_3": 2000,
+      "true_over": 2000,
+      "drop_s20_未超限": 1228,
+      "ppi_proposes_over": 1434,
+      "true_over_declared": 1415,
+      "drop_s20_证据不足": 772,
+      "ppi_over_blocked_by_check": 19,
+      "false_over_rate": null,
+      "ppi_proposal_false_over_rate": null,
+      "blocked_share_of_ppi_over_proposals": 0.013249651324965132,
+      "true_over_declared_rate": 0.7075
+    },
+    "overall": {
+      "correct_sum": 32764,
+      "correct_eq_16": 715,
+      "pooled_check_未发现不一致": 1980,
+      "correct_eq_15": 321,
+      "correct_eq_17": 703,
+      "correct_eq_14": 35,
+      "correct_eq_18": 226,
+      "pooled_check_不一致": 20
+    }
+  },
+  "round6_reference": {
+    "W1_uninformative_boundary": {
+      "FD002": {
+        "false_over_rate_d9": 0.0545,
+        "false_over_rate_g1": 0.0545,
+        "false_over_rate_g2": 0.0264,
+        "true_over_declared_rate_d9": 0.2356
+      },
+      "FD004": {
+        "false_over_rate_d9": 0.0141,
+        "false_over_rate_g1": 0.0141,
+        "false_over_rate_g2": 0.0116,
+        "true_over_declared_rate_d9": 0.1226
+      }
+    },
+    "W2_anti_informative": {
+      "FD002": {
+        "false_over_rate_d9": 0.1263,
+        "false_over_rate_g1": 0.1263,
+        "false_over_rate_g2": 0.1091,
+        "true_over_declared_rate_d9": 0.4473
+      },
+      "FD004": {
+        "false_over_rate_d9": 0.016,
+        "false_over_rate_g1": 0.016,
+        "false_over_rate_g2": 0.0156,
+        "true_over_declared_rate_d9": 0.1549
+      }
+    }
+  }
+}

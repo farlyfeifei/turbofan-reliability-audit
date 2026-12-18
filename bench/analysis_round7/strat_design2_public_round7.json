@@ -1,0 +1,605 @@
+{
+ "note": "public-only design calculations",
+ "strat_anchor_conditioned": {
+  "FD002_nA1_nB2_weighted_T": {
+   "model_power": 0.486,
+   "rej_kanchor0": [
+    [
+     1,
+     2
+    ]
+   ],
+   "rej_kanchor1": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ]
+  },
+  "FD002_nA1_nB2_raw_sum": {
+   "model_power": 0.3205,
+   "rej_kanchor0": [
+    [
+     1,
+     2
+    ]
+   ],
+   "rej_kanchor1": [
+    [
+     1,
+     2
+    ]
+   ]
+  },
+  "FD002_nA1_nB3_weighted_T": {
+   "model_power": 0.7998,
+   "rej_kanchor0": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "rej_kanchor1": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ]
+  },
+  "FD002_nA1_nB3_raw_sum": {
+   "model_power": 0.7998,
+   "rej_kanchor0": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "rej_kanchor1": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ]
+  },
+  "FD002_nA1_nB4_weighted_T": {
+   "model_power": 0.8177,
+   "rej_kanchor0": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "rej_kanchor1": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ]
+  },
+  "FD002_nA1_nB4_raw_sum": {
+   "model_power": 0.8177,
+   "rej_kanchor0": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "rej_kanchor1": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ]
+  },
+  "FD004_nA1_nB2_weighted_T": {
+   "model_power": 0.4269,
+   "rej_kanchor0": [
+    [
+     1,
+     2
+    ]
+   ],
+   "rej_kanchor1": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ]
+  },
+  "FD004_nA1_nB2_raw_sum": {
+   "model_power": 0.2902,
+   "rej_kanchor0": [
+    [
+     1,
+     2
+    ]
+   ],
+   "rej_kanchor1": [
+    [
+     1,
+     2
+    ]
+   ]
+  },
+  "FD004_nA1_nB3_weighted_T": {
+   "model_power": 0.645,
+   "rej_kanchor0": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "rej_kanchor1": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ]
+  },
+  "FD004_nA1_nB3_raw_sum": {
+   "model_power": 0.645,
+   "rej_kanchor0": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "rej_kanchor1": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ]
+  },
+  "FD004_nA1_nB4_weighted_T": {
+   "model_power": 0.8561,
+   "rej_kanchor0": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "rej_kanchor1": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ]
+  },
+  "FD004_nA1_nB4_raw_sum": {
+   "model_power": 0.8561,
+   "rej_kanchor0": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "rej_kanchor1": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ]
+  }
+ },
+ "exclusive_only": {
+  "FD002_n=2": {
+   "crit_by_anchor": {
+    "0": null,
+    "1": 2
+   },
+   "model_power": 0.2814,
+   "M_B": 16
+  },
+  "FD002_n=3": {
+   "crit_by_anchor": {
+    "0": 3,
+    "1": 3
+   },
+   "model_power": 0.6855,
+   "M_B": 16
+  },
+  "FD002_n=4": {
+   "crit_by_anchor": {
+    "0": 4,
+    "1": 3
+   },
+   "model_power": 0.7221,
+   "M_B": 16
+  },
+  "FD002_n=5": {
+   "crit_by_anchor": {
+    "0": 4,
+    "1": 4
+   },
+   "model_power": 0.8937,
+   "M_B": 16
+  },
+  "FD002_n=6": {
+   "crit_by_anchor": {
+    "0": 4,
+    "1": 4
+   },
+   "model_power": 0.9774,
+   "M_B": 16
+  },
+  "FD004_n=2": {
+   "crit_by_anchor": {
+    "0": null,
+    "1": 2
+   },
+   "model_power": 0.2785,
+   "M_B": 15
+  },
+  "FD004_n=3": {
+   "crit_by_anchor": {
+    "0": 3,
+    "1": 3
+   },
+   "model_power": 0.4281,
+   "M_B": 15
+  },
+  "FD004_n=4": {
+   "crit_by_anchor": {
+    "0": 3,
+    "1": 3
+   },
+   "model_power": 0.7518,
+   "M_B": 15
+  },
+  "FD004_n=5": {
+   "crit_by_anchor": {
+    "0": 4,
+    "1": 3
+   },
+   "model_power": 0.7751,
+   "M_B": 15
+  },
+  "FD004_n=6": {
+   "crit_by_anchor": {
+    "0": 4,
+    "1": 3
+   },
+   "model_power": 0.908,
+   "M_B": 15
+  }
+ },
+ "strat_no_anchor": {
+  "FD002_nA1_nB3_weighted_T": {
+   "model_power": 0.797,
+   "rej": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ]
+  },
+  "FD002_nA1_nB3_raw_sum": {
+   "model_power": 0.797,
+   "rej": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ]
+  },
+  "FD002_nA1_nB4_weighted_T": {
+   "model_power": 0.7353,
+   "rej": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ]
+  },
+  "FD002_nA1_nB4_raw_sum": {
+   "model_power": 0.7353,
+   "rej": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ]
+  },
+  "FD004_nA1_nB3_weighted_T": {
+   "model_power": 0.6433,
+   "rej": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ]
+  },
+  "FD004_nA1_nB3_raw_sum": {
+   "model_power": 0.6433,
+   "rej": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ]
+  },
+  "FD004_nA1_nB4_weighted_T": {
+   "model_power": 0.8553,
+   "rej": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ]
+  },
+  "FD004_nA1_nB4_raw_sum": {
+   "model_power": 0.8553,
+   "rej": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ]
+  }
+ }
+}

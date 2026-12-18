@@ -1,0 +1,17 @@
+{
+  "all_pass": true,
+  "agents": {
+    "agents.r15a_a1_seq_fd004_first_fd002_n5": {
+      "rerun_identical": true,
+      "matches_saved_result": true
+    },
+    "agents.r15a_b1_stage3_then_transfer2": {
+      "rerun_identical": true,
+      "matches_saved_result": true
+    },
+    "agents.r15a_c1_seq_fd002_regionC_fd004_mild": {
+      "rerun_identical": true,
+      "matches_saved_result": true
+    }
+  }
+}

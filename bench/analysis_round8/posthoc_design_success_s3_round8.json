@@ -1,0 +1,124 @@
+{
+  "note": "事后审计；读取 labels/ 只为枚举设计下的结果与评分。策略运行时没有读取。设计下成功率与锁定种子分数分开报告。",
+  "locked_seed_metrics": [
+    18,
+    0,
+    0,
+    0,
+    10
+  ],
+  "anchors_posthoc": {
+    "FD002": {
+      "unit": 62,
+      "y": 0
+    },
+    "FD004": {
+      "unit": 67,
+      "y": 0
+    }
+  },
+  "S3_sampling": {
+    "FD002/drop_s11": {
+      "pre": [
+        62
+      ],
+      "cands": [
+        9,
+        45,
+        58,
+        70,
+        84,
+        97,
+        102,
+        111,
+        124,
+        148,
+        182,
+        193,
+        208,
+        211,
+        242,
+        252
+      ],
+      "n": 4,
+      "k_known": 0,
+      "K_excl_posthoc": 13
+    },
+    "FD004/drop_s11": {
+      "pre": [
+        67
+      ],
+      "cands": [
+        22,
+        42,
+        69,
+        114,
+        126,
+        151,
+        155,
+        158,
+        173,
+        174,
+        180,
+        184,
+        198,
+        209,
+        216
+      ],
+      "n": 4,
+      "k_known": 0,
+      "K_excl_posthoc": 12
+    }
+  },
+  "S3_exact": {
+    "total_design_outcomes": 2484300,
+    "distribution_correct": {
+      "16": 0.09340659340659341,
+      "17": 0.5741758241758241,
+      "18": 0.3324175824175824
+    },
+    "counts": {
+      "16": 232050,
+      "17": 1426425,
+      "18": 825825
+    },
+    "P_dangerous_gt0": 0.0,
+    "P_false_over_gt0": 0.0,
+    "P_drop_s11_correct": {
+      "FD002/drop_s11": 0.39285714285714285,
+      "FD004/drop_s11": 0.8461538461538461
+    }
+  },
+  "seed_sensitivity": {
+    "n_seeds": 2000,
+    "distribution_over_seeds": {
+      "correct=16,dangerous=0,insufficient=2,false_over=0": 197,
+      "correct=17,dangerous=0,insufficient=1,false_over=0": 1156,
+      "correct=18,dangerous=0,insufficient=0,false_over=0": 647
+    },
+    "share_correct_18": 0.3235,
+    "share_dangerous_gt0": 0.0,
+    "share_false_over_gt0": 0.0
+  },
+  "size_check_exclusive_test": {
+    "FD002/drop_s11": {
+      "M_E": 16,
+      "n": 4,
+      "k_known": 0,
+      "rejection_region_f": [
+        4
+      ],
+      "max_type1_over_H0prime": 0.0027472527472527475
+    },
+    "FD004/drop_s11": {
+      "M_E": 15,
+      "n": 4,
+      "k_known": 0,
+      "rejection_region_f": [
+        3,
+        4
+      ],
+      "max_type1_over_H0prime": 0.03296703296703297
+    }
+  }
+}

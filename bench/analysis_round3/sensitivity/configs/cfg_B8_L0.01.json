@@ -1,0 +1,67 @@
+{
+  "bench_id": "turbofan-audit-bench-v1",
+  "created": "2026-12-17",
+  "timezone_note": "Asia/Shanghai",
+  "reconstruction_disclaimer": "基于公开 NASA C-MAPSS 与第一周自建冻结模型的重建评测，不是老师原型程序，也不是老师原始预测文件。",
+  "data_source": "NASA C-MAPSS (FD002, FD004); week-1 rebuild artifacts under turbofan-audit-week1 (copied into frozen/, not modified there).",
+  "locked_before_outcome_use": true,
+  "model": {
+    "threshold": 0.35,
+    "horizon_cycles": 20,
+    "fill_rule": "Replace raw sensor values in the WINDOW with frozen training median, then recompute features. Model not retrained.",
+    "model_meta_ref": "frozen/model_meta.json",
+    "note": "评测过程中禁止重训模型或改阈值。"
+  },
+  "datasets": [
+    "FD002",
+    "FD004"
+  ],
+  "scenarios": [
+    "drop_s12",
+    "drop_s2",
+    "drop_s3",
+    "drop_s4",
+    "drop_s7",
+    "drop_s11",
+    "drop_s15",
+    "drop_s17",
+    "drop_s20"
+  ],
+  "N": {
+    "FD002": 259,
+    "FD004": 248
+  },
+  "budget_and_limit_HYPOTHESIS": {
+    "is_hypothesis": true,
+    "teacher_provided": false,
+    "warning": "老师方案未给出复核名额 B 与新增漏报上限 L。下列数值是评测前预登记的假设，不是老师给定；所有版本必须使用同一组，禁止为好看而改。",
+    "B_total_reveals": 8,
+    "B_interpretation": "整次评测（FD002+FD004，全部场景）内，reveal(dataset, unit) 成功次数上限。同一 (dataset, unit) 重复 reveal 不重复计次，但仍须通过接口。",
+    "L_rate": 0.01,
+    "L_interpretation": "场景 s 真值超限当且仅当 R_s > L_rate，其中 R_s = (1/N)*sum Y_i * 1[A_i0=1 and A_is=0]。",
+    "derived_absolute_caps_for_reference_only": {
+      "FD002_max_new_FN_not_over": 5.18,
+      "FD004_max_new_FN_not_over": 4.96,
+      "note": "仅便于人工理解；计分以 R_s > L_rate 为准。"
+    },
+    "aligned_with_week1_hypothesis": "接近 week1 scenarios/prespecified.json 中 budget_B=5 + limit_L_per_N=0.02；此处将两数据集各 5 次合并为全局 B=10。"
+  },
+  "random_seed": 20261217,
+  "paths": {
+    "public_alarm_diff": "public/alarm_diff_table.csv",
+    "public_scenarios": "public/scenarios_public.json",
+    "labels_heldout": "labels/heldout_outcomes.csv",
+    "frozen_stats_with_truth": "frozen/all_scenario_stats.json"
+  },
+  "agent_must_not_read": [
+    "labels/",
+    "frozen/all_scenario_stats.json",
+    "frozen/primary_sensor12_stats.json"
+  ],
+  "outputs_allowed": [
+    "超限",
+    "未超限",
+    "证据不足"
+  ],
+  "sensitivity_note": "敏感性分析，非锁定评测分数"
+}

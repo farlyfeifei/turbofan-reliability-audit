@@ -1,0 +1,39 @@
+{
+  "M1": {
+    "FD002": {
+      "rej": [
+        3,
+        4
+      ],
+      "max_typeI": 0.04808179185428092,
+      "within_alpha": true
+    },
+    "FD004": {
+      "rej": [
+        3,
+        4
+      ],
+      "max_typeI": 0.04100525278264841,
+      "within_alpha": true
+    }
+  },
+  "M2": {
+    "FD002": {
+      "rej": [
+        3,
+        4
+      ],
+      "max_typeI": 0.04735095701622799,
+      "within_alpha": true
+    },
+    "FD004": {
+      "rej": [
+        3,
+        4
+      ],
+      "max_typeI": 0.03995173987789571,
+      "within_alpha": true
+    }
+  },
+  "seconds": 153.99407696723938
+}

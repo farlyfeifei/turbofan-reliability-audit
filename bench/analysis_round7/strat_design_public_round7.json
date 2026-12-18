@@ -1,0 +1,545 @@
+{
+ "note": "public-only; stratified design with conservative exact test maximizing tail prob over H0 compositions; statistic T = sum_h M_h f_h / n_h",
+ "results": {
+  "FD002_shared_strata_nA1_nB2": {
+   "strata_sizes": [
+    5,
+    16
+   ],
+   "n": [
+    1,
+    2
+   ],
+   "model_power": 0.3127,
+   "max_type1_over_H0": 0.01,
+   "rejection_region_(fA,fB)": [
+    [
+     1,
+     2
+    ]
+   ],
+   "model_P(drop_s20 gets a 0 from stratum A sample)": 0.5981
+  },
+  "FD002_drop_s20_strata_nA1_nB2": {
+   "strata_sizes": [
+    5,
+    16
+   ],
+   "n": [
+    1,
+    2
+   ],
+   "model_power": 0.3127,
+   "max_type1_over_H0": 0.01,
+   "rejection_region_(fA,fB)": [
+    [
+     1,
+     2
+    ]
+   ],
+   "model_P(drop_s20 gets a 0 from stratum A sample)": 0.5981
+  },
+  "FD002_shared_strata_nA1_nB3": {
+   "strata_sizes": [
+    5,
+    16
+   ],
+   "n": [
+    1,
+    3
+   ],
+   "model_power": 0.797,
+   "max_type1_over_H0": 0.0329,
+   "rejection_region_(fA,fB)": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "model_P(drop_s20 gets a 0 from stratum A sample)": 0.5981
+  },
+  "FD002_drop_s20_strata_nA1_nB3": {
+   "strata_sizes": [
+    5,
+    16
+   ],
+   "n": [
+    1,
+    3
+   ],
+   "model_power": 0.797,
+   "max_type1_over_H0": 0.0329,
+   "rejection_region_(fA,fB)": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "model_P(drop_s20 gets a 0 from stratum A sample)": 0.5981
+  },
+  "FD002_shared_strata_nA1_nB4": {
+   "strata_sizes": [
+    5,
+    16
+   ],
+   "n": [
+    1,
+    4
+   ],
+   "model_power": 0.7353,
+   "max_type1_over_H0": 0.0058,
+   "rejection_region_(fA,fB)": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "model_P(drop_s20 gets a 0 from stratum A sample)": 0.5981
+  },
+  "FD002_drop_s20_strata_nA1_nB4": {
+   "strata_sizes": [
+    5,
+    16
+   ],
+   "n": [
+    1,
+    4
+   ],
+   "model_power": 0.7353,
+   "max_type1_over_H0": 0.0058,
+   "rejection_region_(fA,fB)": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "model_P(drop_s20 gets a 0 from stratum A sample)": 0.5981
+  },
+  "FD002_shared_strata_nA2_nB2": {
+   "strata_sizes": [
+    5,
+    16
+   ],
+   "n": [
+    2,
+    2
+   ],
+   "model_power": 0.4999,
+   "max_type1_over_H0": 0.02,
+   "rejection_region_(fA,fB)": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "model_P(drop_s20 gets a 0 from stratum A sample)": 0.8388
+  },
+  "FD002_drop_s20_strata_nA2_nB2": {
+   "strata_sizes": [
+    5,
+    16
+   ],
+   "n": [
+    2,
+    2
+   ],
+   "model_power": 0.4999,
+   "max_type1_over_H0": 0.02,
+   "rejection_region_(fA,fB)": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "model_P(drop_s20 gets a 0 from stratum A sample)": 0.8388
+  },
+  "FD002_shared_strata_nA2_nB3": {
+   "strata_sizes": [
+    5,
+    16
+   ],
+   "n": [
+    2,
+    3
+   ],
+   "model_power": 0.7302,
+   "max_type1_over_H0": 0.0179,
+   "rejection_region_(fA,fB)": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "model_P(drop_s20 gets a 0 from stratum A sample)": 0.8388
+  },
+  "FD002_drop_s20_strata_nA2_nB3": {
+   "strata_sizes": [
+    5,
+    16
+   ],
+   "n": [
+    2,
+    3
+   ],
+   "model_power": 0.7302,
+   "max_type1_over_H0": 0.0179,
+   "rejection_region_(fA,fB)": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "model_P(drop_s20 gets a 0 from stratum A sample)": 0.8388
+  },
+  "FD004_shared_strata_nA1_nB2": {
+   "strata_sizes": [
+    5,
+    15
+   ],
+   "n": [
+    1,
+    2
+   ],
+   "model_power": 0.2878,
+   "max_type1_over_H0": 0.0057,
+   "rejection_region_(fA,fB)": [
+    [
+     1,
+     2
+    ]
+   ],
+   "model_P(drop_s20 gets a 0 from stratum A sample)": 0.4952
+  },
+  "FD004_drop_s20_strata_nA1_nB2": {
+   "strata_sizes": [
+    4,
+    16
+   ],
+   "n": [
+    1,
+    2
+   ],
+   "model_power": 0.5646,
+   "max_type1_over_H0": 0.05,
+   "rejection_region_(fA,fB)": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "model_P(drop_s20 gets a 0 from stratum A sample)": 0.5428
+  },
+  "FD004_shared_strata_nA1_nB3": {
+   "strata_sizes": [
+    5,
+    15
+   ],
+   "n": [
+    1,
+    3
+   ],
+   "model_power": 0.6433,
+   "max_type1_over_H0": 0.018,
+   "rejection_region_(fA,fB)": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "model_P(drop_s20 gets a 0 from stratum A sample)": 0.4952
+  },
+  "FD004_drop_s20_strata_nA1_nB3": {
+   "strata_sizes": [
+    4,
+    16
+   ],
+   "n": [
+    1,
+    3
+   ],
+   "model_power": 0.6176,
+   "max_type1_over_H0": 0.0192,
+   "rejection_region_(fA,fB)": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "model_P(drop_s20 gets a 0 from stratum A sample)": 0.5428
+  },
+  "FD004_shared_strata_nA1_nB4": {
+   "strata_sizes": [
+    5,
+    15
+   ],
+   "n": [
+    1,
+    4
+   ],
+   "model_power": 0.8553,
+   "max_type1_over_H0": 0.0378,
+   "rejection_region_(fA,fB)": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "model_P(drop_s20 gets a 0 from stratum A sample)": 0.4952
+  },
+  "FD004_drop_s20_strata_nA1_nB4": {
+   "strata_sizes": [
+    4,
+    16
+   ],
+   "n": [
+    1,
+    4
+   ],
+   "model_power": 0.8407,
+   "max_type1_over_H0": 0.0393,
+   "rejection_region_(fA,fB)": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "model_P(drop_s20 gets a 0 from stratum A sample)": 0.5428
+  },
+  "FD004_shared_strata_nA2_nB2": {
+   "strata_sizes": [
+    5,
+    15
+   ],
+   "n": [
+    2,
+    2
+   ],
+   "model_power": 0.4319,
+   "max_type1_over_H0": 0.0114,
+   "rejection_region_(fA,fB)": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "model_P(drop_s20 gets a 0 from stratum A sample)": 0.7478
+  },
+  "FD004_drop_s20_strata_nA2_nB2": {
+   "strata_sizes": [
+    4,
+    16
+   ],
+   "n": [
+    2,
+    2
+   ],
+   "model_power": 0.5646,
+   "max_type1_over_H0": 0.05,
+   "rejection_region_(fA,fB)": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "model_P(drop_s20 gets a 0 from stratum A sample)": 0.7916
+  },
+  "FD004_shared_strata_nA2_nB3": {
+   "strata_sizes": [
+    5,
+    15
+   ],
+   "n": [
+    2,
+    3
+   ],
+   "model_power": 0.7509,
+   "max_type1_over_H0": 0.0338,
+   "rejection_region_(fA,fB)": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "model_P(drop_s20 gets a 0 from stratum A sample)": 0.7478
+  },
+  "FD004_drop_s20_strata_nA2_nB3": {
+   "strata_sizes": [
+    4,
+    16
+   ],
+   "n": [
+    2,
+    3
+   ],
+   "model_power": 0.724,
+   "max_type1_over_H0": 0.0366,
+   "rejection_region_(fA,fB)": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "model_P(drop_s20 gets a 0 from stratum A sample)": 0.7916
+  }
+ }
+}

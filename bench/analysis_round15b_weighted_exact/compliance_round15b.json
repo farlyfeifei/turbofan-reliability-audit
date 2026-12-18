@@ -1,0 +1,46 @@
+{
+  "locked_sha256_expected": "e46580aa5727fb94ac454570302384c23416e2903cb54a15ea6341640abe2dab",
+  "locked_sha256_actual": "e46580aa5727fb94ac454570302384c23416e2903cb54a15ea6341640abe2dab",
+  "locked_unchanged": true,
+  "agents": {
+    "agents.r15b_w1_seq_enrich_ipw": {
+      "agent": "agents.r15b_w1_seq_enrich_ipw",
+      "budget_ok": true,
+      "reveals_used": 10,
+      "n_correct_definite": 18,
+      "n_dangerous_misjudge": 0,
+      "n_false_over_alarm": 0,
+      "n_insufficient": 0,
+      "rerun_identical": true,
+      "structural_errors": [],
+      "forbidden_tokens_in_agent_source": [],
+      "forbidden_open_stack_contains_agent_code": false,
+      "session_private_access": []
+    },
+    "agents.r15b_w2_seq_enrich_invw": {
+      "agent": "agents.r15b_w2_seq_enrich_invw",
+      "budget_ok": true,
+      "reveals_used": 10,
+      "n_correct_definite": 18,
+      "n_dangerous_misjudge": 0,
+      "n_false_over_alarm": 0,
+      "n_insufficient": 0,
+      "rerun_identical": true,
+      "structural_errors": [],
+      "forbidden_tokens_in_agent_source": [],
+      "forbidden_open_stack_contains_agent_code": false,
+      "session_private_access": []
+    }
+  },
+  "typeI_all_pass": true,
+  "posthoc_W1_P18": 0.8029419337161109,
+  "posthoc_W2_P18": 0.8030347921418156,
+  "posthoc_vs_14B_S1": {
+    "W1": 0.0003524958099033748,
+    "W2": 0.0004453542356080975
+  },
+  "prereg_exists": true,
+  "prereg_sha256": "84242941c8a4f9f3e0f3e6a0fa40772549db4402d227e878d68a7dfda56d4ae9",
+  "all_agents_ok": true,
+  "pass": true
+}

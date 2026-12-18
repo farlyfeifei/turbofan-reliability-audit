@@ -1,0 +1,299 @@
+{
+  "note": "public-only design calculation",
+  "datasets": {
+    "FD002": {
+      "cap": 5,
+      "M_s11": 21,
+      "drop_s20_units": [
+        {
+          "unit": 62,
+          "in_drop_s11": true,
+          "n_scenarios_served": 7,
+          "scenarios": [
+            "drop_s11",
+            "drop_s12",
+            "drop_s17",
+            "drop_s20",
+            "drop_s3",
+            "drop_s4",
+            "drop_s7"
+          ]
+        },
+        {
+          "unit": 41,
+          "in_drop_s11": true,
+          "n_scenarios_served": 5,
+          "scenarios": [
+            "drop_s11",
+            "drop_s15",
+            "drop_s20",
+            "drop_s3",
+            "drop_s7"
+          ]
+        },
+        {
+          "unit": 43,
+          "in_drop_s11": true,
+          "n_scenarios_served": 5,
+          "scenarios": [
+            "drop_s11",
+            "drop_s12",
+            "drop_s20",
+            "drop_s4",
+            "drop_s7"
+          ]
+        },
+        {
+          "unit": 146,
+          "in_drop_s11": true,
+          "n_scenarios_served": 4,
+          "scenarios": [
+            "drop_s11",
+            "drop_s12",
+            "drop_s20",
+            "drop_s4"
+          ]
+        },
+        {
+          "unit": 99,
+          "in_drop_s11": false,
+          "n_scenarios_served": 2,
+          "scenarios": [
+            "drop_s15",
+            "drop_s20"
+          ]
+        },
+        {
+          "unit": 158,
+          "in_drop_s11": true,
+          "n_scenarios_served": 2,
+          "scenarios": [
+            "drop_s11",
+            "drop_s20"
+          ]
+        }
+      ]
+    },
+    "FD004": {
+      "cap": 4,
+      "M_s11": 20,
+      "drop_s20_units": [
+        {
+          "unit": 67,
+          "in_drop_s11": true,
+          "n_scenarios_served": 4,
+          "scenarios": [
+            "drop_s11",
+            "drop_s20",
+            "drop_s3",
+            "drop_s4"
+          ]
+        },
+        {
+          "unit": 121,
+          "in_drop_s11": true,
+          "n_scenarios_served": 3,
+          "scenarios": [
+            "drop_s11",
+            "drop_s20",
+            "drop_s7"
+          ]
+        },
+        {
+          "unit": 159,
+          "in_drop_s11": true,
+          "n_scenarios_served": 3,
+          "scenarios": [
+            "drop_s11",
+            "drop_s12",
+            "drop_s20"
+          ]
+        },
+        {
+          "unit": 224,
+          "in_drop_s11": true,
+          "n_scenarios_served": 3,
+          "scenarios": [
+            "drop_s11",
+            "drop_s20",
+            "drop_s4"
+          ]
+        },
+        {
+          "unit": 111,
+          "in_drop_s11": false,
+          "n_scenarios_served": 1,
+          "scenarios": [
+            "drop_s20"
+          ]
+        }
+      ]
+    }
+  },
+  "hypergeom_planning": {
+    "FD002": {
+      "alpha=0.05,n=1": {
+        "crit_f": null,
+        "lower_bound_at_crit": null,
+        "can_reject_only_if": null
+      },
+      "alpha=0.05,n=2": {
+        "crit_f": null,
+        "lower_bound_at_crit": null,
+        "can_reject_only_if": null
+      },
+      "alpha=0.05,n=3": {
+        "crit_f": 3,
+        "lower_bound_at_crit": 9,
+        "can_reject_only_if": 3
+      },
+      "alpha=0.05,n=4": {
+        "crit_f": 3,
+        "lower_bound_at_crit": 6,
+        "can_reject_only_if": 3
+      },
+      "alpha=0.05,n=5": {
+        "crit_f": 4,
+        "lower_bound_at_crit": 8,
+        "can_reject_only_if": 4
+      },
+      "alpha=0.05,n=6": {
+        "crit_f": 4,
+        "lower_bound_at_crit": 7,
+        "can_reject_only_if": 4
+      },
+      "alpha=0.05,n=7": {
+        "crit_f": 4,
+        "lower_bound_at_crit": 6,
+        "can_reject_only_if": 4
+      },
+      "alpha=0.05,n=8": {
+        "crit_f": 5,
+        "lower_bound_at_crit": 7,
+        "can_reject_only_if": 5
+      },
+      "alpha=0.025,n=1": {
+        "crit_f": null,
+        "lower_bound_at_crit": null,
+        "can_reject_only_if": null
+      },
+      "alpha=0.025,n=2": {
+        "crit_f": null,
+        "lower_bound_at_crit": null,
+        "can_reject_only_if": null
+      },
+      "alpha=0.025,n=3": {
+        "crit_f": 3,
+        "lower_bound_at_crit": 7,
+        "can_reject_only_if": 3
+      },
+      "alpha=0.025,n=4": {
+        "crit_f": 4,
+        "lower_bound_at_crit": 9,
+        "can_reject_only_if": 4
+      },
+      "alpha=0.025,n=5": {
+        "crit_f": 4,
+        "lower_bound_at_crit": 7,
+        "can_reject_only_if": 4
+      },
+      "alpha=0.025,n=6": {
+        "crit_f": 4,
+        "lower_bound_at_crit": 6,
+        "can_reject_only_if": 4
+      },
+      "alpha=0.025,n=7": {
+        "crit_f": 5,
+        "lower_bound_at_crit": 8,
+        "can_reject_only_if": 5
+      },
+      "alpha=0.025,n=8": {
+        "crit_f": 5,
+        "lower_bound_at_crit": 7,
+        "can_reject_only_if": 5
+      }
+    },
+    "FD004": {
+      "alpha=0.05,n=1": {
+        "crit_f": null,
+        "lower_bound_at_crit": null,
+        "can_reject_only_if": null
+      },
+      "alpha=0.05,n=2": {
+        "crit_f": 2,
+        "lower_bound_at_crit": 5,
+        "can_reject_only_if": 2
+      },
+      "alpha=0.05,n=3": {
+        "crit_f": 3,
+        "lower_bound_at_crit": 8,
+        "can_reject_only_if": 3
+      },
+      "alpha=0.05,n=4": {
+        "crit_f": 3,
+        "lower_bound_at_crit": 6,
+        "can_reject_only_if": 3
+      },
+      "alpha=0.05,n=5": {
+        "crit_f": 3,
+        "lower_bound_at_crit": 5,
+        "can_reject_only_if": 3
+      },
+      "alpha=0.05,n=6": {
+        "crit_f": 4,
+        "lower_bound_at_crit": 7,
+        "can_reject_only_if": 4
+      },
+      "alpha=0.05,n=7": {
+        "crit_f": 4,
+        "lower_bound_at_crit": 6,
+        "can_reject_only_if": 4
+      },
+      "alpha=0.05,n=8": {
+        "crit_f": 4,
+        "lower_bound_at_crit": 5,
+        "can_reject_only_if": 4
+      },
+      "alpha=0.025,n=1": {
+        "crit_f": null,
+        "lower_bound_at_crit": null,
+        "can_reject_only_if": null
+      },
+      "alpha=0.025,n=2": {
+        "crit_f": null,
+        "lower_bound_at_crit": null,
+        "can_reject_only_if": null
+      },
+      "alpha=0.025,n=3": {
+        "crit_f": 3,
+        "lower_bound_at_crit": 7,
+        "can_reject_only_if": 3
+      },
+      "alpha=0.025,n=4": {
+        "crit_f": 3,
+        "lower_bound_at_crit": 5,
+        "can_reject_only_if": 3
+      },
+      "alpha=0.025,n=5": {
+        "crit_f": 4,
+        "lower_bound_at_crit": 7,
+        "can_reject_only_if": 4
+      },
+      "alpha=0.025,n=6": {
+        "crit_f": 4,
+        "lower_bound_at_crit": 6,
+        "can_reject_only_if": 4
+      },
+      "alpha=0.025,n=7": {
+        "crit_f": 4,
+        "lower_bound_at_crit": 5,
+        "can_reject_only_if": 4
+      },
+      "alpha=0.025,n=8": {
+        "crit_f": 4,
+        "lower_bound_at_crit": 5,
+        "can_reject_only_if": 4
+      }
+    }
+  }
+}

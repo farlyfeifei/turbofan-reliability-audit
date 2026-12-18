@@ -1,0 +1,38 @@
+{
+  "note": "Exact max TypeI under H0:|K|<=cap; k_prev=0",
+  "alpha": 0.05,
+  "C": 0.8,
+  "FD002_n4_Q4": {
+    "typeI_count_fge3": 0.04952280073301116,
+    "W1_inv_pihat_t_star": 18.585383257423533,
+    "W1_typeI": 0.04952280073301116,
+    "W2_inv_w_t_star": 6.098410498816156,
+    "W2_typeI": 0.04952280073301116,
+    "seq_note": "Early-stop futility is conservative wrt enrich-R; efficacy f=3 subset of R; TypeI<=fixed-n enrich TypeI."
+  },
+  "FD004_n5_mild": {
+    "typeI_count_fge3": 0.04991282903135694,
+    "enrich": false
+  },
+  "FD004_n4_Q4": {
+    "typeI_count_fge3": 0.04921328093612105,
+    "enrich_inv_w_t_star": 9.719299597213034,
+    "enrich_typeI": 0.04921328093612105
+  },
+  "FD004_n3_Q4": {
+    "typeI_count_fge3": 0.013755657973243194
+  },
+  "FD004_n5_enrich_impossible": {
+    "slack": 8.717096864306606e-05,
+    "note": "design_public_15b_focused_n5.json: for gamma in [0,0.5], no t* admits any f=2 pair under exact max TypeI<=0.05"
+  },
+  "checks": {
+    "FD002_W1": true,
+    "FD002_W2": true,
+    "FD004_n5": true,
+    "FD004_n4": true,
+    "FD004_n3": true
+  },
+  "all_pass": true,
+  "elapsed_sec": 2.5
+}

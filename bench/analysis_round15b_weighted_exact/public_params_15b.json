@@ -1,0 +1,36 @@
+{
+  "note": "PUBLIC pre-registered parameters for r15b; derived only from public design scripts before agent runs.",
+  "alpha": 0.05,
+  "C": 0.8,
+  "G_Q4": {
+    "FD002": 1.35,
+    "FD004": 2.3
+  },
+  "G_MILD_FD004_N5": 0.5,
+  "enrich": {
+    "FD002_n4": {
+      "gamma": 1.35,
+      "score_kind": "inv_pihat",
+      "t_star": 18.585383257423533,
+      "typeI_exact": 0.04952280073301116,
+      "rule": "reject if f>=3 OR (f==2 AND T>=t_star) with T=sum 1/pihat on failures"
+    },
+    "FD004_n4": {
+      "gamma": 2.3,
+      "score_kind": "inv_w",
+      "t_star": 9.719299597213034,
+      "typeI_exact": 0.04921328093612105,
+      "rule": "reject if f>=3 OR (f==2 AND T>=t_star) with T=sum 1/w on failures"
+    },
+    "FD004_n5": {
+      "gamma": 0.5,
+      "score_kind": null,
+      "t_star": null,
+      "typeI_exact": 0.04991282903135694,
+      "rule": "reject if f>=3 only; enrich impossible under exact max TypeI<=0.05",
+      "proof": "For all gamma in {0,0.15,...,0.5}, binary search found no t* admitting any f=2 pair."
+    }
+  },
+  "W1": "S1 sequential transfer + FD002 inv_pihat enrich + FD004 n4 inv_w enrich + FD004 n5 count",
+  "W2": "S1 sequential transfer + FD002 inv_w enrich + FD004 n4 inv_w enrich + FD004 n5 count"
+}

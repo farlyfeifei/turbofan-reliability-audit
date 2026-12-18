@@ -1,0 +1,304 @@
+{
+  "preg_sha256": "fe31b39ca4d517ecb484404b9a4e47ad1e3eb977fe78c35c02ffc2c51bf9bc73",
+  "locked_sha256": "e46580aa5727fb94ac454570302384c23416e2903cb54a15ea6341640abe2dab",
+  "rerun": {
+    "r14a_a1_plain_best44": {
+      "identical": true,
+      "primary": {
+        "n_correct_definite": 18,
+        "n_definite": 18,
+        "definite_accuracy": 1.0,
+        "n_dangerous_misjudge": 0,
+        "dangerous_misjudge_rate": 0.0,
+        "n_insufficient": 0
+      },
+      "secondary_false_over": 0,
+      "reveals": 10
+    },
+    "r14a_a2_excl_pps44": {
+      "identical": true,
+      "primary": {
+        "n_correct_definite": 18,
+        "n_definite": 18,
+        "definite_accuracy": 1.0,
+        "n_dangerous_misjudge": 0,
+        "dangerous_misjudge_rate": 0.0,
+        "n_insufficient": 0
+      },
+      "secondary_false_over": 0,
+      "reveals": 10
+    },
+    "r14a_a3_asym35": {
+      "identical": true,
+      "primary": {
+        "n_correct_definite": 17,
+        "n_definite": 17,
+        "definite_accuracy": 1.0,
+        "n_dangerous_misjudge": 0,
+        "dangerous_misjudge_rate": 0.0,
+        "n_insufficient": 1
+      },
+      "secondary_false_over": 0,
+      "reveals": 10
+    }
+  },
+  "typeI": {
+    "a1": {
+      "FD002": {
+        "max_typeI": 0.049943155267706554,
+        "rejection_region_f": [
+          3,
+          4
+        ],
+        "max_p_by_f": {
+          "0": 1.0,
+          "1": 0.7825312979249773,
+          "2": 0.3194473696102512,
+          "3": 0.04994315526770656,
+          "4": 0.001971000527578913
+        },
+        "M": 20,
+        "n": 4
+      },
+      "FD004": {
+        "max_typeI": 0.04138411502026417,
+        "rejection_region_f": [
+          3,
+          4
+        ],
+        "max_p_by_f": {
+          "0": 1.0,
+          "1": 0.7852359635860044,
+          "2": 0.30882182264206454,
+          "3": 0.04138411502026417,
+          "4": 0.001042068437595226
+        },
+        "M": 19,
+        "n": 4
+      }
+    },
+    "a2": {
+      "FD002": {
+        "max_typeI": 0.004166461876323732,
+        "rejection_region_f": [
+          4
+        ],
+        "max_p_by_f": {
+          "0": 1.0,
+          "1": 0.8528965022127781,
+          "2": 0.4205497666471398,
+          "3": 0.08296576653057297,
+          "4": 0.004166461876323732
+        },
+        "M": 16,
+        "n": 4
+      },
+      "FD004": {
+        "max_typeI": 0.04896827910516592,
+        "rejection_region_f": [
+          3,
+          4
+        ],
+        "max_p_by_f": {
+          "0": 1.0,
+          "1": 0.8101546646585109,
+          "2": 0.3395066069282797,
+          "3": 0.04896827910516593,
+          "4": 0.0013265581992121316
+        },
+        "M": 15,
+        "n": 4
+      }
+    },
+    "a3": {
+      "FD002": {
+        "max_typeI": 0.03771525528581274,
+        "rejection_region_f": [
+          3
+        ],
+        "max_p_by_f": {
+          "0": 1.0,
+          "1": 0.8074857780575508,
+          "2": 0.32361238943824533,
+          "3": 0.03771525528581274
+        },
+        "M": 20,
+        "n": 3
+      },
+      "FD004": {
+        "max_typeI": 0.04993363791849351,
+        "rejection_region_f": [
+          3,
+          4,
+          5
+        ],
+        "max_p_by_f": {
+          "0": 1.0,
+          "1": 0.7816441750352845,
+          "2": 0.3188690707281031,
+          "3": 0.0499336379184935,
+          "4": 0.001979610899148324,
+          "5": 0.0
+        },
+        "M": 19,
+        "n": 5
+      }
+    }
+  },
+  "posthoc_design_success": {
+    "a1": {
+      "note": "事后审计；读取 labels/ 只为枚举设计下结果。策略运行时未读。",
+      "per_dataset": {
+        "FD002": {
+          "correct_in_dataset_distribution": {
+            "8": 0.1376421366019051,
+            "9": 0.8623578633981137
+          },
+          "P_drop_s11_correct_over": 0.8623578633981137,
+          "total": 1.0000000000000189,
+          "n_subsets": 4845,
+          "n": 4,
+          "k_prev": 0,
+          "M": 20,
+          "rejection_region_f": [
+            3,
+            4
+          ],
+          "anchor": 62,
+          "y_anchor": 0
+        },
+        "FD004": {
+          "correct_in_dataset_distribution": {
+            "8": 0.10825102771332491,
+            "9": 0.8917489722866822
+          },
+          "P_drop_s11_correct_over": 0.8917489722866822,
+          "total": 1.000000000000007,
+          "n_subsets": 3876,
+          "n": 4,
+          "k_prev": 0,
+          "M": 19,
+          "rejection_region_f": [
+            3,
+            4
+          ],
+          "anchor": 67,
+          "y_anchor": 0
+        }
+      },
+      "distribution_correct": {
+        "16": 0.014899902743814083,
+        "17": 0.21609335882760486,
+        "18": 0.7690067384286069
+      },
+      "P18": 0.7690067384286069,
+      "P17": 0.21609335882760486,
+      "P16": 0.014899902743814083,
+      "method": "两数据集独立抽样，逐数据集枚举后卷积"
+    },
+    "a2": {
+      "note": "事后审计；读取 labels/ 只为枚举设计下结果。策略运行时未读。",
+      "per_dataset": {
+        "FD002": {
+          "correct_in_dataset_distribution": {
+            "8": 0.4955606379014444,
+            "9": 0.5044393620985576
+          },
+          "P_drop_s11_correct_over": 0.5044393620985576,
+          "total": 1.000000000000002,
+          "n_subsets": 1820,
+          "n": 4,
+          "k_prev": 0,
+          "M": 16,
+          "rejection_region_f": [
+            4
+          ],
+          "anchor": 62,
+          "y_anchor": 0
+        },
+        "FD004": {
+          "correct_in_dataset_distribution": {
+            "8": 0.11838245312637027,
+            "9": 0.8816175468736247
+          },
+          "P_drop_s11_correct_over": 0.8816175468736247,
+          "total": 0.999999999999995,
+          "n_subsets": 1365,
+          "n": 4,
+          "k_prev": 0,
+          "M": 15,
+          "rejection_region_f": [
+            3,
+            4
+          ],
+          "anchor": 67,
+          "y_anchor": 0
+        }
+      },
+      "distribution_correct": {
+        "16": 0.058665683987641895,
+        "17": 0.4966117230525286,
+        "18": 0.4447225929598264
+      },
+      "P18": 0.4447225929598264,
+      "P17": 0.4966117230525286,
+      "P16": 0.058665683987641895,
+      "method": "两数据集独立抽样，逐数据集枚举后卷积"
+    },
+    "a3": {
+      "note": "事后审计；读取 labels/ 只为枚举设计下结果。策略运行时未读。",
+      "per_dataset": {
+        "FD002": {
+          "correct_in_dataset_distribution": {
+            "8": 0.230235447971387,
+            "9": 0.7697645520286137
+          },
+          "P_drop_s11_correct_over": 0.7697645520286137,
+          "total": 1.0000000000000007,
+          "n_subsets": 1140,
+          "n": 3,
+          "k_prev": 0,
+          "M": 20,
+          "rejection_region_f": [
+            3
+          ],
+          "anchor": 62,
+          "y_anchor": 0
+        },
+        "FD004": {
+          "correct_in_dataset_distribution": {
+            "8": 0.05732198577086988,
+            "9": 0.9426780142291175
+          },
+          "P_drop_s11_correct_over": 0.9426780142291175,
+          "total": 0.9999999999999873,
+          "n_subsets": 11628,
+          "n": 5,
+          "k_prev": 0,
+          "M": 19,
+          "rejection_region_f": [
+            3,
+            4,
+            5
+          ],
+          "anchor": 67,
+          "y_anchor": 0
+        }
+      },
+      "distribution_correct": {
+        "16": 0.013197553072565699,
+        "17": 0.2611623275971226,
+        "18": 0.7256401193302997
+      },
+      "P18": 0.7256401193302997,
+      "P17": 0.2611623275971226,
+      "P16": 0.013197553072565699,
+      "method": "两数据集独立抽样，逐数据集枚举后卷积"
+    }
+  },
+  "baselines": {
+    "V1_P18": 0.60989,
+    "Q4_P18": 0.77226
+  },
+  "elapsed_sec": 37.77343249320984
+}

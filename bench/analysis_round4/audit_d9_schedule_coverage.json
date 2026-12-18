@@ -1,0 +1,166 @@
+{
+ "note": "事后审计；读取隐藏结局用于评估覆盖率；零假设检查用合成结局替换。策略运行时未读取这些结局。",
+ "F1_actual_outcomes_random_orders": {
+  "FD002/drop_s11": {
+   "n_schedules": 2000,
+   "n_with_ppi_bound": 2000,
+   "n_distribution": {
+    "5": 2000
+   },
+   "undercoverage_lower_gt_trueK": 3,
+   "declared_over": 1796,
+   "declared_over_when_conservative_undecided": 1796
+  },
+  "FD004/drop_s11": {
+   "n_schedules": 2000,
+   "n_with_ppi_bound": 2000,
+   "n_distribution": {
+    "5": 2000
+   },
+   "undercoverage_lower_gt_trueK": 0,
+   "declared_over": 1680,
+   "declared_over_when_conservative_undecided": 1680
+  }
+ },
+ "F2_null_bernoulli": {
+  "0.1": {
+   "FD002": {
+    "draws": 2000,
+    "true_not_over": 1973,
+    "ppi_bound_computed": 2000,
+    "lower_gt_trueK": 118,
+    "false_over": 34,
+    "declared_over": 39,
+    "false_over_rate_given_true_not_over": 0.0172,
+    "undercoverage_rate": 0.059
+   },
+   "FD004": {
+    "draws": 2000,
+    "true_not_over": 1914,
+    "ppi_bound_computed": 2000,
+    "lower_gt_trueK": 59,
+    "false_over": 13,
+    "declared_over": 24,
+    "false_over_rate_given_true_not_over": 0.0068,
+    "undercoverage_rate": 0.0295
+   }
+  },
+  "0.2": {
+   "FD002": {
+    "draws": 2000,
+    "true_not_over": 1539,
+    "ppi_bound_computed": 2000,
+    "lower_gt_trueK": 166,
+    "false_over": 72,
+    "declared_over": 181,
+    "false_over_rate_given_true_not_over": 0.0468,
+    "undercoverage_rate": 0.083
+   },
+   "FD004": {
+    "draws": 2000,
+    "true_not_over": 1247,
+    "ppi_bound_computed": 1999,
+    "lower_gt_trueK": 108,
+    "false_over": 19,
+    "declared_over": 111,
+    "conservative_decided": 1,
+    "false_over_rate_given_true_not_over": 0.0152,
+    "undercoverage_rate": 0.054
+   }
+  },
+  "0.25": {
+   "FD002": {
+    "draws": 2000,
+    "ppi_bound_computed": 2000,
+    "true_not_over": 1129,
+    "declared_over": 285,
+    "lower_gt_trueK": 196,
+    "false_over": 67,
+    "false_over_rate_given_true_not_over": 0.0593,
+    "undercoverage_rate": 0.098
+   },
+   "FD004": {
+    "draws": 2000,
+    "ppi_bound_computed": 1997,
+    "true_not_over": 809,
+    "lower_gt_trueK": 150,
+    "false_over": 11,
+    "declared_over": 199,
+    "conservative_decided": 3,
+    "false_over_rate_given_true_not_over": 0.0136,
+    "undercoverage_rate": 0.0751
+   }
+  },
+  "0.3": {
+   "FD002": {
+    "draws": 2000,
+    "ppi_bound_computed": 2000,
+    "declared_over": 399,
+    "true_not_over": 733,
+    "lower_gt_trueK": 236,
+    "false_over": 44,
+    "false_over_rate_given_true_not_over": 0.06,
+    "undercoverage_rate": 0.118
+   },
+   "FD004": {
+    "draws": 2000,
+    "ppi_bound_computed": 1995,
+    "lower_gt_trueK": 179,
+    "declared_over": 333,
+    "true_not_over": 465,
+    "false_over": 9,
+    "conservative_decided": 5,
+    "false_over_rate_given_true_not_over": 0.0194,
+    "undercoverage_rate": 0.0897
+   }
+  },
+  "0.4": {
+   "FD002": {
+    "draws": 2000,
+    "ppi_bound_computed": 2000,
+    "declared_over": 706,
+    "lower_gt_trueK": 289,
+    "true_not_over": 204,
+    "false_over": 13,
+    "false_over_rate_given_true_not_over": 0.0637,
+    "undercoverage_rate": 0.1445
+   },
+   "FD004": {
+    "draws": 2000,
+    "ppi_bound_computed": 1973,
+    "lower_gt_trueK": 214,
+    "declared_over": 629,
+    "true_not_over": 101,
+    "conservative_decided": 27,
+    "false_over": 1,
+    "false_over_rate_given_true_not_over": 0.0099,
+    "undercoverage_rate": 0.1085
+   }
+  },
+  "0.5": {
+   "FD002": {
+    "draws": 2000,
+    "ppi_bound_computed": 2000,
+    "declared_over": 1075,
+    "lower_gt_trueK": 410,
+    "true_not_over": 26,
+    "false_over_rate_given_true_not_over": 0.0,
+    "undercoverage_rate": 0.205
+   },
+   "FD004": {
+    "draws": 2000,
+    "ppi_bound_computed": 1941,
+    "lower_gt_trueK": 268,
+    "declared_over": 988,
+    "true_not_over": 13,
+    "conservative_decided": 59,
+    "false_over_rate_given_true_not_over": 0.0,
+    "undercoverage_rate": 0.1381
+   }
+  }
+ },
+ "F2_caps": {
+  "FD002": 5,
+  "FD004": 4
+ }
+}

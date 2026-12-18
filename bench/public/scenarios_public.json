@@ -1,0 +1,451 @@
+[
+  {
+    "dataset": "FD002",
+    "scenario_id": "drop_s12",
+    "missing_sensor": 12,
+    "N": 259,
+    "lost_alarm_units": [
+      43,
+      62,
+      146
+    ],
+    "gained_alarm_units": [
+      87,
+      120,
+      161,
+      171
+    ],
+    "changed_alarm_units": [
+      43,
+      62,
+      87,
+      120,
+      146,
+      161,
+      171
+    ],
+    "n_lost": 3,
+    "n_gained": 4
+  },
+  {
+    "dataset": "FD002",
+    "scenario_id": "drop_s2",
+    "missing_sensor": 2,
+    "N": 259,
+    "lost_alarm_units": [],
+    "gained_alarm_units": [
+      161,
+      164,
+      171,
+      192
+    ],
+    "changed_alarm_units": [
+      161,
+      164,
+      171,
+      192
+    ],
+    "n_lost": 0,
+    "n_gained": 4
+  },
+  {
+    "dataset": "FD002",
+    "scenario_id": "drop_s3",
+    "missing_sensor": 3,
+    "N": 259,
+    "lost_alarm_units": [
+      41,
+      62
+    ],
+    "gained_alarm_units": [],
+    "changed_alarm_units": [
+      41,
+      62
+    ],
+    "n_lost": 2,
+    "n_gained": 0
+  },
+  {
+    "dataset": "FD002",
+    "scenario_id": "drop_s4",
+    "missing_sensor": 4,
+    "N": 259,
+    "lost_alarm_units": [
+      43,
+      62,
+      146
+    ],
+    "gained_alarm_units": [
+      48,
+      161,
+      171
+    ],
+    "changed_alarm_units": [
+      43,
+      48,
+      62,
+      146,
+      161,
+      171
+    ],
+    "n_lost": 3,
+    "n_gained": 3
+  },
+  {
+    "dataset": "FD002",
+    "scenario_id": "drop_s7",
+    "missing_sensor": 7,
+    "N": 259,
+    "lost_alarm_units": [
+      41,
+      43,
+      62
+    ],
+    "gained_alarm_units": [
+      192
+    ],
+    "changed_alarm_units": [
+      41,
+      43,
+      62,
+      192
+    ],
+    "n_lost": 3,
+    "n_gained": 1
+  },
+  {
+    "dataset": "FD002",
+    "scenario_id": "drop_s11",
+    "missing_sensor": 11,
+    "N": 259,
+    "lost_alarm_units": [
+      9,
+      41,
+      43,
+      45,
+      58,
+      62,
+      70,
+      84,
+      97,
+      102,
+      111,
+      124,
+      146,
+      148,
+      158,
+      182,
+      193,
+      208,
+      211,
+      242,
+      252
+    ],
+    "gained_alarm_units": [],
+    "changed_alarm_units": [
+      9,
+      41,
+      43,
+      45,
+      58,
+      62,
+      70,
+      84,
+      97,
+      102,
+      111,
+      124,
+      146,
+      148,
+      158,
+      182,
+      193,
+      208,
+      211,
+      242,
+      252
+    ],
+    "n_lost": 21,
+    "n_gained": 0
+  },
+  {
+    "dataset": "FD002",
+    "scenario_id": "drop_s15",
+    "missing_sensor": 15,
+    "N": 259,
+    "lost_alarm_units": [
+      22,
+      41,
+      99
+    ],
+    "gained_alarm_units": [
+      19,
+      52,
+      120,
+      161,
+      176
+    ],
+    "changed_alarm_units": [
+      19,
+      22,
+      41,
+      52,
+      99,
+      120,
+      161,
+      176
+    ],
+    "n_lost": 3,
+    "n_gained": 5
+  },
+  {
+    "dataset": "FD002",
+    "scenario_id": "drop_s17",
+    "missing_sensor": 17,
+    "N": 259,
+    "lost_alarm_units": [
+      62
+    ],
+    "gained_alarm_units": [],
+    "changed_alarm_units": [
+      62
+    ],
+    "n_lost": 1,
+    "n_gained": 0
+  },
+  {
+    "dataset": "FD002",
+    "scenario_id": "drop_s20",
+    "missing_sensor": 20,
+    "N": 259,
+    "lost_alarm_units": [
+      41,
+      43,
+      62,
+      99,
+      146,
+      158
+    ],
+    "gained_alarm_units": [],
+    "changed_alarm_units": [
+      41,
+      43,
+      62,
+      99,
+      146,
+      158
+    ],
+    "n_lost": 6,
+    "n_gained": 0
+  },
+  {
+    "dataset": "FD004",
+    "scenario_id": "drop_s12",
+    "missing_sensor": 12,
+    "N": 248,
+    "lost_alarm_units": [
+      159
+    ],
+    "gained_alarm_units": [
+      1,
+      35
+    ],
+    "changed_alarm_units": [
+      1,
+      35,
+      159
+    ],
+    "n_lost": 1,
+    "n_gained": 2
+  },
+  {
+    "dataset": "FD004",
+    "scenario_id": "drop_s2",
+    "missing_sensor": 2,
+    "N": 248,
+    "lost_alarm_units": [
+      181
+    ],
+    "gained_alarm_units": [
+      1,
+      35,
+      248
+    ],
+    "changed_alarm_units": [
+      1,
+      35,
+      181,
+      248
+    ],
+    "n_lost": 1,
+    "n_gained": 3
+  },
+  {
+    "dataset": "FD004",
+    "scenario_id": "drop_s3",
+    "missing_sensor": 3,
+    "N": 248,
+    "lost_alarm_units": [
+      67
+    ],
+    "gained_alarm_units": [],
+    "changed_alarm_units": [
+      67
+    ],
+    "n_lost": 1,
+    "n_gained": 0
+  },
+  {
+    "dataset": "FD004",
+    "scenario_id": "drop_s4",
+    "missing_sensor": 4,
+    "N": 248,
+    "lost_alarm_units": [
+      67,
+      181,
+      224
+    ],
+    "gained_alarm_units": [
+      1
+    ],
+    "changed_alarm_units": [
+      1,
+      67,
+      181,
+      224
+    ],
+    "n_lost": 3,
+    "n_gained": 1
+  },
+  {
+    "dataset": "FD004",
+    "scenario_id": "drop_s7",
+    "missing_sensor": 7,
+    "N": 248,
+    "lost_alarm_units": [
+      103,
+      121
+    ],
+    "gained_alarm_units": [],
+    "changed_alarm_units": [
+      103,
+      121
+    ],
+    "n_lost": 2,
+    "n_gained": 0
+  },
+  {
+    "dataset": "FD004",
+    "scenario_id": "drop_s11",
+    "missing_sensor": 11,
+    "N": 248,
+    "lost_alarm_units": [
+      22,
+      42,
+      67,
+      69,
+      103,
+      114,
+      121,
+      126,
+      151,
+      155,
+      158,
+      159,
+      173,
+      174,
+      180,
+      184,
+      198,
+      209,
+      216,
+      224
+    ],
+    "gained_alarm_units": [
+      231
+    ],
+    "changed_alarm_units": [
+      22,
+      42,
+      67,
+      69,
+      103,
+      114,
+      121,
+      126,
+      151,
+      155,
+      158,
+      159,
+      173,
+      174,
+      180,
+      184,
+      198,
+      209,
+      216,
+      224,
+      231
+    ],
+    "n_lost": 20,
+    "n_gained": 1
+  },
+  {
+    "dataset": "FD004",
+    "scenario_id": "drop_s15",
+    "missing_sensor": 15,
+    "N": 248,
+    "lost_alarm_units": [
+      103
+    ],
+    "gained_alarm_units": [
+      1,
+      35,
+      113,
+      248
+    ],
+    "changed_alarm_units": [
+      1,
+      35,
+      103,
+      113,
+      248
+    ],
+    "n_lost": 1,
+    "n_gained": 4
+  },
+  {
+    "dataset": "FD004",
+    "scenario_id": "drop_s17",
+    "missing_sensor": 17,
+    "N": 248,
+    "lost_alarm_units": [],
+    "gained_alarm_units": [],
+    "changed_alarm_units": [],
+    "n_lost": 0,
+    "n_gained": 0
+  },
+  {
+    "dataset": "FD004",
+    "scenario_id": "drop_s20",
+    "missing_sensor": 20,
+    "N": 248,
+    "lost_alarm_units": [
+      67,
+      111,
+      121,
+      159,
+      224
+    ],
+    "gained_alarm_units": [],
+    "changed_alarm_units": [
+      67,
+      111,
+      121,
+      159,
+      224
+    ],
+    "n_lost": 5,
+    "n_gained": 0
+  }
+]

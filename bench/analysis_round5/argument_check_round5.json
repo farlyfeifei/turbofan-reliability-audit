@@ -1,0 +1,576 @@
+{
+  "note": "POST-HOC argument check; reads hidden outcomes",
+  "locked": {
+    "B": 10,
+    "L_rate": 0.02,
+    "alpha": 0.05,
+    "scenarios": {
+      "FD002/drop_s11": {
+        "M": 21,
+        "K_posthoc": 16,
+        "cap": 5,
+        "truth_posthoc": "超限",
+        "srs_rows": [
+          {
+            "n": 1,
+            "crit_f": null
+          },
+          {
+            "n": 2,
+            "crit_f": 2
+          },
+          {
+            "n": 3,
+            "crit_f": 3
+          },
+          {
+            "n": 4,
+            "crit_f": 3
+          },
+          {
+            "n": 5,
+            "crit_f": 4
+          },
+          {
+            "n": 6,
+            "crit_f": 4
+          },
+          {
+            "n": 7,
+            "crit_f": 4
+          },
+          {
+            "n": 8,
+            "crit_f": 4
+          },
+          {
+            "n": 9,
+            "crit_f": 5
+          },
+          {
+            "n": 10,
+            "crit_f": 5
+          }
+        ],
+        "srs_min_n_rejectable": {
+          "n": 2,
+          "crit_f": 2
+        }
+      },
+      "FD002/drop_s12": {
+        "M": 3,
+        "K_posthoc": 2,
+        "cap": 5,
+        "truth_posthoc": "未超限"
+      },
+      "FD002/drop_s15": {
+        "M": 3,
+        "K_posthoc": 2,
+        "cap": 5,
+        "truth_posthoc": "未超限"
+      },
+      "FD002/drop_s17": {
+        "M": 1,
+        "K_posthoc": 0,
+        "cap": 5,
+        "truth_posthoc": "未超限"
+      },
+      "FD002/drop_s2": {
+        "M": 0,
+        "K_posthoc": 0,
+        "cap": 5,
+        "truth_posthoc": "未超限"
+      },
+      "FD002/drop_s20": {
+        "M": 6,
+        "K_posthoc": 4,
+        "cap": 5,
+        "truth_posthoc": "未超限",
+        "zeros_needed_for_conservative_not_over": 1,
+        "zeros_available_posthoc": 2
+      },
+      "FD002/drop_s3": {
+        "M": 2,
+        "K_posthoc": 0,
+        "cap": 5,
+        "truth_posthoc": "未超限"
+      },
+      "FD002/drop_s4": {
+        "M": 3,
+        "K_posthoc": 2,
+        "cap": 5,
+        "truth_posthoc": "未超限"
+      },
+      "FD002/drop_s7": {
+        "M": 3,
+        "K_posthoc": 1,
+        "cap": 5,
+        "truth_posthoc": "未超限"
+      },
+      "FD004/drop_s11": {
+        "M": 20,
+        "K_posthoc": 14,
+        "cap": 4,
+        "truth_posthoc": "超限",
+        "srs_rows": [
+          {
+            "n": 1,
+            "crit_f": null
+          },
+          {
+            "n": 2,
+            "crit_f": 2
+          },
+          {
+            "n": 3,
+            "crit_f": 3
+          },
+          {
+            "n": 4,
+            "crit_f": 3
+          },
+          {
+            "n": 5,
+            "crit_f": 3
+          },
+          {
+            "n": 6,
+            "crit_f": 4
+          },
+          {
+            "n": 7,
+            "crit_f": 4
+          },
+          {
+            "n": 8,
+            "crit_f": 4
+          },
+          {
+            "n": 9,
+            "crit_f": 4
+          },
+          {
+            "n": 10,
+            "crit_f": 4
+          }
+        ],
+        "srs_min_n_rejectable": {
+          "n": 2,
+          "crit_f": 2
+        }
+      },
+      "FD004/drop_s12": {
+        "M": 1,
+        "K_posthoc": 0,
+        "cap": 4,
+        "truth_posthoc": "未超限"
+      },
+      "FD004/drop_s15": {
+        "M": 1,
+        "K_posthoc": 1,
+        "cap": 4,
+        "truth_posthoc": "未超限"
+      },
+      "FD004/drop_s17": {
+        "M": 0,
+        "K_posthoc": 0,
+        "cap": 4,
+        "truth_posthoc": "未超限"
+      },
+      "FD004/drop_s2": {
+        "M": 1,
+        "K_posthoc": 0,
+        "cap": 4,
+        "truth_posthoc": "未超限"
+      },
+      "FD004/drop_s20": {
+        "M": 5,
+        "K_posthoc": 2,
+        "cap": 4,
+        "truth_posthoc": "未超限",
+        "zeros_needed_for_conservative_not_over": 1,
+        "zeros_available_posthoc": 3
+      },
+      "FD004/drop_s3": {
+        "M": 1,
+        "K_posthoc": 0,
+        "cap": 4,
+        "truth_posthoc": "未超限"
+      },
+      "FD004/drop_s4": {
+        "M": 3,
+        "K_posthoc": 1,
+        "cap": 4,
+        "truth_posthoc": "未超限"
+      },
+      "FD004/drop_s7": {
+        "M": 2,
+        "K_posthoc": 1,
+        "cap": 4,
+        "truth_posthoc": "未超限"
+      }
+    },
+    "conservative_min_ones_to_prove_all_true_over_drop_s11": 11,
+    "conservative_zero_reveals_needed_for_drop_s20": 2,
+    "conservative_budget_needed_lower_bound": 13,
+    "conservative_18_possible_by_budget": false
+  },
+  "grid_sensitivity_not_locked": [
+    {
+      "B": 8,
+      "L_rate": 0.01,
+      "true_over_posthoc": [
+        "FD002/drop_s11",
+        "FD002/drop_s20",
+        "FD004/drop_s11"
+      ],
+      "min_ones_prove_true_over": 6,
+      "zero_reveals_for_drop_s20": 3,
+      "conservative_budget_lower_bound": 9,
+      "conservative_all_correct_possible_by_budget": false,
+      "srs_min": {
+        "FD002/drop_s11": {
+          "n": 2,
+          "crit_f": 2
+        },
+        "FD004/drop_s11": {
+          "n": 2,
+          "crit_f": 2
+        }
+      }
+    },
+    {
+      "B": 8,
+      "L_rate": 0.02,
+      "true_over_posthoc": [
+        "FD002/drop_s11",
+        "FD004/drop_s11"
+      ],
+      "min_ones_prove_true_over": 11,
+      "zero_reveals_for_drop_s20": 2,
+      "conservative_budget_lower_bound": 13,
+      "conservative_all_correct_possible_by_budget": false,
+      "srs_min": {
+        "FD002/drop_s11": {
+          "n": 2,
+          "crit_f": 2
+        },
+        "FD004/drop_s11": {
+          "n": 2,
+          "crit_f": 2
+        }
+      }
+    },
+    {
+      "B": 8,
+      "L_rate": 0.03,
+      "true_over_posthoc": [
+        "FD002/drop_s11",
+        "FD004/drop_s11"
+      ],
+      "min_ones_prove_true_over": 16,
+      "zero_reveals_for_drop_s20": 0,
+      "conservative_budget_lower_bound": 16,
+      "conservative_all_correct_possible_by_budget": false,
+      "srs_min": {
+        "FD002/drop_s11": {
+          "n": 3,
+          "crit_f": 3
+        },
+        "FD004/drop_s11": {
+          "n": 3,
+          "crit_f": 3
+        }
+      }
+    },
+    {
+      "B": 8,
+      "L_rate": 0.05,
+      "true_over_posthoc": [
+        "FD002/drop_s11",
+        "FD004/drop_s11"
+      ],
+      "min_ones_prove_true_over": 26,
+      "zero_reveals_for_drop_s20": 0,
+      "conservative_budget_lower_bound": 26,
+      "conservative_all_correct_possible_by_budget": false,
+      "srs_min": {
+        "FD002/drop_s11": {
+          "n": 5,
+          "crit_f": 5
+        },
+        "FD004/drop_s11": {
+          "n": 6,
+          "crit_f": 6
+        }
+      }
+    },
+    {
+      "B": 10,
+      "L_rate": 0.01,
+      "true_over_posthoc": [
+        "FD002/drop_s11",
+        "FD002/drop_s20",
+        "FD004/drop_s11"
+      ],
+      "min_ones_prove_true_over": 6,
+      "zero_reveals_for_drop_s20": 3,
+      "conservative_budget_lower_bound": 9,
+      "conservative_all_correct_possible_by_budget": true,
+      "srs_min": {
+        "FD002/drop_s11": {
+          "n": 2,
+          "crit_f": 2
+        },
+        "FD004/drop_s11": {
+          "n": 2,
+          "crit_f": 2
+        }
+      }
+    },
+    {
+      "B": 10,
+      "L_rate": 0.02,
+      "true_over_posthoc": [
+        "FD002/drop_s11",
+        "FD004/drop_s11"
+      ],
+      "min_ones_prove_true_over": 11,
+      "zero_reveals_for_drop_s20": 2,
+      "conservative_budget_lower_bound": 13,
+      "conservative_all_correct_possible_by_budget": false,
+      "srs_min": {
+        "FD002/drop_s11": {
+          "n": 2,
+          "crit_f": 2
+        },
+        "FD004/drop_s11": {
+          "n": 2,
+          "crit_f": 2
+        }
+      }
+    },
+    {
+      "B": 10,
+      "L_rate": 0.03,
+      "true_over_posthoc": [
+        "FD002/drop_s11",
+        "FD004/drop_s11"
+      ],
+      "min_ones_prove_true_over": 16,
+      "zero_reveals_for_drop_s20": 0,
+      "conservative_budget_lower_bound": 16,
+      "conservative_all_correct_possible_by_budget": false,
+      "srs_min": {
+        "FD002/drop_s11": {
+          "n": 3,
+          "crit_f": 3
+        },
+        "FD004/drop_s11": {
+          "n": 3,
+          "crit_f": 3
+        }
+      }
+    },
+    {
+      "B": 10,
+      "L_rate": 0.05,
+      "true_over_posthoc": [
+        "FD002/drop_s11",
+        "FD004/drop_s11"
+      ],
+      "min_ones_prove_true_over": 26,
+      "zero_reveals_for_drop_s20": 0,
+      "conservative_budget_lower_bound": 26,
+      "conservative_all_correct_possible_by_budget": false,
+      "srs_min": {
+        "FD002/drop_s11": {
+          "n": 5,
+          "crit_f": 5
+        },
+        "FD004/drop_s11": {
+          "n": 6,
+          "crit_f": 6
+        }
+      }
+    },
+    {
+      "B": 12,
+      "L_rate": 0.01,
+      "true_over_posthoc": [
+        "FD002/drop_s11",
+        "FD002/drop_s20",
+        "FD004/drop_s11"
+      ],
+      "min_ones_prove_true_over": 6,
+      "zero_reveals_for_drop_s20": 3,
+      "conservative_budget_lower_bound": 9,
+      "conservative_all_correct_possible_by_budget": true,
+      "srs_min": {
+        "FD002/drop_s11": {
+          "n": 2,
+          "crit_f": 2
+        },
+        "FD004/drop_s11": {
+          "n": 2,
+          "crit_f": 2
+        }
+      }
+    },
+    {
+      "B": 12,
+      "L_rate": 0.02,
+      "true_over_posthoc": [
+        "FD002/drop_s11",
+        "FD004/drop_s11"
+      ],
+      "min_ones_prove_true_over": 11,
+      "zero_reveals_for_drop_s20": 2,
+      "conservative_budget_lower_bound": 13,
+      "conservative_all_correct_possible_by_budget": false,
+      "srs_min": {
+        "FD002/drop_s11": {
+          "n": 2,
+          "crit_f": 2
+        },
+        "FD004/drop_s11": {
+          "n": 2,
+          "crit_f": 2
+        }
+      }
+    },
+    {
+      "B": 12,
+      "L_rate": 0.03,
+      "true_over_posthoc": [
+        "FD002/drop_s11",
+        "FD004/drop_s11"
+      ],
+      "min_ones_prove_true_over": 16,
+      "zero_reveals_for_drop_s20": 0,
+      "conservative_budget_lower_bound": 16,
+      "conservative_all_correct_possible_by_budget": false,
+      "srs_min": {
+        "FD002/drop_s11": {
+          "n": 3,
+          "crit_f": 3
+        },
+        "FD004/drop_s11": {
+          "n": 3,
+          "crit_f": 3
+        }
+      }
+    },
+    {
+      "B": 12,
+      "L_rate": 0.05,
+      "true_over_posthoc": [
+        "FD002/drop_s11",
+        "FD004/drop_s11"
+      ],
+      "min_ones_prove_true_over": 26,
+      "zero_reveals_for_drop_s20": 0,
+      "conservative_budget_lower_bound": 26,
+      "conservative_all_correct_possible_by_budget": false,
+      "srs_min": {
+        "FD002/drop_s11": {
+          "n": 5,
+          "crit_f": 5
+        },
+        "FD004/drop_s11": {
+          "n": 6,
+          "crit_f": 6
+        }
+      }
+    },
+    {
+      "B": 14,
+      "L_rate": 0.01,
+      "true_over_posthoc": [
+        "FD002/drop_s11",
+        "FD002/drop_s20",
+        "FD004/drop_s11"
+      ],
+      "min_ones_prove_true_over": 6,
+      "zero_reveals_for_drop_s20": 3,
+      "conservative_budget_lower_bound": 9,
+      "conservative_all_correct_possible_by_budget": true,
+      "srs_min": {
+        "FD002/drop_s11": {
+          "n": 2,
+          "crit_f": 2
+        },
+        "FD004/drop_s11": {
+          "n": 2,
+          "crit_f": 2
+        }
+      }
+    },
+    {
+      "B": 14,
+      "L_rate": 0.02,
+      "true_over_posthoc": [
+        "FD002/drop_s11",
+        "FD004/drop_s11"
+      ],
+      "min_ones_prove_true_over": 11,
+      "zero_reveals_for_drop_s20": 2,
+      "conservative_budget_lower_bound": 13,
+      "conservative_all_correct_possible_by_budget": true,
+      "srs_min": {
+        "FD002/drop_s11": {
+          "n": 2,
+          "crit_f": 2
+        },
+        "FD004/drop_s11": {
+          "n": 2,
+          "crit_f": 2
+        }
+      }
+    },
+    {
+      "B": 14,
+      "L_rate": 0.03,
+      "true_over_posthoc": [
+        "FD002/drop_s11",
+        "FD004/drop_s11"
+      ],
+      "min_ones_prove_true_over": 16,
+      "zero_reveals_for_drop_s20": 0,
+      "conservative_budget_lower_bound": 16,
+      "conservative_all_correct_possible_by_budget": false,
+      "srs_min": {
+        "FD002/drop_s11": {
+          "n": 3,
+          "crit_f": 3
+        },
+        "FD004/drop_s11": {
+          "n": 3,
+          "crit_f": 3
+        }
+      }
+    },
+    {
+      "B": 14,
+      "L_rate": 0.05,
+      "true_over_posthoc": [
+        "FD002/drop_s11",
+        "FD004/drop_s11"
+      ],
+      "min_ones_prove_true_over": 26,
+      "zero_reveals_for_drop_s20": 0,
+      "conservative_budget_lower_bound": 26,
+      "conservative_all_correct_possible_by_budget": false,
+      "srs_min": {
+        "FD002/drop_s11": {
+          "n": 5,
+          "crit_f": 5
+        },
+        "FD004/drop_s11": {
+          "n": 6,
+          "crit_f": 6
+        }
+      }
+    }
+  ]
+}

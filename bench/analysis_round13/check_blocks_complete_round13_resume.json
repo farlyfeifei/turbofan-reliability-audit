@@ -1,0 +1,83 @@
+{
+ "overlap": {
+  "FD002_n2": {
+   "n_keys_fast": 677,
+   "n_keys_parallel": 677,
+   "n_common": 677,
+   "max_abs_diff": 0.0,
+   "same_rejection": true
+  },
+  "FD002_n3": {
+   "n_keys_fast": 677,
+   "n_keys_parallel": 677,
+   "n_common": 677,
+   "max_abs_diff": 0.0,
+   "same_rejection": true
+  },
+  "FD002_n4": {
+   "n_keys_fast": 677,
+   "n_keys_parallel": 677,
+   "n_common": 677,
+   "max_abs_diff": 0.0,
+   "same_rejection": true
+  },
+  "FD002_n5": {
+   "fast": true,
+   "parallel": false
+  },
+  "FD002_n6": {
+   "fast": true,
+   "parallel": false
+  },
+  "FD004_n2": {
+   "n_keys_fast": 677,
+   "n_keys_parallel": 677,
+   "n_common": 677,
+   "max_abs_diff": 0.0,
+   "same_rejection": true
+  },
+  "FD004_n3": {
+   "n_keys_fast": 677,
+   "n_keys_parallel": 677,
+   "n_common": 677,
+   "max_abs_diff": 0.0,
+   "same_rejection": true
+  },
+  "FD004_n4": {
+   "n_keys_fast": 677,
+   "n_keys_parallel": 677,
+   "n_common": 677,
+   "max_abs_diff": 0.0,
+   "same_rejection": true
+  },
+  "FD004_n5": {
+   "n_keys_fast": 677,
+   "n_keys_parallel": 677,
+   "n_common": 677,
+   "max_abs_diff": 0.0,
+   "same_rejection": true
+  },
+  "FD004_n6": {
+   "n_keys_fast": 677,
+   "n_keys_parallel": 677,
+   "n_common": 677,
+   "max_abs_diff": 0.0,
+   "same_rejection": true
+  }
+ },
+ "FD002_n6_best": {
+  "key": "FD002|n=6|trunc|{\"c\": 0.85, \"gamma\": 4.0}",
+  "plan_P_correct": 0.9796432548396268,
+  "rejection_region_f": [
+   4,
+   5,
+   6
+  ]
+ },
+ "FD004_n2_best": {
+  "key": "FD004|n=2|trunc|{\"c\": 0.6, \"gamma\": 2.9}",
+  "plan_P_correct": 0.5577409111051408
+ },
+ "split_6_2_joint": 0.5463871215122591,
+ "split_4_4_joint_prereg": 0.7122841166935163
+}

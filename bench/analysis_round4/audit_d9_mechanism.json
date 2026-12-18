@@ -1,0 +1,18 @@
+{
+ "note": "事后审计；读取隐藏结局。策略运行时未读取。",
+ "n": 5,
+ "scenarios": {
+  "FD002/drop_s11": {
+   "population_residual_sd": 0.381,
+   "n_subsets_lower_gt_trueK": 4341,
+   "median_sample_residual_sd_when_lower_gt_trueK": 0.221,
+   "median_sample_residual_sd_when_covered": 0.415
+  },
+  "FD004/drop_s11": {
+   "population_residual_sd": 0.387,
+   "n_subsets_lower_gt_trueK": 2017,
+   "median_sample_residual_sd_when_lower_gt_trueK": 0.188,
+   "median_sample_residual_sd_when_covered": 0.411
+  }
+ }
+}

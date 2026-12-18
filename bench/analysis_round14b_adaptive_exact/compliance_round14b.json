@@ -1,0 +1,26 @@
+{
+  "locked_sha256": "e46580aa5727fb94ac454570302384c23416e2903cb54a15ea6341640abe2dab",
+  "locked_ok": true,
+  "prereg_sha256": "30d1e04af23bed1d55001acd407e537efa6769845ee92932d619b85f11326baf",
+  "source_isolation_ok": true,
+  "source_details": [
+    {
+      "file": "agents/r14b_common.py",
+      "code_hits": []
+    },
+    {
+      "file": "agents/r14b_s1_seq_fd002_q4_fd004_mild_n5.py",
+      "code_hits": []
+    },
+    {
+      "file": "agents/r14b_s2_twostage_equal_then_transfer.py",
+      "code_hits": []
+    }
+  ],
+  "results_exist": {
+    "s1": true,
+    "s2": true
+  },
+  "typeI_all_pass": true,
+  "all_pass": true
+}

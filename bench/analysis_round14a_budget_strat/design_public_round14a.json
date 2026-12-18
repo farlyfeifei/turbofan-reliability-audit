@@ -1,0 +1,552 @@
+{
+  "note": "14a narrow public design; Bern(prob_full); anchors=0",
+  "Q4": {
+    "FD002": {
+      "plan_P_correct": 0.8795667065741202,
+      "rejection_region_f": [
+        3,
+        4
+      ],
+      "max_p_by_f": {
+        "0": 1.0,
+        "1": 0.780340795512328,
+        "2": 0.3173656568328611,
+        "3": 0.04952280073301116,
+        "4": 0.0019559059277730988
+      }
+    },
+    "FD004": {
+      "plan_P_correct": 0.7891371376876628,
+      "rejection_region_f": [
+        3,
+        4
+      ],
+      "max_p_by_f": {
+        "0": 1.0,
+        "1": 0.8058589160836811,
+        "2": 0.33729110421150005,
+        "3": 0.04921328093612104,
+        "4": 0.0013665050007874643
+      }
+    },
+    "plan_joint": 0.6940987532312656
+  },
+  "grid": [],
+  "best_per_ds_n4": {
+    "FD002": {
+      "family": "trunc_p",
+      "params": {
+        "c": 0.6,
+        "gamma": 3.15
+      },
+      "plan_P_correct": 0.8884883290405006,
+      "rejection_region_f": [
+        3,
+        4
+      ]
+    },
+    "FD004": {
+      "family": "trunc_p",
+      "params": {
+        "c": 0.7,
+        "gamma": 3.5
+      },
+      "plan_P_correct": 0.7896535066237751,
+      "rejection_region_f": [
+        3,
+        4
+      ]
+    }
+  },
+  "asym_r13": {
+    "(3,5)": {
+      "FD002_plan": 0.7583943754585487,
+      "FD004_plan": 0.8759273159863581,
+      "plan_joint": 0.6642983497545569,
+      "FD002_key_params": {
+        "family": "logistic",
+        "params": {
+          "a": 20,
+          "b": 0.8
+        },
+        "rejection_region_f": [
+          3
+        ]
+      },
+      "FD002_meta": {
+        "family": "logistic",
+        "params": {
+          "a": 20,
+          "b": 0.8
+        },
+        "rej": [
+          3
+        ]
+      },
+      "FD004_meta": {
+        "family": "trunc",
+        "params": {
+          "c": 0.6,
+          "gamma": 1.5
+        },
+        "rej": [
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    "(4,4)": {
+      "FD002_plan": 0.8884883290405006,
+      "FD004_plan": 0.8016808926041028,
+      "plan_joint": 0.7122841166935163,
+      "FD002_key_params": {
+        "family": "trunc",
+        "params": {
+          "c": 0.6,
+          "gamma": 3.15
+        },
+        "rejection_region_f": [
+          3,
+          4
+        ]
+      },
+      "FD002_meta": {
+        "family": "trunc",
+        "params": {
+          "c": 0.6,
+          "gamma": 3.15
+        },
+        "rej": [
+          3,
+          4
+        ]
+      },
+      "FD004_meta": {
+        "family": "trunc",
+        "params": {
+          "c": 0.75,
+          "gamma": 3.15
+        },
+        "rej": [
+          3,
+          4
+        ]
+      }
+    },
+    "(5,3)": {
+      "FD002_plan": 0.9354128964528496,
+      "FD004_plan": 0.6201709847338315,
+      "plan_joint": 0.5801159371258893,
+      "FD002_key_params": {
+        "family": "logistic",
+        "params": {
+          "a": 20,
+          "b": 0.8
+        },
+        "rejection_region_f": [
+          4,
+          5
+        ]
+      },
+      "FD002_meta": {
+        "family": "logistic",
+        "params": {
+          "a": 20,
+          "b": 0.8
+        },
+        "rej": [
+          4,
+          5
+        ]
+      },
+      "FD004_meta": {
+        "family": "logistic",
+        "params": {
+          "a": 20,
+          "b": 0.7
+        },
+        "rej": [
+          3
+        ]
+      }
+    }
+  },
+  "excl": {
+    "FD002": {
+      "c": 0.9,
+      "gamma": 2.0,
+      "M_B": 16,
+      "plan_P_correct": 0.6379179547689053,
+      "rejection_region_f": [
+        4
+      ],
+      "max_p_by_f": {
+        "0": 1.0,
+        "1": 0.8528965022127781,
+        "2": 0.4205497666471398,
+        "3": 0.08296576653057297,
+        "4": 0.004166461876323732
+      }
+    },
+    "FD004": {
+      "c": 0.8,
+      "gamma": 1.0,
+      "M_B": 15,
+      "plan_P_correct": 0.7924327009447361,
+      "rejection_region_f": [
+        3,
+        4
+      ],
+      "max_p_by_f": {
+        "0": 1.0,
+        "1": 0.8101546646585109,
+        "2": 0.3395066069282797,
+        "3": 0.04896827910516593,
+        "4": 0.0013265581992121316
+      }
+    }
+  },
+  "selected": [
+    {
+      "id": "r14a_a1_plain_best44",
+      "alloc": {
+        "FD002": 4,
+        "FD004": 4
+      },
+      "kind": "fullframe_pps",
+      "per": {
+        "FD002": {
+          "family": "trunc_p",
+          "params": {
+            "c": 0.6,
+            "gamma": 3.15
+          },
+          "plan_P_correct": 0.8884883290405006,
+          "rejection_region_f": [
+            3,
+            4
+          ]
+        },
+        "FD004": {
+          "family": "trunc_p",
+          "params": {
+            "c": 0.7,
+            "gamma": 3.5
+          },
+          "plan_P_correct": 0.7896535066237751,
+          "rejection_region_f": [
+            3,
+            4
+          ]
+        }
+      },
+      "plan_joint": 0.7015979246211298
+    },
+    {
+      "id": "r14a_a2_excl_pps44",
+      "alloc": {
+        "FD002": 4,
+        "FD004": 4
+      },
+      "kind": "exclusive_pps",
+      "per": {
+        "FD002": {
+          "c": 0.9,
+          "gamma": 2.0,
+          "M_B": 16,
+          "plan_P_correct": 0.6379179547689053,
+          "rejection_region_f": [
+            4
+          ],
+          "max_p_by_f": {
+            "0": 1.0,
+            "1": 0.8528965022127781,
+            "2": 0.4205497666471398,
+            "3": 0.08296576653057297,
+            "4": 0.004166461876323732
+          }
+        },
+        "FD004": {
+          "c": 0.8,
+          "gamma": 1.0,
+          "M_B": 15,
+          "plan_P_correct": 0.7924327009447361,
+          "rejection_region_f": [
+            3,
+            4
+          ],
+          "max_p_by_f": {
+            "0": 1.0,
+            "1": 0.8101546646585109,
+            "2": 0.3395066069282797,
+            "3": 0.04896827910516593,
+            "4": 0.0013265581992121316
+          }
+        }
+      },
+      "plan_joint": 0.5055070478786656
+    },
+    {
+      "id": "r14a_a3_asym35_r13",
+      "alloc": {
+        "FD002": 3,
+        "FD004": 5
+      },
+      "kind": "fullframe_pps_asym",
+      "per": {
+        "FD002": {
+          "n": 3,
+          "family": "logistic",
+          "params": {
+            "a": 20,
+            "b": 0.8
+          },
+          "plan_P_correct": 0.7583943754585487,
+          "rejection_region_f": [
+            3
+          ]
+        },
+        "FD004": {
+          "n": 5,
+          "family": "trunc",
+          "params": {
+            "c": 0.6,
+            "gamma": 1.5
+          },
+          "plan_P_correct": 0.8759273159863581,
+          "rejection_region_f": [
+            3,
+            4,
+            5
+          ]
+        }
+      },
+      "plan_joint": 0.6642983497545569
+    }
+  ],
+  "ranked": [
+    {
+      "name": "A3_asym_r13_best",
+      "plan_joint": 0.7122841166935163,
+      "family": "asym"
+    },
+    {
+      "name": "A1_plain_best_n4_4_4",
+      "plan_joint": 0.7015979246211298,
+      "family": "plain"
+    },
+    {
+      "name": "Q4_ref",
+      "plan_joint": 0.6940987532312656,
+      "family": "Q4"
+    },
+    {
+      "name": "A2_excl_pps_4_4",
+      "plan_joint": 0.5055070478786656,
+      "family": "excl"
+    }
+  ],
+  "elapsed_sec": 31.19192624092102,
+  "top_rows_n4": {
+    "FD002": [
+      {
+        "family": "trunc_p",
+        "params": {
+          "c": 0.6,
+          "gamma": 3.15
+        },
+        "plan_P_correct": 0.8884883290405006,
+        "rejection_region_f": [
+          3,
+          4
+        ]
+      },
+      {
+        "family": "trunc_p",
+        "params": {
+          "c": 0.6,
+          "gamma": 3.0
+        },
+        "plan_P_correct": 0.886177116092975,
+        "rejection_region_f": [
+          3,
+          4
+        ]
+      },
+      {
+        "family": "trunc_p",
+        "params": {
+          "c": 0.7,
+          "gamma": 2.0
+        },
+        "plan_P_correct": 0.8855473615230564,
+        "rejection_region_f": [
+          3,
+          4
+        ]
+      },
+      {
+        "family": "trunc_d",
+        "params": {
+          "c": 0.5,
+          "gamma": 2.0
+        },
+        "plan_P_correct": 0.8838497176966935,
+        "rejection_region_f": [
+          3,
+          4
+        ]
+      },
+      {
+        "family": "trunc_p",
+        "params": {
+          "c": 0.55,
+          "gamma": 3.5
+        },
+        "plan_P_correct": 0.8807040878758935,
+        "rejection_region_f": [
+          3,
+          4
+        ]
+      },
+      {
+        "family": "trunc_p",
+        "params": {
+          "c": 0.8,
+          "gamma": 1.35
+        },
+        "plan_P_correct": 0.8795667065741202,
+        "rejection_region_f": [
+          3,
+          4
+        ]
+      },
+      {
+        "family": "blend",
+        "params": {
+          "a": 0.75,
+          "c": 0.7,
+          "gamma": 1.5
+        },
+        "plan_P_correct": 0.8790143464093485,
+        "rejection_region_f": [
+          3,
+          4
+        ]
+      },
+      {
+        "family": "trunc_p",
+        "params": {
+          "c": 0.55,
+          "gamma": 3.15
+        },
+        "plan_P_correct": 0.8758135264814828,
+        "rejection_region_f": [
+          3,
+          4
+        ]
+      }
+    ],
+    "FD004": [
+      {
+        "family": "trunc_p",
+        "params": {
+          "c": 0.7,
+          "gamma": 3.5
+        },
+        "plan_P_correct": 0.7896535066237751,
+        "rejection_region_f": [
+          3,
+          4
+        ]
+      },
+      {
+        "family": "trunc_p",
+        "params": {
+          "c": 0.8,
+          "gamma": 2.3
+        },
+        "plan_P_correct": 0.7891371376876628,
+        "rejection_region_f": [
+          3,
+          4
+        ]
+      },
+      {
+        "family": "blend",
+        "params": {
+          "a": 0.5,
+          "c": 0.7,
+          "gamma": 2.0
+        },
+        "plan_P_correct": 0.7864444562754163,
+        "rejection_region_f": [
+          3,
+          4
+        ]
+      },
+      {
+        "family": "trunc_d",
+        "params": {
+          "c": 0.5,
+          "gamma": 3.0
+        },
+        "plan_P_correct": 0.7826252189936143,
+        "rejection_region_f": [
+          3,
+          4
+        ]
+      },
+      {
+        "family": "trunc_p",
+        "params": {
+          "c": 0.7,
+          "gamma": 3.15
+        },
+        "plan_P_correct": 0.7808857727046643,
+        "rejection_region_f": [
+          3,
+          4
+        ]
+      },
+      {
+        "family": "blend",
+        "params": {
+          "a": 0.25,
+          "c": 0.7,
+          "gamma": 1.5
+        },
+        "plan_P_correct": 0.7794108602917557,
+        "rejection_region_f": [
+          3,
+          4
+        ]
+      },
+      {
+        "family": "trunc_p",
+        "params": {
+          "c": 0.7,
+          "gamma": 3.0
+        },
+        "plan_P_correct": 0.7768802771934564,
+        "rejection_region_f": [
+          3,
+          4
+        ]
+      },
+      {
+        "family": "trunc_p",
+        "params": {
+          "c": 0.8,
+          "gamma": 2.0
+        },
+        "plan_P_correct": 0.7758405487109274,
+        "rejection_region_f": [
+          3,
+          4
+        ]
+      }
+    ]
+  }
+}

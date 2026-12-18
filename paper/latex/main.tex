@@ -1,0 +1,554 @@
+\documentclass[twocolumn,10pt,a4paper,fontset=fandol]{ctexart}
+
+% ==================== 页面与版式 ====================
+\usepackage[top=2.2cm, bottom=2.2cm, left=1.8cm, right=1.8cm, columnsep=0.65cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{setspace}
+\usepackage{balance}
+
+% ==================== 数学、定理与算法 ====================
+\usepackage{amsmath, amssymb, amsthm, bm}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+
+% ==================== 图表与颜色 ====================
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{caption}
+\usepackage[table]{xcolor}
+\usepackage{enumitem}
+
+% ==================== 文献与超链接 ====================
+\usepackage{cite}
+\usepackage{url}
+\usepackage{seqsplit}
+\usepackage[colorlinks=true, linkcolor=navyblue, citecolor=tealaccent, urlcolor=navyblue]{hyperref}
+
+% ==================== 学术配色 ====================
+\definecolor{navyblue}{HTML}{1B365D}
+\definecolor{tealaccent}{HTML}{0F766E}
+\definecolor{softgray}{HTML}{F4F6F9}
+\definecolor{rulegray}{HTML}{CBD5E1}
+\definecolor{warnbg}{HTML}{FFFBEB}
+\definecolor{warnborder}{HTML}{D97706}
+
+% ==================== 页眉页脚（中文核心期刊规范） ====================
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\color{gray} 传感器数据缺失下涡扇发动机故障预测模型的可靠性审计智能体}
+\fancyhead[R]{\footnotesize\color{gray} 第 \thepage\ 页}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% ==================== 章节标题样式 ====================
+\titleformat{\section}{\large\bfseries\heiti\color{navyblue}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries\heiti\color{navyblue}}{\thesubsection}{0.5em}{}
+\titleformat{\subsubsection}{\small\bfseries\heiti\color{tealaccent}}{\thesubsubsection}{0.4em}{}
+\titlespacing*{\section}{0pt}{10pt plus 2pt minus 2pt}{4pt plus 1pt}
+\titlespacing*{\subsection}{0pt}{7pt plus 2pt minus 1pt}{3pt plus 1pt}
+
+% ==================== 图表标题规范 ====================
+\captionsetup{font={small}, labelfont={bf, color=navyblue}, labelsep=quad}
+\renewcommand{\figurename}{图}
+\renewcommand{\tablename}{表}
+\floatname{algorithm}{算法}
+\renewcommand{\algorithmicrequire}{\textbf{输入：}}
+\renewcommand{\algorithmicensure}{\textbf{输出：}}
+
+% ==================== 定理与命题环境 ====================
+\newtheoremstyle{cnprop}{5pt}{5pt}{\kaishu}{}{\bfseries\heiti\color{navyblue}}{：}{0.3em}{}
+\theoremstyle{cnprop}
+\newtheorem{proposition}{命题}
+\newtheorem{remark}{注记}
+
+\setlist[itemize]{leftmargin=1.4em, itemsep=1.5pt, topsep=2pt}
+\setlist[enumerate]{leftmargin=1.6em, itemsep=1.5pt, topsep=2pt}
+\setlength{\parskip}{1.5pt}
+\linespread{1.08}
+
+\begin{document}
+\thispagestyle{empty}
+
+% ==================== 通栏题头与中英文摘要 ====================
+\twocolumn[{
+\begin{@twocolumnfalse}
+\vspace*{-0.4cm}
+\noindent{\footnotesize\color{gray}\textsf{航空发动机预测性维护与统计可靠性审计研究论文（标准双栏排版 · Overleaf XeLaTeX 兼容版）}}
+\vspace{2pt}
+\hrule height 1.2pt
+\vspace{10pt}
+
+\begin{center}
+  {\LARGE\bfseries\heiti\color{navyblue} 传感器数据缺失下涡扇发动机故障预测模型的可靠性审计智能体}\\[6pt]
+  {\large\bfseries A Reliability Auditing Agent for Turbofan Engine Failure Prediction Models Under Missing Sensor Data}\\[10pt]
+  {\normalsize\fangsong 许钰婷}\\[3pt]
+  {\small\songti 北京航空航天大学 中法航空学院}
+\end{center}
+
+\vspace{4pt}
+\noindent\fcolorbox{rulegray}{softgray}{%
+\begin{minipage}{\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax}
+\small
+\textbf{\heiti 摘\ 要：}地面维修场景中的涡扇发动机故障预测模型通常在传感器通道齐全时触发失效告警；然而，当部分传感器因故障或通信中断而缺失、且上线模型权重与告警阈值保持冻结时，原有告警可能消失。消失的告警是否对应预测窗口内的真实失效（即新增漏报），往往只能通过代价高昂的发动机结局核查才能确认。本文不试图修补缺失轨迹或重新训练预测模型，而是研究：在模型参数与阈值严格冻结、全局结局复核预算受限（预登记 $B=10$）的约束下，审计智能体如何科学规划复核次序与统计检验机制，以在零危险误判（不将真实超限场景误判为未超限）的前提下最大化正确确定结论数。基于公开 NASA C-MAPSS（FD002/FD004）重建的 18 个单传感器缺失场景评测平台，本文严格区分三层结论口径：（1）在保守上下界确定性层，证明了 $B=10$ 下同时坐实两项高难超限场景的确定性天花板为 17/18；（2）在严格设计层统计保证层（最坏情况第一类错误率 $\alpha \le 0.05$ 且无标签泄漏），系统推进了从简单随机抽样（V1，60.99\%）到截断尺度概率比例不放回抽样（Q4，77.23\%）、再到「先 FD002 早停、余量抬升 FD004」的序贯自适应与联合权重优化主推策略（A1），使锁定种子达到 18/18（0 危险、0 误报），精确设计层全对概率 $P(18)$ 提升至 80.485\%（500 随机种子达 81.8\%、0 危险），并揭示了逆向序贯、双边序贯与 $f=2$ 富集的机理上限；（3）在 $B=8\ldots 14$ 预算相变敏感性分析（不修改锁定主盘）中发现，紧预算区（$B\in\{9,10,11\}$）序贯早停占优，而严格 $\alpha\le 0.05$ 下首次跨越 90\% 工程门槛的最小预算为静态截断 PPS 的 $B=13$（90.85\%）与静态 SRS 的 $B=14$（90.90\%）。同时，本文对早期模型辅助预测推断（PPI）方法进行了失准压力测试并将其降级单列，确保统计保证口径严谨透明。\\[4pt]
+\textbf{\heiti 关键词：}涡扇发动机；传感器数据缺失；可靠性审计；概率比例不放回抽样；序贯自适应检验；第一类错误控制；NASA C-MAPSS\\[5pt]
+\textbf{Abstract: }Turbofan engine failure prediction models deployed in ground maintenance typically trigger alerts when all sensor channels are intact. When a sensor channel becomes unavailable while model weights and alert thresholds remain frozen, previously triggered alerts may vanish. Determining whether these vanished alerts correspond to true failures within the prediction horizon (new missed alarms) requires costly ground-truth outcome inspection under a strict review budget. Rather than imputing missing trajectories or retraining the predictor, this paper investigates how an auditing agent should allocate limited outcome reveals ($B=10$ pre-registered) to maximize exact scenario-level compliance decisions without introducing dangerous misjudgments (misclassifying a truly exceeding scenario as non-exceeding). On a locally reproducible benchmark reconstructed from public NASA C-MAPSS (FD002/FD004) covering 18 single-sensor dropout scenarios, we strictly separate three evidential tiers: (i) under deterministic conservative bounds, we establish a counting ceiling of 17/18 at $B=10$; (ii) under exact design-level statistical guarantees (worst-case Type I error $\alpha \le 0.05$ without label leakage), we progress from simple random sampling (V1, 60.99\%) and truncated probability-proportional-to-size sampling without replacement (Q4, 77.23\%) to our recommended sequential joint-weight strategy (A1), which transfers early-stopping slack from FD002 to FD004, achieving 18/18 on the locked seed (0 dangerous, 0 false-over) and an exact design-level $P(18)$ of 80.485\% (81.8\% across 500 seeds, 0 dangerous); and (iii) in a post-hoc budget phase-transition scan ($B=8\ldots 14$, leaving the locked benchmark unchanged), sequential early stopping dominates in the tight-budget regime ($B\in\{9,10,11\}$), whereas crossing the 90\% threshold under $\alpha\le 0.05$ requires $B=13$ for static truncated PPS (90.85\%) and $B=14$ for static SRS (90.90\%). Model-assisted prediction-powered inference is stress-tested under miscalibration and explicitly separated from guaranteed claims.\\[3pt]
+\textbf{Keywords: }turbofan engine; missing sensor data; reliability auditing; PPS sampling without replacement; sequential adaptive testing; Type I error control; NASA C-MAPSS
+\end{minipage}
+}
+\vspace{8pt}
+\hrule height 0.6pt
+\vspace{10pt}
+\end{@twocolumnfalse}
+}]
+
+% ==================== 正文开始 ====================
+\section{引言与问题定义}
+
+航空涡扇发动机的预测性维护高度依赖多通道传感器监测数据\cite{saxena2008damage, nasa_cmapss_data, ariaschao2021ncmapss}。在实际运行与地面维修保障中，已部署的故障预警模型往往经过适航或工程冻结，其参数、特征流水线与告警阈值在服役期内不得随意变更。然而，受传感器退化、线束接触不良或采集链路中断影响，部分传感器通道可能发生记录缺失\cite{wang2026availability, tang2026deep}。当某一通道缺失、而模型与阈值保持不变时，原本在传感器齐全条件下发出的失效告警可能随之消失。若这些消失的告警恰好对应预测窗口内的真实发动机失效，就会造成高风险的\textbf{新增漏报}（new missed alarms）。
+
+确认一台「失去告警」的发动机是否在未来窗口内真实失效，需要调取后续拆解记录或完整寿命结局，其人工与运维复核成本高昂，因此全局复核名额必然受到严格预算限制。本文所研究的核心问题并非如何在缺测条件下修补时序数据或重新训练更鲁棒的模型，而是面向\textbf{冻结预测模型}的\textbf{有限预算可靠性审计}：审计智能体在仅能有限次揭示发动机真实结局的约束下，如何高效安排复核顺序并构造具备严格统计保证的判定规则，从而对尽可能多的单传感器缺失场景作出「新增漏报率是否超过容许上限」的正确确定结论，同时坚决杜绝将真实超限场景误判为未超限的\textbf{危险误判}。
+
+\subsection{四项强制披露与研究边界}
+
+为确保实验透明度与外部有效性边界清晰，本文在全文开篇即作出以下四项强制披露：
+\begin{enumerate}
+  \item \textbf{重建平台而非原始原型}：本文全部实验基于公开 NASA C-MAPSS 数据集\cite{nasa_cmapss_data, saxena2008damage}与自建冻结梯度提升分类器（\texttt{HistGradientBoostingClassifier}）构成的本地复现评测平台，\textbf{并非}原始课题原型模型或原始预测文件。
+  \item \textbf{告警变化台数差异如实保留}：本重建平台在第一周复现所得的告警变化场景数为 FD002=7、FD004=3，与既有方案样例文档（FD002=2、FD004=5）存在不一致。本文绝不通过事后调整阈值、更改填补方式或筛选场景来凑齐样例数字（详见第~\ref{sec:recon} 节）。
+  \item \textbf{预登记实验假设}：全局复核预算 $B=10$ 与新增漏报率上限 $L_{\mathrm{rate}}=0.02$（对应 FD002 至多容许 5 台、FD004 至多容许 4 台新增漏报）均为本文评测前预登记的实验假设，而非外部给定参数；锁定配置文件 \texttt{config/locked.json} 的 SHA-256 哈希全程保持不变（\texttt{\seqsplit{e46580aa5727fb94ac454570302384c23416e2903cb54a15ea6341640abe2dab}}）。
+  \item \textbf{三层结论口径严格分列}：全文将\textcircled{\scriptsize 1}保守上下界确定性结果（天花板 17/18）、\textcircled{\scriptsize 2}严格设计层统计保证结果（最坏情况第一类错误率 $\alpha\le 0.05$，主盘 $B=10$ 下主推策略 A1 达 80.485\%，静态 PPS 于 $B=13$ 跨 90\%）、\textcircled{\scriptsize 3}模型辅助/未验证退化结果（早期预测辅助 PPI 式 18，失准下存在显著误报风险）严格分列报告，绝不混用口径。
+\end{enumerate}
+
+\subsection{形式化任务陈述与不可放宽约束}
+
+设已部署的故障预测二分类模型 $f$ 严格冻结。对参与审计的 $N$ 台发动机集合 $\{1,\ldots,N\}$，在预先选定的检查时点分别输入完整传感器窗口与模拟单通道缺失后的窗口，得到对应告警指示 $A_{i0}, A_{is}\in\{0,1\}$。令 $Y_i\in\{0,1\}$ 表示第 $i$ 台发动机在未来规定预测地平线（本文固定为 20 个循环周期）内是否达到真实失效终点。定义缺失场景 $s$ 下的失告警发动机集合为 $\mathrm{Lost}_s = \{i : A_{i0}=1,\, A_{is}=0\}$，其\textbf{新增漏报率}定义为：
+\begin{equation}
+  R_s = \frac{1}{N}\sum_{i=1}^{N} Y_i \cdot \mathbf{1}\!\left[A_{i0}=1,\, A_{is}=0\right] = \frac{1}{N}\sum_{i\in \mathrm{Lost}_s} Y_i.
+  \label{eq:missed_rate}
+\end{equation}
+给定容许上限 $L_{\mathrm{rate}}$，场景 $s$ 的真值为「超限」当且仅当 $R_s > L_{\mathrm{rate}}$（等价于新增漏报台数 $K_s = \sum_{i\in \mathrm{Lost}_s} Y_i > L = \lfloor L_{\mathrm{rate}} N \rfloor$）。
+
+审计智能体无法直接读取隐藏标签 $Y_i$，仅能调用最多 $B$ 次跨场景共享的揭示接口 $\mathrm{reveal}(\mathrm{dataset}, \mathrm{unit})$ 获取指定发动机的真实结局；同一发动机若在多个缺失场景中均失去告警，一次揭示可供所有相关场景共享。复核结束后，智能体必须对全部 18 个场景逐一输出 $\hat{d}_s \in \{\text{超限},\,\text{未超限},\,\text{证据不足}\}$。定义\textbf{危险误判}为真值「超限」却误判为「未超限」，\textbf{误报超限}为真值「未超限」却误判为「超限」。评测主序优先保证危险误判不增加（本文全部保证类方法均严格保持为 0），其次比较正确确定结论数（「证据不足」不计入正确数）。
+
+评测强制执行四项不可放宽的工程约束：（i）\textbf{不修复传感器轨迹}，缺失通道仅按冻结流程以训练期中位数填充后重算特征；（ii）\textbf{不重训预测模型}，模型权重、特征定义、阈值 0.35 及 20 周期预测地平线全部冻结；（iii）\textbf{结局默认隐藏}，策略运行期间严禁读取标签目录或任何含真值的统计文件；（iv）\textbf{预算与上限锁定}，$B$ 与 $L_{\mathrm{rate}}$ 写入哈希锁定的配置文件，禁止事后调参。
+
+\subsection{相关工作与本文界限}
+
+与本文研究相邻的文献主要分布在五个方向，下文明确界定可借鉴之处与不可照搬之边界：
+
+\textbf{（1）缺测下的模型改造与数据插补路线。}在航空发动机剩余寿命（RUL）预测与对地观测领域，已有工作通过训练期通道掩蔽增强模型抗缺失能力\cite{wang2026availability, mena2024increasing, mena2025multisource}，或采用深度插补框架先重构缺失传感器读数再进行预测\cite{tang2026deep, wang2024imputation}；共形预测亦被探讨用于在特征缺失下构造预测区间，但插补误差可能导致条件欠覆盖\cite{zaffran2023conformal}。本文借鉴其受控单通道掩蔽与分模式报告思路，但严格冻结既有模型 $f$ 且不插补轨迹，聚焦「完整告警$\to$缺测告警」的新增漏报验收判定。
+
+\textbf{（2）有限标签下的主动测试、预测辅助推断与分层抽样。}主动风险估计\cite{sawade2010active}与主动模型比较\cite{sawade2012active}指出稀缺标签应通过工具分布抽样与加权校正投向信息量更高的样本；主动测试\cite{kossen2021active, kossen2021repo}强调非均匀选样必须去偏。预测辅助推断（PPI）\cite{angelopoulos2023ppi}及其主动测试扩展\cite{ashouritaklimi2026ppat}利用少量真实标签与大量模型预测构造有效区间；面向大语言模型的近似 Neyman 分配\cite{liu2026llm_active}、自适应分层后验抽样（TS-Neyman）\cite{morikawa2026tsneyman}、分布偏移评估\cite{chen2021mandoline}、无标签性能粗估\cite{garg2022unlabeled}以及跨模型共享随机排序或联合分层标签\cite{tomas2026uncertain, sun2026sharing}均展示了有限标注预算的高效复用。然而，上述工作多面向平均风险估计而非有限总体下的场景级验收检验，且在失准时依赖正态近似或校准假设的模型辅助区间容易欠覆盖（本文第~\ref{sec:robust} 节通过实证验证了这一风险）。
+
+\textbf{（3）有限总体超几何区间、精确检验与审计验收抽样。}在有限总体不放回抽样下，超几何成功数的精确/快速置信区间\cite{bartroff2022hypergeometric}与尾概率界\cite{george2024hypergeometric}为样本量规划提供了直接工具；离散模型精确置信界（如 Sterne 算法）\cite{dumbgen2021exact}与二项精确区间代价分析\cite{thulin2014cost}警示小样本场景不宜盲目依赖渐近正态近似。法制计量中的假设检验式验收抽样\cite{klauenberg2021acceptance}与有限批量最优超几何验收设计\cite{muller2019optimal}、审计总体样本设计\cite{norris2018audit}以及多假设下假发现比例同时置信界\cite{hemerik2019permutation}为本文「预设风险上限、反推精确拒绝域」奠定了理论基础，但其预设风险参数不能直接替代本文预登记的 $B$ 与 $L_{\mathrm{rate}}$。
+
+\textbf{（4）涡扇基准数据与黑盒可靠性审计。}NASA C-MAPSS 公开数据目录\cite{nasa_cmapss_data}与退化仿真机理\cite{saxena2008damage}（以及真实飞行工况扩展 N-CMAPSS\cite{ariaschao2021ncmapss}）是涡扇预后研究的标准平台；已有研究将其转化为未来固定窗口内是否失效的二分类预警任务\cite{gerea2026ml, hkmtcn_repo, cohen2023fault}，并指出平均校准达标时关键高危子集仍可能不可靠\cite{domingues2026calibrated}，亦有工作研究 RUL 共形不确定性区间\cite{javanmardi2022conformal}与查询预算约束下的黑盒公平性主动审计\cite{hartmann2026audit}。本文采用 20 周期窗口与 0.35 阈值（不同于文献\cite{gerea2026ml} 的 30 周期设定），专注于缺测告警消失引发的新增漏报严格审计。
+
+\subsection{主要贡献}
+
+本文的核心贡献可概括为以下四点：
+\begin{enumerate}
+  \item \textbf{构建可本地复现的冻结模型缺测审计评测平台}：基于公开 NASA C-MAPSS 重建 18 个单传感器缺失场景，完整贯彻四项强制披露与哈希锁定合规核验。
+  \item \textbf{确立保守上下界确定性天花板并厘清三层口径}：给出可核验的计数论证，证明 $B=10$ 下保守上下界判定的确定性上限为 17/18；通过失准压力测试揭示模型辅助 PPI 下界在有限不放回抽样下的欠覆盖缺陷，将其与有保证结论严格分列。
+  \item \textbf{提出单阶段截断 PPS 与序贯联合权重审计主推策略 A1}：在严格最坏 Type I $\alpha\le 0.05$ 且无标签泄漏的前提下，将设计层全对概率 $P(18)$ 由静态 SRS 的 60.99\% 推进至截断 PPS（Q4）的 77.23\%，再经序贯名额转移与公开规划联合权重优化推进至 \textbf{A1 = 80.485\%}（锁盘 18/18、0 危险、0 误报；500 种子 81.8\%）。
+  \item \textbf{揭示序贯顺序不对称机理、富集上限与预算相变规律}：通过 Type I 精确网格与三组序贯反例证明「先 FD002、余量抬升 FD004」的结构性优势，定量封顶 $f=2$ 逆权富集增益（$<0.1\text{pp}$），并绘制 $B=8\ldots 14$ 严格 $\alpha\le 0.05$ 预算相变曲线，明确指出跨过 90\% 工程门槛需静态 PPS 预算 $B=13$（90.85\%）或静态 SRS 预算 $B=14$（90.90\%）。
+\end{enumerate}
+
+% ==================== 第二节：数据与重建说明 ====================
+\section{数据、冻结模型与重建评测说明}
+\label{sec:recon}
+
+\subsection{公开数据集与冻结预测模型}
+
+本文采用 NASA Prognostics Center of Excellence 发布的公开 C-MAPSS 涡扇发动机退化仿真数据集\cite{nasa_cmapss_data, saxena2008damage}，选取多工况复杂退化子集 \textbf{FD002}（测试集 $N=259$ 台发动机）与 \textbf{FD004}（测试集 $N=248$ 台发动机）开展审计实验。测试集真实结局标签由剩余寿命（RUL）与 20 周期预测地平线比较生成：$\text{RUL}\le 20$ 定义为窗口内失效（$Y_i=1$）。其中 FD004 测试集窗口内真实失效总台数为 40 台，与方案样例一致。
+
+鉴于外部未提供原始原型模型与预测文件，本文在训练轨迹上独立构建并冻结了一个梯度提升二分类器（\texttt{HistGradientBoostingClassifier}），输入为检查时点前滑动窗口的传感器统计特征，输出未来 20 周期内的失效预测概率 $p_i^{\mathrm{full}}$，告警阈值固定为 0.35（任务形式参考了 C-MAPSS 二分类预警基准\cite{gerea2026ml, hkmtcn_repo}，但窗口与阈值按本重建独立锁定）。模型权重与元数据在评测前完全冻结，评测器仅加载只读副本。
+
+\subsection{与方案样例的差异对照（强制披露）}
+
+表~\ref{tab:recon_diff} 对比了本重建平台与外部方案样例文档的关键统计量。可以看到，尽管 FD004 窗口内真实失效台数均为 40，但本重建模型在缺测注入后产生告警变化的场景数（FD002=7、FD004=3）与样例文档（FD002=2、FD004=5）并不一致。本文严守科研复现纪律，\textbf{绝不}通过调阈值、换填补或挑场景去凑齐样例数字；全文所有策略优劣与机理结论均严格限定在该冻结重建平台与预登记假设之下成立。
+
+\begin{table}[htbp]
+  \centering
+  \caption{本重建评测平台与既有方案样例关键指标对照表（差异如实保留，不凑数）}
+  \label{tab:recon_diff}
+  \small
+  \resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lccc@{}}
+    \toprule
+    统计项目 & 方案样例 & 本重建平台 & 是否一致 \\
+    \midrule
+    FD004 窗口内真实失效台数 & 40 & 40 & 是 \\
+    FD002 告警变化场景数 & 2 & \textbf{7} & \textbf{否} \\
+    FD004 告警变化场景数 & 5 & \textbf{3} & \textbf{否} \\
+    FD004 新增漏报台数样例 & 2 & 0 & 否 \\
+    \bottomrule
+  \end{tabular}
+}
+\end{table}
+
+\subsection{单传感器缺失场景与预登记配置}
+
+在 FD002 与 FD004 上分别构造 9 个单传感器缺失场景：\texttt{drop\_s2}、\texttt{s3}、\texttt{s4}、\texttt{s7}、\texttt{s11}、\texttt{s12}、\texttt{s15}、\texttt{s17}、\texttt{s20}，合计 18 个审计场景（通道级不可用设定参照文献\cite{wang2026availability, tang2026deep}，但不做重训或轨迹插补）。缺失通道读数统一替换为训练集对应传感器的中位数，再沿冻结流水线推理。公开侧仅释放各场景的失告警机组列表 $\mathrm{Lost}_s$ 与公开预测概率 $p_i^{\mathrm{full}}$，隐藏真值保留于计分器内部。
+
+表~\ref{tab:prereg} 汇总了预登记的锁定配置与核心难例场景。在 $L_{\mathrm{rate}}=0.02$ 下，FD002 允许的新增漏报台数上限为 $\lfloor 0.02\times 259\rfloor = 5$ 台，FD004 为 $\lfloor 0.02\times 248\rfloor = 4$ 台。其余 14 个场景的公开失告警总数已不超过上限，零次复核即可确定为「未超限」；真正决定策略成败的 4 个难例场景集中于 \texttt{drop\_s11}（两库均真实超限）与 \texttt{drop\_s20}（两库均真实未超限）。
+
+\begin{table}[htbp]
+  \centering
+  \caption{预登记锁定假设（哈希未修改）与核心难例场景清单}
+  \label{tab:prereg}
+  \small
+  \resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lll@{}}
+    \toprule
+    配置/难例项 & 取值/计分器真值 & 说明 \\
+    \midrule
+    全局预算 $B$ & 10（预登记假设） & FD002+FD004 共享揭示上限 \\
+    漏报上限 $L_{\mathrm{rate}}$ & 0.02（预登记假设） & FD002 上限 5 台；FD004 上限 4 台 \\
+    单侧风险 $\alpha$ & 0.05（精确最坏控制） & 保证类方法全枚举核验 \\
+    \midrule
+    FD002/\texttt{drop\_s11} & \textbf{超限}（$M=20$ 帧） & 核心高难目标，需统计或计数证实 \\
+    FD002/\texttt{drop\_s20} & 未超限 & 1 次共享锚点复核即可确定收口 \\
+    FD004/\texttt{drop\_s11} & \textbf{超限}（$M=19$ 帧） & 核心高难目标，余量转移受益对象 \\
+    FD004/\texttt{drop\_s20} & 未超限 & 1 次共享锚点复核即可确定收口 \\
+    \bottomrule
+  \end{tabular}
+}
+\end{table}
+
+% ==================== 第三节：审计方法与理论框架 ====================
+\section{审计智能体方法与精确设计层框架}
+
+如图~\ref{fig:framework} 所示，本文构建的可靠性审计智能体遵循「冻结模型缺测注入 $\to$ 公开上界与锚点筛选 $\to$ 两难例序贯预算转移 $\to$ 精确设计层统计判定」的四阶段流水线，并贯穿三层结论严格分列的审计纪律。
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.96\textwidth]{figures/fig1_framework.png}
+  \caption{冻结涡扇故障预测模型的有限复核可靠性审计架构与序贯统计检验流程示意图。通过公开上界筛选与 2 次共享锚点复核确定性收口 16/18 个场景后，剩余 $B_{\mathrm{rem}}=8$ 次复核预算按「先 FD002 早停、余量抬升 FD004」的序贯截断 PPS 协议（主推策略 A1）分配，在最坏情况 $\alpha\le 0.05$ 下实现零危险误判与 80.485\% 的精确设计层全对概率。}
+  \label{fig:framework}
+\end{figure*}
+
+\subsection{公开上界筛选与保守上下界天花板}
+
+在未消耗任何复核名额之前，任意场景 $s$ 的新增漏报率自然受限于其公开失告警比例：
+\begin{equation}
+  R_s^{\mathrm{upper}} = \frac{|\mathrm{Lost}_s|}{N}.
+  \label{eq:public_upper}
+\end{equation}
+若 $R_s^{\mathrm{upper}} \le L_{\mathrm{rate}}$，即使 $\mathrm{Lost}_s$ 中全部发动机均在窗口内失效也不会超限，智能体可直接输出「未超限」。随着 $\mathrm{reveal}(\cdot)$ 逐步揭示部分发动机结局，令 $k_s$ 为已确认的新增漏报数、$u_s$ 为该场景尚未揭示的失告警机组数，则保守上下界区间为 $[k_s,\, k_s + u_s]$：仅当 $k_s + u_s \le L$ 时判「未超限」，仅当 $k_s > L$ 时判「超限」，否则输出「证据不足」。
+
+在保守判定下，结合跨场景共享结局复用思路\cite{tomas2026uncertain, sun2026sharing}，本文实现了无复核对照（\texttt{conservative\_no\_review}）、随机抽查基线（\texttt{baseline\_random}）、告警模式分组（\texttt{pattern\_group}）与共享难例优先（\texttt{shared\_hard\_priority}）等策略，并进一步探索了基于公开概率的高概率聚焦、可行性切换、主动期望定案\cite{sawade2010active, kossen2021active}与边界排序等变体。然而，纯保守计数判定存在不可逾越的确定性上限：
+
+\begin{proposition}[保守上下界判定在 $B=10$ 下的确定性天花板]
+  \label{prop:ceiling}
+  在预登记配置 $B=10$、$L_{\mathrm{rate}}=0.02$ 下，对 FD002（$L_2=5$）与 FD004（$L_4=4$）的两个真实超限场景 \texttt{drop\_s11}，要同时以保守计数下界证明二者超限，分别至少需要揭示 $L_2+1=6$ 台与 $L_4+1=5$ 台确认新增漏报发动机。由于两数据集完全独立、不存在跨库共享发动机，同时保守证实两场景至少需要 $6+5=11 > B=10$ 次揭示。因此，在保守上下界判定下，正确确定结论数的确定性天花板为 \textbf{17/18}。
+\end{proposition}
+
+命题~\ref{prop:ceiling} 揭示了突破 17/18 的唯一合法途径：在保持「未超限」仍由保守上界严格守护（从而保证\textbf{零危险误判}）的前提下，对「超限」方向引入具有严格有限总体第一类错误控制（$\alpha \le 0.05$）的\textbf{设计层随机抽样统计检验}。
+
+\subsection{从简单随机到截断尺度 PPS 的单阶段设计}
+
+如图~\ref{fig:framework} 第二阶段所示，所有有保证的统计设计首先对两个 \texttt{drop\_s20} 共享锚点机组各做 1 次确定性揭示（共消耗 2 次预算），锁定 16/18 个确定结论，将剩余 $B_{\mathrm{rem}}=8$ 次复核预算集中投入两个高难 \texttt{drop\_s11} 场景的抽样框（FD002 含 $M_2=20$ 台，FD004 含 $M_4=19$ 台）。
+
+在单阶段均分（$n_2=4, n_4=4$）骨架下，若采用简单随机不放回抽样（\textbf{V1: SRS}），当抽得确认失效数 $f$ 满足精确超几何检验\cite{bartroff2022hypergeometric, george2024hypergeometric}上尾概率 $\Pr_{H_0}(F\ge f)\le 0.05$（在原假设 $H_0: K\le L$ 的最坏边界 $K=L$ 下评估）时拒绝「未超限」并判定「超限」。为提高抽中真实失效机组的效率，本文引入不放回概率比例抽样（PPS），按公开预测概率 $p_i^{\mathrm{full}}$ 构造单调非降的公开抽样权重 $w_i$，每步按与剩余未抽机组权重成比例的概率抽取一台：
+\begin{itemize}
+  \item \textbf{Q1（幂尺度 PPS）}：$w_i = (p_i^{\mathrm{full}})^{\gamma}$，两库共用 $\gamma=0.5$；
+  \item \textbf{Q3（分库 $\gamma$ PPS）}：在公开规划阶段独立优选各库指数，FD002 取 $\gamma=0.65$，FD004 取 $\gamma=1.25$；
+  \item \textbf{Q4（截断尺度 PPS）}：引入上限截断平滑极端权重，定义
+  \begin{equation}
+    w_i(c, \gamma) = \min\!\left(p_i^{\mathrm{full}},\, c\right)^{\gamma},
+    \label{eq:trunc_pps}
+  \end{equation}
+  在 $c=0.8$ 下公开优选 FD002 $\gamma=1.35$、FD004 $\gamma=2.30$。截断使高置信机组共享同等顶层权重，避免最坏原假设配置将全部 $L$ 个失效集中塞入少数极高权重样本而顶破 $\alpha$ 约束。
+\end{itemize}
+
+需强调的是，PPS 下每个样本组合 $S$ 的抽中概率 $P_w(S)$ 不再等概，必须对原假设 $H_0: K \le L$ 下的\textbf{最坏真值配置}进行精确全枚举控制：
+\begin{equation}
+  \max_{A\subseteq \mathcal{U},\, |A|=L} \sum_{S \in \mathcal{R}} P_w(S) \le \alpha = 0.05,
+  \label{eq:exact_type1}
+\end{equation}
+其中 $\mathcal{U}$ 为抽样框，$\mathcal{R}$ 为预登记拒绝域。由于 $w_i$ 与 $\mathcal{R}$ 完全基于公开信息冻结、不触碰隐藏标签，式~\eqref{eq:exact_type1} 提供了无分布假设、无渐近近似误差的严格有限总体保证\cite{dumbgen2021exact, klauenberg2021acceptance}。
+
+\subsection{序贯自适应名额转移与联合权重优化（主推 A1）}
+
+单阶段均分（$4+4$）在静态消融（包括加密网格 Q5、非对称 $(3,5)$ 固定分割、独有层收缩及混合特征尺度）中已接近静态极限（$P(18)\approx 77.23\%$）。突破的关键在于引入\textbf{序贯早停与余量跨库转移}，其方向选择受两库离散组合结构的深刻不对称性支配：
+
+\begin{proposition}[FD002 与 FD004 在 $n=5$ 下的第一类错误不对称性]
+  \label{prop:asym}
+  在 FD002 抽样框（$M_2=20, L_2=5$）上扩样至 $n=5$ 时，即便退化为等概 SRS（$\gamma=0$），计数拒绝域 $f\ge 3$ 对应的最坏第一类错误率为 $\binom{5}{3}\binom{15}{2}/\binom{20}{5} + \cdots \approx \mathbf{0.0726} > 0.05$，因而 $n=5$ 无法在 $f\ge 3$ 处拒绝，只能退回更严苛的 $f\ge 4$，导致功效反而跌至约 $80.6\%$（低于 $n=4, f\ge 3$ 时的约 $87.7\%$）。相反，在 FD004（$M_4=19, L_4=4$）上扩样至 $n=5$ 时，温和截断 PPS 可在 $f\ge 3$ 下严格满足 $\alpha \le 0.05$，并将单库功效从约 $88.0\%$ 大幅抬升至 $93.62\%$--$94.09\%$。
+\end{proposition}
+
+命题~\ref{prop:asym} 从理论上直接决定了最优序贯顺序应为\textbf{「先 FD002、余量转移给 FD004」}（骨架 \textbf{S1}）：先对 FD002 进行至多 $n_{\max}=4$ 次的嵌套早停抽样（若前 3 次即累计 3 台真实失效则立即拒绝「未超限」并早停，释放 1 次余量名额）；随后将剩余名额全部转投 FD004——若余量达 $n=5$ 则启用温和截断 PPS 并在 $f\ge 3$ 处检验，否则在 $n=4$ 支路执行高区分度截断 PPS。
+
+在此序贯骨架上，本文进一步考察了两条精细优化路径：（i）\textbf{逆权/逆倾向 $f=2$ 富集（W1/W2）}，在最坏 Type I 剩余 $\alpha$ 缝隙内，将部分 $f=2$ 且逆抽样权重最高的原子样本纳入拒绝域；（ii）\textbf{序贯联合权重优化（主推 A1 及富集变体 A2）}，在公开规划的粗$\to$细网格上，联合优选 FD002 序贯支路与 FD004 的 $n=5$、$n=4$ 两条支路的截断参数 $(c,\gamma)$，使三条支路的最坏 Type I 均贴近但不超过 0.05，从而最大化公开规划联合全对概率。主推策略 \textbf{A1} 的完整执行协议如算法~\ref{alg:a1} 所示。
+
+\begin{algorithm}[htbp]
+  \caption{序贯联合权重截断 PPS 可靠性审计协议（主推策略 A1）}
+  \label{alg:a1}
+  \small
+  \begin{algorithmic}[1]
+    \REQUIRE 18 个缺失场景公开失告警集合 $\{\mathrm{Lost}_s\}$、公开概率 $\{p_i^{\mathrm{full}}\}$、冻结参数 $(c_2,\gamma_2)=(0.70,2.00)$、$(c_{4,5},\gamma_{4,5})=(0.70,0.81)$、$(c_{4,4},\gamma_{4,4})=(0.73,3.688)$、锁定预算 $B=10$。
+    \ENSURE 18 个场景判定结果 $\{\hat{d}_s\}$（满足最坏 Type I $\le 0.05$ 且零危险误判）。
+    \STATE \textbf{阶段 1（公开上界与锚点收口）：} 对所有 $R_s^{\mathrm{upper}}\le 0.02$ 的 14 个场景直接判「未超限」；调用 2 次 $\mathrm{reveal}(\cdot)$ 复核 FD002/\texttt{s20} 与 FD004/\texttt{s20} 共享锚点，保守确认二者「未超限」。剩余预算 $B_{\mathrm{rem}}\leftarrow 8$。
+    \STATE \textbf{阶段 2（FD002/\texttt{drop\_s11} 序贯早停抽样）：} 按式~\eqref{eq:trunc_pps} 计算权重 $w_i(c_2,\gamma_2)$，不放回序贯抽取至多 $n_2\le 4$ 台机组并累计确认失效数 $f_2$。
+    \IF{$f_2 = 3$（最早可在第 3 步触发早停）}
+      \STATE 停止 FD002 抽样，判 FD002/\texttt{drop\_s11} 为「超限」；记录实际耗用步数 $t_2\in\{3,4\}$。
+    \ELSE
+      \STATE 抽满 $t_2=4$ 步后若 $f_2<3$，判 FD002/\texttt{drop\_s11} 为「证据不足」。
+    \ENDIF
+    \STATE \textbf{阶段 3（余量转移至 FD004/\texttt{drop\_s11}）：} 令 $n_4 \leftarrow \min(B_{\mathrm{rem}} - t_2,\, 5)$。
+    \IF{$n_4 = 5$}
+      \STATE 选用温和截断权重 $w_i(c_{4,5},\gamma_{4,5})$ 不放回抽样 5 台，计失效数 $f_4$。
+    \ELSE
+      \STATE 选用 $n=4$ 支路权重 $w_i(c_{4,4},\gamma_{4,4})$ 不放回抽样 4 台，计失效数 $f_4$。
+    \ENDIF
+    \IF{$f_4 \ge 3$}
+      \STATE 判 FD004/\texttt{drop\_s11} 为「超限」；
+    \ELSE
+      \STATE 判 FD004/\texttt{drop\_s11} 为「证据不足」。
+    \ENDIF
+    \RETURN $\{\hat{d}_s\}$。
+  \end{algorithmic}
+\end{algorithm}
+
+\subsection{模型辅助 PPI 判定的对照设计}
+
+作为对照层（非保证主线），本文亦实现了基于预测辅助推断\cite{angelopoulos2023ppi}的残差校正判定（\texttt{r3\_d9\_ppi\_residual} 及补标签版 \texttt{r3\_d9\_ppi\_more\_labels}）：以公开 $p_i^{\mathrm{full}}$ 作代理预测 $f_i$，按
+\begin{equation}
+  \hat{K}_s = \sum_{i\in \mathrm{Lost}_s} f_i + \frac{M}{n}\sum_{i\in S}\left(Y_i - f_i\right)
+  \label{eq:ppi}
+\end{equation}
+构造单侧 95\% 正态近似下界 $\hat{K}_s - z_{0.95}\widehat{\mathrm{se}}$，当 $n\ge 3$ 且下界大于上限台数时将「证据不足」改为「超限」。后续审计证明该近似在有限不放回子集与非随机选样下不具备名义覆盖率保证，故仅作退化对照保留。
+
+% ==================== 第四节：评测协议与合规核验 ====================
+\section{评测协议与合规自检机制}
+
+全部策略均在本地固定评测器 \texttt{/workspace/turbofan-audit-bench/} 上运行，遵循以下评测与审计纪律：
+\begin{enumerate}
+  \item \textbf{锁定种子分数与精确设计层分列}：锁定随机种子下的单次运行结果（如 18/18 或 17/18）仅反映一次抽样实现；事后审计在不回写策略的前提下，按设计抽样概率精确枚举所有样本路径，计算真实结局下的精确设计层全对概率 $P(18)$，作为评价抽样设计优劣的客观主指标。
+  \item \textbf{零标签泄漏合规检查}：评测器内置自动化合规脚本，逐行扫描策略源码、禁止访问 \texttt{labels/} 目录或绕过 \texttt{reveal} 计数，并实时校验 \texttt{config/locked.json} 的 SHA-256 哈希。需要说明的是，早期随机基线曾读取 \texttt{session.\_revealed}（仅含其自身已揭示的记录，未触及未复核机组），而所有后续保守与有保证策略均未访问任何内部字段，合规核验全项通过。
+  \item \textbf{全枚举最坏 Type I 核验}：所有保证类策略的每个支路均在运行前经独立脚本验证最坏情况第一类错误率（\texttt{all\_pass=true}），确保无论真实失效如何分布，误报超限概率均严格不超过 0.05。
+\end{enumerate}
+
+% ==================== 第五节：实验结果与机理分析 ====================
+\section{实验结果与机理分析}
+
+除非特别注明，本节主盘实验均在预登记锁定配置 $B=10$、$L_{\mathrm{rate}}=0.02$、单侧最坏 $\alpha\le 0.05$ 下完成。
+
+\subsection{主盘策略演进与总览}
+
+表~\ref{tab:main_results} 与图~\ref{fig:strategy_evolution} 系统呈现了主线上各阶段有保证策略在锁定种子与精确设计层 $P(18)$ 上的完整演进轨迹。结合表~\ref{tab:main_results} 与图~\ref{fig:strategy_evolution} 可以清晰观察到四个关键递进阶段：
+
+\begin{table*}[t]
+  \centering
+  \caption{锁定主盘（$B=10, L_{\mathrm{rate}}=0.02, \alpha\le 0.05$）下各阶段有保证审计策略的锁盘表现与精确设计层 $P(18)$ 汇总}
+  \label{tab:main_results}
+  \small
+  \resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llcccc@{}}
+    \toprule
+    策略名称（逻辑角色） & 所属阶段 & 锁盘（正确/危险/不足/误报） & 精确设计层 $P(18)$ & 相对 Q4 & 相对 S1 \\
+    \midrule
+    V1 静态 SRS & 单阶段基线 & 17 / 0 / 1 / 0 & 60.99\% & — & — \\
+    Q1 概率比例 PPS（$\gamma=0.5$） & 单阶段 PPS & 18 / 0 / 0 / 0 & 67.43\% & — & — \\
+    Q3 分库 $\gamma$ PPS & 单阶段 PPS & 18 / 0 / 0 / 0 & 73.77\% & — & — \\
+    Q4 截断尺度 PPS（$c=0.8$） & 单阶段上限 & 18 / 0 / 0 / 0 & 77.23\% & 基准 & — \\
+    \midrule
+    Region-C 序贯拒绝域 & 序贯反例 & 16 / 0 / 2 / 0 & 66.45\% & $-10.78\text{pp}$ & $-13.81\text{pp}$ \\
+    逆向序贯（先 FD004） & 序贯反例 & 17 / 0 / 1 / 0 & 73.31\% & $-3.92\text{pp}$ & $-6.95\text{pp}$ \\
+    3+3+2 双边序贯 & 序贯反例 & 18 / 0 / 0 / 0 & 74.36\% & $-2.87\text{pp}$ & $-5.90\text{pp}$ \\
+    \midrule
+    S1 先 FD002$\to$余量 FD004 $n=5$ mild & 序贯主线 & \textbf{18 / 0 / 0 / 0} & \textbf{80.26\%} & $+3.03\text{pp}$ & 基准 \\
+    W1 IPW 富集序贯 & $f=2$ 富集 & \textbf{18 / 0 / 0 / 0} & 80.294\% & $+3.07\text{pp}$ & $+0.035\text{pp}$ \\
+    W2 逆权富集序贯 & $f=2$ 富集 & \textbf{18 / 0 / 0 / 0} & 80.30\% & $+3.08\text{pp}$ & $+0.045\text{pp}$ \\
+    \rowcolor{softgray}
+    \textbf{A1 序贯联合权重（主推）} & \textbf{联合优化} & \textbf{18 / 0 / 0 / 0} & \textbf{80.485\%} & \textbf{+3.26pp} & \textbf{+0.226pp} \\
+    A2 联合权重 + $n=4$ 富集 & 联合优化变体 & 17 / 0 / 1 / 0 & \textbf{80.536\%} & $+3.31\text{pp}$ & $+0.277\text{pp}$ \\
+    \bottomrule
+  \end{tabular}
+}
+\end{table*}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.92\textwidth]{figures/fig2_strategy_evolution.png}
+  \caption{锁定主盘（$B=10$）下各阶段有保证策略精确设计层全对概率 $P(18)$ 与序贯顺序/富集机理对比。单阶段截断 PPS（Q4）止步于 77.23\%；三组序贯反例均显著低于 Q4；先 FD002 序贯与联合权重优化（主推 A1）将设计层推至 80.485\%（A2 为 80.536\%），逼近 $B=10$ 下的约 80.5\% 近似平台，距 90\% 工程门槛尚存约 9.5 个百分点的结构性缺口。}
+  \label{fig:strategy_evolution}
+\end{figure*}
+
+\textbf{第一阶段（保守上下界基线，未列于表~\ref{tab:main_results} 统计保证层）：}在纯保守上下界口径下，完全不复核仅得 14/18，随机抽查基线达 16/18，而共享难例优先（\texttt{shared\_hard\_priority}）将正确确定结论数稳定提升至 \textbf{17/18}（0 危险误判、1 项 FD004/\texttt{drop\_s11} 证据不足），恰好触及命题~\ref{prop:ceiling} 证明的确定性天花板。
+
+\textbf{第二阶段（单阶段有保证 PPS 演进）：}引入精确最坏 Type I 控制后，等概 SRS（V1）在设计层仅获得 60.99\% 的全对概率（锁盘 17/18）。随着公开概率信息通过 Q1（67.43\%）、分库指数 Q3（73.77\%）逐步融入不放回 PPS，最终由截断尺度 Q4 将单阶段设计层推升至 \textbf{77.23\%}（锁盘 18/18），较 V1 净增 16.24 个百分点。静态加密网格（Q5）、固定非对称分配 $(3,5)$、独有层收缩及混合特征尺度等消融均未能在设计层稳定超越 Q4，表明静态均分架构已触及性能瓶颈。
+
+\textbf{第三阶段（序贯顺序机理与反例验证）：}如图~\ref{fig:strategy_evolution} 中红色反例柱与绿色主线柱的鲜明对比所示，并非任意序贯早停都能带来收益。逆向序贯（先 FD004）因挤占了 FD002 的高效 $n=4, f\ge 3$ 工作点，设计层跌至 \textbf{73.31\%}（锁盘 17/18）；3+3+2 双边序贯虽在锁定种子上偶得 18/18，但设计层仅 \textbf{74.36\%}，生动印证了「锁盘好看并不等于设计层更优」；Region-C 序贯拒绝域更大幅回退至 \textbf{66.45\%}（锁盘 16/18）。与之形成鲜明对比的是，遵循命题~\ref{prop:asym} 不对称机理的 \textbf{S1（先 FD002$\to$余量抬升 FD004 $n=5$ mild）}在锁盘 18/18 的同时，将设计层跃升至 \textbf{80.26\%}（相对 Q4 净增 $+3.03\text{pp}$）。
+
+\textbf{第四阶段（$f=2$ 富集上限与序贯联合权重优化）：}在 S1 骨架上尝试于 $f=2$ 边界引入逆倾向/逆权富集，W1（80.294\%）与 W2（80.303\%，表中记作 80.30\%）仅较 S1 微增 $+0.035\text{pp}$ 与 $+0.045\text{pp}$。其深层机理在于：FD004 的 $n=5$ mild 支路已几乎吃满 $\alpha=0.05$ 预算，任意纳入一个 $f=2$ 原子均会在最坏 $K=4$ 配置下顶破 0.05 红线；富集仅能作用于占比约 39\% 的 $n=4$ 路径，单库功效增益被封顶在 $0.04\text{--}0.06\text{pp}$。进一步通过公开规划粗$\to$细网格对三条支路进行联合权重优化（冻结参数与精确最坏 Type I 见表~\ref{tab:a1_params}），主推策略 \textbf{A1} 实现锁盘 \textbf{18/18}（0 危险、0 误报），精确设计层 $P(18)$ 刷新至 \textbf{80.485\%}（较 S1 提升 $+0.226\text{pp}$，较 Q4 提升 $+3.26\text{pp}$）；富集变体 A2 设计层略高（\textbf{80.536\%}），但锁定种子回落至 17/18（1 证据不足），因此综合锁盘与稳健性主推 A1。
+
+\begin{table}[htbp]
+  \centering
+  \caption{主推策略 A1 各支路冻结公开规划参数与全枚举精确最坏 Type I 核验结果（\texttt{all\_pass=true}）}
+  \label{tab:a1_params}
+  \small
+  \resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lcccc@{}}
+    \toprule
+    序贯支路 & 抽样上限 & 冻结参数 $(c,\gamma)$ & 拒绝域 & 最坏 Type I \\
+    \midrule
+    FD002 序贯支路 & $n\le 4$ & $(0.70,\, 2.00)$ & 嵌套 $f\ge 3$ & 0.049980 \\
+    FD004 余量支路 & $n=5$ & $(0.70,\, 0.81)$ & $f\ge 3$ & 0.049901 \\
+    FD004 回退支路 & $n=4$ & $(0.73,\, 3.688)$ & $f\ge 3$ & 0.049842 \\
+    \bottomrule
+  \end{tabular}
+}
+\end{table}
+
+\subsection{设计层判定分布与单库功效抬升机理}
+
+为深入解析序贯联合优化增益的来源，图~\ref{fig:outcome_dist}(a) 展示了 V1、Q4、S1 与 A1 在精确设计层下的正确判定数概率分布 $P(\text{正确数}=16/17/18)$，图~\ref{fig:outcome_dist}(b) 则分解了 FD004/\texttt{drop\_s11} 单库检验功效的逐级抬升过程。
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.95\textwidth]{figures/fig3_outcome_distribution.png}
+  \caption{(a) V1、Q4、S1 与主推策略 A1 在精确设计层下的正确判定数概率分布 $P(16/17/18)$ 对比；(b) 序贯早停释放余量后 FD004/\texttt{drop\_s11} 单库检验功效从 $n=4$ 到 $n=5$ 的抬升机理。A1 通过将约 57.3\% 概率质量下的 FD004 支路抬升至 $n=5$（功效 94.09\%），并将 $n=4$ 回退支路功效由 88.04\% 提升至 90.51\%，系统压缩了「1 场景证据不足」与「2 场景证据不足」的尾部概率。}
+  \label{fig:outcome_dist}
+\end{figure*}
+
+由图~\ref{fig:outcome_dist}(a) 可见，从 V1 到 A1，两项难例全部漏判为「证据不足」的概率 $P(16)$ 由 4.41\% 压缩至 1.25\%，单场景证据不足的概率 $P(17)$ 由 34.6\% 降至 18.3\%，从而把全对概率 $P(18)$ 稳步推高至 80.485\%。图~\ref{fig:outcome_dist}(b) 进一步从单库功效层面印证了这一机理：当 FD002 序贯早停成功释放 1 次余量名额时（在 A1 精确路径分布中，FD004 获得 $n\ge 5$ 的概率质量高达 59.75\%），FD004 单库功效由 Q4 $n=4$ 的 88.04\% 跃升至 S1 $n=5$ 的 93.62\%（$+5.58\text{pp}$），经 A1 联合权重优化后进一步达到 \textbf{94.09\%}；即便 FD002 未能早停、FD004 回退至 $n=4$，A1 联合优化亦将其单库功效由 88.04\% 提高至 \textbf{90.51\%}。这表明 A1 在 $B=10$ 与 $\alpha\le 0.05$ 的双重硬约束下已几乎榨干了离散组合空间的全部统计功效。
+
+\subsection{预算相变分析：\texorpdfstring{$B=8\ldots 14$}{B=8..14} 敏感性扫描}
+
+既然主盘 $B=10$ 下的有保证近似平台止步于约 80.5\%、距 90\% 工程门槛仍有约 9.5 个百分点缺口，一个自然的工程问题是：在\textbf{不修改锁定主盘配置}的前提下，至少需要多大的全局复核预算 $B$ 才能在严格 $\alpha\le 0.05$ 下稳定跨越 90\% 或 95\%？表~\ref{tab:budget_phase} 与图~\ref{fig:budget_phase} 给出了 $B=8\ldots 14$ 的事后精确设计层相变扫描结果。
+
+\begin{table}[htbp]
+  \centering
+  \caption{$B=8\ldots 14$ 严格 $\alpha\le 0.05$ 下三类有保证设计的精确设计层 $P(18)$ 敏感性表（不修改锁定主盘）}
+  \label{tab:budget_phase}
+  \small
+  \resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}cccc@{}}
+    \toprule
+    全局预算 $B$ & 静态 SRS & 静态截断 PPS & 序贯（$n_{\max}\le 4$） \\
+    \midrule
+    8 & 18.45\% & 45.81\% & 45.81\% \\
+    9 & 35.75\% & 59.81\% & \textbf{70.74\%} \\
+    \rowcolor{softgray}
+    \textbf{10（锁定主盘）} & 60.99\% & 77.23\% & \textbf{80.48\%} \\
+    11 & 76.73\% & 82.12\% & \textbf{82.90\%} \\
+    12 & 71.11\% & \textbf{85.44\%} & 84.01\% \\
+    13 & 85.99\% & \textbf{90.85\%} & 86.19\% \\
+    14 & \textbf{90.90\%} & \textbf{92.95\%} & 87.29\% \\
+    \bottomrule
+  \end{tabular}
+}
+\end{table}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.88\textwidth]{figures/fig4_budget_phase_transition.png}
+  \caption{严格最坏情况 Type I $\le 0.05$ 约束下总复核预算 $B=8\ldots 14$ 的精确设计层 $P(18)$ 相变曲线（事后敏感性分析，未修改 \texttt{config/locked.json}）。在紧预算区 $B\in\{9,10,11\}$ 内序贯早停显著占优；当 $B\ge 12$ 时 FD002 解锁高样本工作点使静态截断 PPS 反超，并于 $B=13$（90.85\%）率先突破 90\% 工程门槛，静态 SRS 则于 $B=14$（90.90\%）跨过 90\%；$B\le 14$ 内均未触及 95\%。}
+  \label{fig:budget_phase}
+\end{figure*}
+
+结合表~\ref{tab:budget_phase} 与图~\ref{fig:budget_phase} 可以识别出清晰的两阶段预算相变规律：
+\begin{itemize}
+  \item \textbf{紧预算序贯占优区（$B\in\{9,10,11\}$）}：在此区间内，单纯静态扩样受制于离散超几何临界值的阶跃跳变（例如 $B=9$ 时静态 PPS 仅 59.81\%，而序贯早停高达 70.74\%，领先近 11 个百分点；锁定主盘 $B=10$ 下序贯 80.48\% 领先静态 PPS 的 77.23\% 达 3.25 个百分点），序贯早停与余量转移价值最为突出。
+  \item \textbf{宽预算静态反超与 90\% 门槛（$B\ge 12$）}：当总预算放宽至 $B\ge 12$ 时，FD002 得以解锁 $n=6, f\ge 4$ 等高样本静态工作点，静态截断 PPS 曲线反超受限于 $n_{\max}\le 4$ 的序贯曲线；\textbf{首次跨越 90\% 工程门槛的最小预算为静态截断 PPS 的 $B=13$（分割 $6+5$，$P(18)=90.85\%$）}，而\textbf{静态 SRS 需至 $B=14$（分割 $7+5$，$P(18)=90.90\%$）}。在 $B\le 14$ 范围内，三类设计均未达到 95\%（静态 PPS 在 $B=14$ 最高达 92.95\%）。注：表~\ref{tab:budget_phase} 中 SRS 在 $B=12$ 较 $B=11$ 出现小幅回落（76.73\%$\to$71.11\%），正是离散样本量下超几何临界值整数阶跃的典型非单调现象。
+\end{itemize}
+
+这一相变规律具有明确的工程决策指导意义：若实际运维场景强要求在严格 $\alpha\le 0.05$ 下使设计层全对概率达到 90\% 以上，决策重点应当是申请将复核名额提升至 $B=13\text{--}14$，而非继续在 $B=10$ 上进行小数点后第一位的权重微调。
+
+\subsection{跨随机种子稳健性与模型辅助失准对照}
+\label{sec:robust}
+
+为检验抽样设计在多次随机实现下的稳定性，并定量厘清第\textcircled{\scriptsize 3}层「模型辅助判定」为何必须与第\textcircled{\scriptsize 2}层「严格设计层保证」分列，图~\ref{fig:robustness}(a)--(b) 分别展示了 500 随机种子蒙特卡洛稳健性检验与模型辅助 PPI 失准压力测试结果。
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.95\textwidth]{figures/fig5_robustness_and_miscalibration.png}
+  \caption{(a) A1、S1、W1 与 A2 在 500 个独立随机种子下的全对占比实测与精确设计层理论值 $P(18)$ 对比（危险误判占比均为 0\%）；(b) 模型辅助 PPI 判定（\texttt{r3\_d9\_ppi\_more\_labels}）在 4,000 次合成失准抽样中的误报超限率与单侧下界欠覆盖率，对照设计层保证策略 A1 在任意失准配置下的严格 $\le 5.0\%$ 红线。}
+  \label{fig:robustness}
+\end{figure*}
+
+如图~\ref{fig:robustness}(a) 所示，跨 500 个随机种子实测中，主推策略 \textbf{A1} 的正确数=18 占比达 \textbf{81.8\%}，S1 达 \textbf{80.4\%}，W1 达 \textbf{79.0\%}，A2 为 \textbf{78.6\%}，均紧密围绕各自精确设计层理论值（80.485\%、80.26\%、80.294\%、80.536\%）做正常的蒙特卡洛涨落，且全部 4 组策略在 500 次抽样中的\textbf{危险误判率均为 0\%}，充分验证了设计层概率的可靠性与 A1 的综合优势。
+
+反观图~\ref{fig:robustness}(b)，早期在锁定种子上同样取得 18/18 的模型辅助 PPI 策略（\texttt{r3\_d9\_ppi\_more\_labels}），在 4,000 次合成失准结局压力测试中暴露出严重风险：在「无信息边界」失准世界下，FD002 误报超限率已升至 5.45\%（单侧下界欠覆盖率达 10.22\%，超过名义 5\% 红线两倍）；在「反向失准」世界下，FD002 误报超限率更飙升至 \textbf{12.63\%}，单侧下界欠覆盖率高达 \textbf{24.05\%}（FD004 欠覆盖率亦达 7.06\%）。其根源在于式~\eqref{eq:ppi} 的正态近似下界在有限不放回小样本与非随机选样日程下失效，且强烈依赖公开概率 $p_i^{\mathrm{full}}$ 的校准质量。相比之下，本文主推的精确设计层策略 A1 对任何真值配置（哪怕模型概率完全反向失准）均严格守住最坏 Type I $\le 4.998\% \le 5.0\%$ 的理论红线。
+
+\subsection{三层结论口径汇总}
+
+按照本文第四项强制披露要求，表~\ref{tab:three_tiers} 将全文三层结论口径并列汇总，确保引用与工程落地时界限分明。
+
+\begin{table}[htbp]
+  \centering
+  \caption{全文三层结论口径强制分列对照表}
+  \label{tab:three_tiers}
+  \small
+  \begin{tabular}{@{}p{2.0cm}p{2.3cm}p{3.4cm}@{}}
+    \toprule
+    结论层级 & 理论依据与假设 & 本文代表结果 \\
+    \midrule
+    \textcircled{\scriptsize 1} 保守上下界确定性层 & 纯计数上下界证明，不依赖抽样模型 & $B=10$ 确定性天花板 \textbf{17/18}；共享优先达 17/18（0 危险） \\
+    \addlinespace[3pt]
+    \textcircled{\scriptsize 2} 严格设计层统计保证层 & 预登记随机抽样 + 全枚举最坏 Type I $\le 0.05$（无标签泄漏） & 主盘 $B=10$：主推 \textbf{A1 = 80.485\%}（锁盘 18/18，500 种子 81.8\%）；相变：静态 PPS $B=13$ 跨 90\%（90.85\%） \\
+    \addlinespace[3pt]
+    \textcircled{\scriptsize 3} 模型辅助 / 未验证退化层 & 依赖公开概率校准或渐近正态近似 & 早期 PPI 式 18，失准下误报达 12.63\%、欠覆盖 24.05\%，已降级单列 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% ==================== 第六节：局限性与讨论 ====================
+\section{局限性与讨论}
+
+在肯定上述方法论与实证进展的同时，本文须坦诚界定以下五项局限与未证明边界：
+\begin{enumerate}
+  \item \textbf{外部有效性与平台差异}：本文全部指标均在公开 NASA C-MAPSS 与自建冻结模型重建平台上测得，告警变化场景数（FD002=7、FD004=3）与既有方案样例（2、5）不同。本文回答的是「在冻结重建平台与预登记假设下不同审计策略的相对优劣与统计机理」，不能直接外推为外部原始原型上的绝对得分。
+  \item \textbf{预登记假设与单次实现区分}：$B=10$ 与 $L_{\mathrm{rate}}=0.02$ 为预登记设定；锁定种子上的 18/18 或 17/18 是单次抽样实现，精确设计层 $P(18)$ 则是抽样分布上的理论期望，二者不可混为一谈。
+  \item \textbf{缺失模式与任务范围}：当前仅考察 18 个单传感器缺失场景与二分类固定窗口预警，尚未扩展至多传感器并发缺失、连续 RUL 回归区间审计或在线流式到达场景。
+  \item \textbf{大样本计算近似}：第 5.3 节预算相变扫描中，针对 $n\ge 7$ 的部分 PPS 组合因枚举空间爆炸采用 SRS 功率作保守替代，序贯路径枚举限于 $n_{\max}\in\{3,4\}$；这些近似使相变曲线偏保守，未反向夸大性能。
+  \item \textbf{多重检验与未测方向}：本文当前按单库最坏 $\alpha\le 0.05$ 控制两项难例检验，尚未对多场景联合假发现比例\cite{hemerik2019permutation}或复杂去偏估计器\cite{kossen2021active}开展实测，亦不声称 $B=10$ 下设计层可稳定达到 90\% 或 95\%。
+\end{enumerate}
+
+% ==================== 第七节：结论与展望 ====================
+\section{结论与展望}
+
+本文针对传感器数据缺失下冻结涡扇故障预测模型的可靠性审计问题，在公开 NASA C-MAPSS 重建平台与预登记假设（$B=10, L_{\mathrm{rate}}=0.02$）下，系统建立了覆盖保守确定性边界、单阶段截断 PPS、序贯自适应名额转移与预算相变的完整审计框架。研究得出以下核心结论：
+\begin{enumerate}
+  \item \textbf{保守确定性边界}：在纯保守上下界口径下，17/18 为 $B=10$ 时的确定性天花板；共享难例优先策略可稳定触及该上限（17/0/1），但无法同时保守坐实两项 \texttt{drop\_s11} 超限。
+  \item \textbf{有保证设计层跃升与主推策略 A1}：在严格最坏 $\alpha\le 0.05$ 与无标签泄漏约束下，截断尺度 PPS（Q4）将单阶段设计层 $P(18)$ 由 SRS 的 60.99\% 推升至 77.23\%；进一步利用 FD002 与 FD004 在 $n=5$ 处的离散 Type I 不对称性（FD002 $n=5$ SRS 在 $f\ge 3$ 的最坏 Type I 达 0.0726），构建「先 FD002 早停、余量抬升 FD004」的序贯联合权重主推策略 \textbf{A1}，实现锁盘 \textbf{18/18}（0 危险、0 误报）、精确设计层 \textbf{80.485\%}（500 种子 81.8\%、0 危险）。逆向、双边、Region-C 反例及 $f=2$ 富集封顶分析共同印证了 $B=10$ 下的约 80.5\% 近似平台。
+  \item \textbf{预算规划与口径纪律}：事后 $B=8\ldots 14$ 相变分析表明，若工程上强要求在严格 $\alpha\le 0.05$ 下跨越 90\% 门槛，应优先将预算配置提升至静态 PPS 的 $B=13$（90.85\%）或静态 SRS 的 $B=14$（90.90\%）；同时必须坚持将模型辅助 PPI 等未验证方法与有保证结论严格分列。
+\end{enumerate}
+
+未来工作将在坚守预登记与防泄漏纪律的基础上，朝三个方向推进：（i）将序贯预算相变扩展至更宽的 $n_{\max}$ 族与联合多重性控制；（ii）研究跨缺失模式的校准诊断机制，界定模型辅助信息在何种条件下可转化为有严格保证的增益；（iii）在具备与外部原型对齐的告警变化数据时，独立开展跨平台外部复核与多传感器并发缺测审计。
+
+% ==================== 附录：核心术语表 ====================
+\appendix
+\section{核心术语与符号对照}
+
+\begin{table}[htbp]
+  \centering
+  \caption{本文核心审计术语与口径定义}
+  \label{tab:glossary}
+  \small
+  \begin{tabular}{@{}p{2.2cm}p{5.5cm}@{}}
+    \toprule
+    术语 & 定义与口径说明 \\
+    \midrule
+    危险误判 & 场景真实超限却误判为「未超限」（本文保证类方法均为 0） \\
+    误报超限 & 场景真实未超限却误判为「超限」（受最坏 Type I $\le 0.05$ 控制） \\
+    证据不足 & 保守上下界或统计检验均不足以定案，不计入正确确定结论 \\
+    共享复核 & 一次 \texttt{reveal} 结局同时服务于多个以该机组为失告警候选的场景 \\
+    截断 PPS & 按 $w_i=\min(p_i^{\mathrm{full}}, c)^{\gamma}$ 构造的不放回概率比例抽样 \\
+    有保证统计判定 & 预登记随机抽样 + 全枚举精确检验，设计分布下最坏 Type I $\le \alpha$ \\
+    模型辅助判定 & 依赖公开模型概率校准或正态近似的统计判定，不属保证层 \\
+    锁定配置哈希 & \texttt{\seqsplit{e46580aa5727fb94ac454570302384c23416e2903cb54a15ea6341640abe2dab}}（全程未修改） \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% ==================== 参考文献 ====================
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

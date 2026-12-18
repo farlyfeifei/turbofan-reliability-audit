@@ -1,0 +1,44 @@
+{
+  "locked_sha256": "e46580aa5727fb94ac454570302384c23416e2903cb54a15ea6341640abe2dab",
+  "locked_ok": true,
+  "prereg_sha256": "b73d5c0b42660e12b796f810dc85ccfa2418876b498a8d1e7acb428c8dd0d18c",
+  "prereg_sha_match": true,
+  "source_isolation_ok": true,
+  "source_details": [
+    {
+      "file": "agents/r15a_common.py",
+      "code_hits": []
+    },
+    {
+      "file": "agents/r15a_a1_seq_fd004_first_fd002_n5.py",
+      "code_hits": []
+    },
+    {
+      "file": "agents/r15a_b1_stage3_then_transfer2.py",
+      "code_hits": []
+    },
+    {
+      "file": "agents/r15a_c1_seq_fd002_regionC_fd004_mild.py",
+      "code_hits": []
+    }
+  ],
+  "results_exist": {
+    "a1": true,
+    "b1": true,
+    "c1": true
+  },
+  "typeI_all_pass": true,
+  "dangerous_misjudge": [
+    0,
+    0,
+    0
+  ],
+  "false_over_alarm": [
+    0,
+    0,
+    0
+  ],
+  "zero_dangerous": true,
+  "zero_false_over": true,
+  "all_pass": true
+}

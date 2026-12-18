@@ -1,0 +1,861 @@
+{
+ "note": "Independent exact post-hoc design-success computation for 14B S1 and S2 (new file v2, read-only verification).\nv1 (exact_14b_design_success_round15.py) nested ordered enumerations of both datasets (~1e10 paths) and ended without\noutput; v2 groups ordered paths by the reviewed set (early stop depends on the reviewed set only up to order through f),\nso it enumerates FD002 ordered paths (116,280) once and FD004 subsets.\nReads labels/ (post-hoc only). Does not modify analysis_round14b_adaptive_exact/.\nAll 18 scenario decisions are recomputed from conservative bounds plus the agent's own exact test (reject_count_pps).\n",
+ "anchors": {
+  "FD002": {
+   "unit": 62,
+   "y": 0
+  },
+  "FD004": {
+   "unit": 67,
+   "y": 0
+  }
+ },
+ "cap": {
+  "FD002": 5,
+  "FD004": 4
+ },
+ "truth": {
+  "FD002/drop_s12": "未超限",
+  "FD002/drop_s2": "未超限",
+  "FD002/drop_s3": "未超限",
+  "FD002/drop_s4": "未超限",
+  "FD002/drop_s7": "未超限",
+  "FD002/drop_s11": "超限",
+  "FD002/drop_s15": "未超限",
+  "FD002/drop_s17": "未超限",
+  "FD002/drop_s20": "未超限",
+  "FD004/drop_s12": "未超限",
+  "FD004/drop_s2": "未超限",
+  "FD004/drop_s3": "未超限",
+  "FD004/drop_s4": "未超限",
+  "FD004/drop_s7": "未超限",
+  "FD004/drop_s11": "超限",
+  "FD004/drop_s15": "未超限",
+  "FD004/drop_s17": "未超限",
+  "FD004/drop_s20": "未超限"
+ },
+ "frames": {
+  "FD002": {
+   "M": 20,
+   "anchor_in_drop_s11": true,
+   "K_frame_posthoc": 16
+  },
+  "FD004": {
+   "M": 19,
+   "anchor_in_drop_s11": true,
+   "K_frame_posthoc": 14
+  }
+ },
+ "cons_drop_s11_after_anchors": {
+  "FD002": "证据不足",
+  "FD004": "证据不足"
+ },
+ "S1_exact": {
+  "distribution": {
+   "correct=16,dangerous=0,insufficient=2,false_over=0": 0.01107515405363783,
+   "correct=17,dangerous=0,insufficient=1,false_over=0": 0.18633540804012444,
+   "correct=18,dangerous=0,insufficient=0,false_over=0": 0.8025894379092223
+  },
+  "distribution_correct": {
+   "16": 0.01107515405363783,
+   "17": 0.18633540804012444,
+   "18": 0.8025894379092223
+  },
+  "P18": 0.8025894379092223,
+  "P_dangerous_gt0": 0,
+  "P_false_over_gt0": 0,
+  "total_prob": 1.0000000000029845,
+  "P_FD002_reject": 0.8771230147403705,
+  "P_both_drop_s11_reject": 0.8025894379092223,
+  "allocation_distribution": {
+   "fd002_used=2,fd004_n=5": 0.02274952318411821,
+   "fd002_used=3,fd004_n=5": 0.5859466126660573,
+   "fd002_used=4,fd004_n=4": 0.3913038641513513
+  },
+  "emulation_check": {
+   "n": 41,
+   "n_match": 41,
+   "details": [
+    {
+     "seed": 20261217,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 4,
+     "fd004_n": 4
+    },
+    {
+     "seed": 0,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 1,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 2,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 3,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 4,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 4,
+     "fd004_n": 4
+    },
+    {
+     "seed": 5,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 6,
+     "actual": [
+      17,
+      0,
+      1,
+      0
+     ],
+     "emulated": [
+      17,
+      0,
+      1,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 7,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 8,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 4,
+     "fd004_n": 4
+    },
+    {
+     "seed": 9,
+     "actual": [
+      17,
+      0,
+      1,
+      0
+     ],
+     "emulated": [
+      17,
+      0,
+      1,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 4,
+     "fd004_n": 4
+    },
+    {
+     "seed": 10,
+     "actual": [
+      17,
+      0,
+      1,
+      0
+     ],
+     "emulated": [
+      17,
+      0,
+      1,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 11,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 12,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 13,
+     "actual": [
+      17,
+      0,
+      1,
+      0
+     ],
+     "emulated": [
+      17,
+      0,
+      1,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 4,
+     "fd004_n": 4
+    },
+    {
+     "seed": 14,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 15,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 16,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 17,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 18,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 4,
+     "fd004_n": 4
+    },
+    {
+     "seed": 19,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 20,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 4,
+     "fd004_n": 4
+    },
+    {
+     "seed": 21,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 22,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 23,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 24,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 4,
+     "fd004_n": 4
+    },
+    {
+     "seed": 25,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 26,
+     "actual": [
+      17,
+      0,
+      1,
+      0
+     ],
+     "emulated": [
+      17,
+      0,
+      1,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 27,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 28,
+     "actual": [
+      17,
+      0,
+      1,
+      0
+     ],
+     "emulated": [
+      17,
+      0,
+      1,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 4,
+     "fd004_n": 4
+    },
+    {
+     "seed": 29,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 30,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 31,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 32,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 4,
+     "fd004_n": 4
+    },
+    {
+     "seed": 33,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 34,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 35,
+     "actual": [
+      17,
+      0,
+      1,
+      0
+     ],
+     "emulated": [
+      17,
+      0,
+      1,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 4,
+     "fd004_n": 4
+    },
+    {
+     "seed": 36,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 4,
+     "fd004_n": 4
+    },
+    {
+     "seed": 37,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 4,
+     "fd004_n": 4
+    },
+    {
+     "seed": 38,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    },
+    {
+     "seed": 39,
+     "actual": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "emulated": [
+      18,
+      0,
+      0,
+      0
+     ],
+     "match": true,
+     "reveals": 10,
+     "fd002_used": 3,
+     "fd004_n": 5
+    }
+   ]
+  }
+ }
+}

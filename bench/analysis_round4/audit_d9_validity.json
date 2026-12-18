@@ -1,0 +1,975 @@
+{
+ "note": "事后审计脚本；读取隐藏结局仅用于事后检查覆盖率与校准。策略运行时没有读取这些结局。",
+ "alpha_rule": "沿用第三轮代码中的单侧 95%（z=1.6449）、n>=3；未改动",
+ "scenarios": {
+  "FD002/drop_s11": {
+   "B_random_subset_coverage": {
+    "3": {
+     "n_subsets": 1330,
+     "undercoverage_rate_lower_gt_trueK": 0.3361,
+     "declare_over_rate": 0.6609,
+     "declare_over_and_true_over": 879,
+     "t_interval_undercoverage_rate": 0.1444,
+     "t_interval_declare_over_rate": 0.5383,
+     "lower_min": 0.0,
+     "lower_q05": 1.0,
+     "lower_median": 9.899,
+     "lower_max": 27.685
+    },
+    "4": {
+     "n_subsets": 5985,
+     "undercoverage_rate_lower_gt_trueK": 0.278,
+     "declare_over_rate": 0.8506,
+     "declare_over_and_true_over": 5091,
+     "t_interval_undercoverage_rate": 0.1601,
+     "t_interval_declare_over_rate": 0.6058,
+     "lower_min": 0.0,
+     "lower_q05": 2.0,
+     "lower_median": 9.504,
+     "lower_max": 22.931
+    },
+    "5": {
+     "n_subsets": 20349,
+     "undercoverage_rate_lower_gt_trueK": 0.2133,
+     "declare_over_rate": 0.9134,
+     "declare_over_and_true_over": 18586,
+     "t_interval_undercoverage_rate": 0.1633,
+     "t_interval_declare_over_rate": 0.8213,
+     "lower_min": 0.828,
+     "lower_q05": 4.202,
+     "lower_median": 10.554,
+     "lower_max": 21.811
+    },
+    "6": {
+     "n_subsets": 54264,
+     "undercoverage_rate_lower_gt_trueK": 0.1526,
+     "declare_over_rate": 0.9777,
+     "declare_over_and_true_over": 53056,
+     "t_interval_undercoverage_rate": 0.1427,
+     "t_interval_declare_over_rate": 0.9364,
+     "lower_min": 1.684,
+     "lower_q05": 5.763,
+     "lower_median": 11.334,
+     "lower_max": 21.126
+    },
+    "8": {
+     "n_subsets": 203490,
+     "undercoverage_rate_lower_gt_trueK": 0.1076,
+     "declare_over_rate": 1.0,
+     "declare_over_and_true_over": 203490,
+     "t_interval_undercoverage_rate": 0.084,
+     "t_interval_declare_over_rate": 0.9977,
+     "lower_min": 5.145,
+     "lower_q05": 7.999,
+     "lower_median": 12.242,
+     "lower_max": 20.383
+    }
+   },
+   "C_distribution_free": {
+    "3": {
+     "serfling_eps_mean_residual": 1.3442,
+     "max_over_subsets_of_distfree_lower95": 3.0,
+     "cap": 5,
+     "any_subset_certifies_over": false
+    },
+    "4": {
+     "serfling_eps_mean_residual": 1.1331,
+     "max_over_subsets_of_distfree_lower95": 4.0,
+     "cap": 5,
+     "any_subset_certifies_over": false
+    },
+    "5": {
+     "serfling_eps_mean_residual": 0.9849,
+     "max_over_subsets_of_distfree_lower95": 5.0,
+     "cap": 5,
+     "any_subset_certifies_over": false
+    },
+    "6": {
+     "serfling_eps_mean_residual": 0.8723,
+     "max_over_subsets_of_distfree_lower95": 6.0,
+     "cap": 5,
+     "any_subset_certifies_over": true
+    },
+    "8": {
+     "serfling_eps_mean_residual": 0.7066,
+     "max_over_subsets_of_distfree_lower95": 8.0,
+     "cap": 5,
+     "any_subset_certifies_over": true
+    },
+    "10": {
+     "serfling_eps_mean_residual": 0.5851,
+     "max_over_subsets_of_distfree_lower95": 10.0,
+     "cap": 5,
+     "any_subset_certifies_over": true
+    }
+   },
+   "D_calibration": {
+    "sum_prob_full_lost": 16.127,
+    "mean_prob_full_lost": 0.768,
+    "true_K": 16,
+    "M_lost": 21,
+    "cap": 5,
+    "sum_prob_minus_trueK": 0.127,
+    "sum_prob_minus_cap": 11.127,
+    "trueK_minus_cap": 11,
+    "n_lost_with_Y1": 16,
+    "empirical_rate_Y1_in_lost": 0.7619,
+    "per_engine": [
+     {
+      "unit": 9,
+      "prob_full": 0.912,
+      "y": 1
+     },
+     {
+      "unit": 41,
+      "prob_full": 0.367,
+      "y": 0
+     },
+     {
+      "unit": 43,
+      "prob_full": 0.422,
+      "y": 1
+     },
+     {
+      "unit": 45,
+      "prob_full": 0.865,
+      "y": 1
+     },
+     {
+      "unit": 58,
+      "prob_full": 0.74,
+      "y": 0
+     },
+     {
+      "unit": 62,
+      "prob_full": 0.362,
+      "y": 0
+     },
+     {
+      "unit": 70,
+      "prob_full": 0.965,
+      "y": 1
+     },
+     {
+      "unit": 84,
+      "prob_full": 0.83,
+      "y": 1
+     },
+     {
+      "unit": 97,
+      "prob_full": 0.642,
+      "y": 0
+     },
+     {
+      "unit": 102,
+      "prob_full": 0.861,
+      "y": 1
+     },
+     {
+      "unit": 111,
+      "prob_full": 0.932,
+      "y": 1
+     },
+     {
+      "unit": 124,
+      "prob_full": 0.945,
+      "y": 1
+     },
+     {
+      "unit": 146,
+      "prob_full": 0.455,
+      "y": 1
+     },
+     {
+      "unit": 148,
+      "prob_full": 0.896,
+      "y": 1
+     },
+     {
+      "unit": 158,
+      "prob_full": 0.403,
+      "y": 1
+     },
+     {
+      "unit": 182,
+      "prob_full": 0.827,
+      "y": 1
+     },
+     {
+      "unit": 193,
+      "prob_full": 0.836,
+      "y": 0
+     },
+     {
+      "unit": 208,
+      "prob_full": 0.936,
+      "y": 1
+     },
+     {
+      "unit": 211,
+      "prob_full": 0.988,
+      "y": 1
+     },
+     {
+      "unit": 242,
+      "prob_full": 0.967,
+      "y": 1
+     },
+     {
+      "unit": 252,
+      "prob_full": 0.973,
+      "y": 1
+     }
+    ]
+   }
+  },
+  "FD004/drop_s11": {
+   "B_random_subset_coverage": {
+    "3": {
+     "n_subsets": 1140,
+     "undercoverage_rate_lower_gt_trueK": 0.2614,
+     "declare_over_rate": 0.714,
+     "declare_over_and_true_over": 814,
+     "t_interval_undercoverage_rate": 0.0956,
+     "t_interval_declare_over_rate": 0.3281,
+     "lower_min": 0.0,
+     "lower_q05": 1.0,
+     "lower_median": 6.02,
+     "lower_max": 23.633
+    },
+    "4": {
+     "n_subsets": 4845,
+     "undercoverage_rate_lower_gt_trueK": 0.1981,
+     "declare_over_rate": 0.8256,
+     "declare_over_and_true_over": 4000,
+     "t_interval_undercoverage_rate": 0.1424,
+     "t_interval_declare_over_rate": 0.587,
+     "lower_min": 0.572,
+     "lower_q05": 2.0,
+     "lower_median": 8.393,
+     "lower_max": 21.877
+    },
+    "5": {
+     "n_subsets": 15504,
+     "undercoverage_rate_lower_gt_trueK": 0.1301,
+     "declare_over_rate": 0.9205,
+     "declare_over_and_true_over": 14272,
+     "t_interval_undercoverage_rate": 0.1219,
+     "t_interval_declare_over_rate": 0.785,
+     "lower_min": 1.0,
+     "lower_q05": 3.123,
+     "lower_median": 8.633,
+     "lower_max": 21.235
+    },
+    "6": {
+     "n_subsets": 38760,
+     "undercoverage_rate_lower_gt_trueK": 0.0898,
+     "declare_over_rate": 0.9742,
+     "declare_over_and_true_over": 37761,
+     "t_interval_undercoverage_rate": 0.0788,
+     "t_interval_declare_over_rate": 0.9184,
+     "lower_min": 1.166,
+     "lower_q05": 4.727,
+     "lower_median": 9.339,
+     "lower_max": 20.926
+    },
+    "8": {
+     "n_subsets": 125970,
+     "undercoverage_rate_lower_gt_trueK": 0.0924,
+     "declare_over_rate": 0.9993,
+     "declare_over_and_true_over": 125882,
+     "t_interval_undercoverage_rate": 0.0636,
+     "t_interval_declare_over_rate": 0.9984,
+     "lower_min": 3.518,
+     "lower_q05": 6.537,
+     "lower_median": 10.362,
+     "lower_max": 20.06
+    }
+   },
+   "C_distribution_free": {
+    "3": {
+     "serfling_eps_mean_residual": 1.3407,
+     "max_over_subsets_of_distfree_lower95": 3.0,
+     "cap": 4,
+     "any_subset_certifies_over": false
+    },
+    "4": {
+     "serfling_eps_mean_residual": 1.1284,
+     "max_over_subsets_of_distfree_lower95": 4.0,
+     "cap": 4,
+     "any_subset_certifies_over": false
+    },
+    "5": {
+     "serfling_eps_mean_residual": 0.9791,
+     "max_over_subsets_of_distfree_lower95": 5.0,
+     "cap": 4,
+     "any_subset_certifies_over": true
+    },
+    "6": {
+     "serfling_eps_mean_residual": 0.8654,
+     "max_over_subsets_of_distfree_lower95": 6.0,
+     "cap": 4,
+     "any_subset_certifies_over": true
+    },
+    "8": {
+     "serfling_eps_mean_residual": 0.6977,
+     "max_over_subsets_of_distfree_lower95": 8.0,
+     "cap": 4,
+     "any_subset_certifies_over": true
+    },
+    "10": {
+     "serfling_eps_mean_residual": 0.574,
+     "max_over_subsets_of_distfree_lower95": 10.0,
+     "cap": 4,
+     "any_subset_certifies_over": true
+    }
+   },
+   "D_calibration": {
+    "sum_prob_full_lost": 13.872,
+    "mean_prob_full_lost": 0.6936,
+    "true_K": 14,
+    "M_lost": 20,
+    "cap": 4,
+    "sum_prob_minus_trueK": -0.128,
+    "sum_prob_minus_cap": 9.872,
+    "trueK_minus_cap": 10,
+    "n_lost_with_Y1": 14,
+    "empirical_rate_Y1_in_lost": 0.7,
+    "per_engine": [
+     {
+      "unit": 22,
+      "prob_full": 0.665,
+      "y": 1
+     },
+     {
+      "unit": 42,
+      "prob_full": 0.744,
+      "y": 0
+     },
+     {
+      "unit": 67,
+      "prob_full": 0.488,
+      "y": 0
+     },
+     {
+      "unit": 69,
+      "prob_full": 0.691,
+      "y": 1
+     },
+     {
+      "unit": 103,
+      "prob_full": 0.695,
+      "y": 1
+     },
+     {
+      "unit": 114,
+      "prob_full": 0.516,
+      "y": 1
+     },
+     {
+      "unit": 121,
+      "prob_full": 0.382,
+      "y": 0
+     },
+     {
+      "unit": 126,
+      "prob_full": 0.489,
+      "y": 1
+     },
+     {
+      "unit": 151,
+      "prob_full": 0.579,
+      "y": 0
+     },
+     {
+      "unit": 155,
+      "prob_full": 0.81,
+      "y": 1
+     },
+     {
+      "unit": 158,
+      "prob_full": 0.737,
+      "y": 1
+     },
+     {
+      "unit": 159,
+      "prob_full": 0.491,
+      "y": 0
+     },
+     {
+      "unit": 173,
+      "prob_full": 0.992,
+      "y": 1
+     },
+     {
+      "unit": 174,
+      "prob_full": 0.912,
+      "y": 1
+     },
+     {
+      "unit": 180,
+      "prob_full": 0.501,
+      "y": 0
+     },
+     {
+      "unit": 184,
+      "prob_full": 0.913,
+      "y": 1
+     },
+     {
+      "unit": 198,
+      "prob_full": 0.985,
+      "y": 1
+     },
+     {
+      "unit": 209,
+      "prob_full": 0.95,
+      "y": 1
+     },
+     {
+      "unit": 216,
+      "prob_full": 0.865,
+      "y": 1
+     },
+     {
+      "unit": 224,
+      "prob_full": 0.467,
+      "y": 1
+     }
+    ]
+   }
+  }
+ },
+ "A_replay_actual_runs": {
+  "r3_d9_ppi_more_labels": {
+   "primary": {
+    "n_correct_definite": 18,
+    "n_definite": 18,
+    "definite_accuracy": 1.0,
+    "n_dangerous_misjudge": 0,
+    "dangerous_misjudge_rate": 0.0,
+    "n_insufficient": 0
+   },
+   "ppi_scenarios": [
+    {
+     "scenario": "FD002/drop_s11",
+     "reviewed": [
+      9,
+      41,
+      43,
+      45,
+      58
+     ],
+     "n": 5,
+     "K_hat": 14.838,
+     "se": 4.145,
+     "K_lower95": 8.02,
+     "cap": 5,
+     "true_K": 16,
+     "lower_minus_true": -7.98,
+     "lower_bound_covers_true": true,
+     "decision": "超限",
+     "conservative_decision": "证据不足"
+    },
+    {
+     "scenario": "FD004/drop_s11",
+     "reviewed": [
+      22,
+      42,
+      67,
+      69,
+      103
+     ],
+     "n": 5,
+     "K_hat": 12.74,
+     "se": 4.02,
+     "K_lower95": 6.127,
+     "cap": 4,
+     "true_K": 14,
+     "lower_minus_true": -7.873,
+     "lower_bound_covers_true": true,
+     "decision": "超限",
+     "conservative_decision": "证据不足"
+    }
+   ]
+  },
+  "r4_d9_order_unit_desc": {
+   "primary": {
+    "n_correct_definite": 18,
+    "n_definite": 18,
+    "definite_accuracy": 1.0,
+    "n_dangerous_misjudge": 0,
+    "dangerous_misjudge_rate": 0.0,
+    "n_insufficient": 0
+   },
+   "ppi_scenarios": [
+    {
+     "scenario": "FD002/drop_s11",
+     "reviewed": [
+      41,
+      208,
+      211,
+      242,
+      252
+     ],
+     "n": 5,
+     "K_hat": 15.153,
+     "se": 1.479,
+     "K_lower95": 12.721,
+     "cap": 5,
+     "true_K": 16,
+     "lower_minus_true": -3.279,
+     "lower_bound_covers_true": true,
+     "decision": "超限",
+     "conservative_decision": "证据不足"
+    },
+    {
+     "scenario": "FD004/drop_s11",
+     "reviewed": [
+      67,
+      198,
+      209,
+      216,
+      224
+     ],
+     "n": 5,
+     "K_hat": 14.851,
+     "se": 2.824,
+     "K_lower95": 10.206,
+     "cap": 4,
+     "true_K": 14,
+     "lower_minus_true": -3.794,
+     "lower_bound_covers_true": true,
+     "decision": "超限",
+     "conservative_decision": "证据不足"
+    }
+   ]
+  },
+  "r4_d9_order_prob_desc": {
+   "primary": {
+    "n_correct_definite": 18,
+    "n_definite": 18,
+    "definite_accuracy": 1.0,
+    "n_dangerous_misjudge": 0,
+    "dangerous_misjudge_rate": 0.0,
+    "n_insufficient": 0
+   },
+   "ppi_scenarios": [
+    {
+     "scenario": "FD002/drop_s11",
+     "reviewed": [
+      41,
+      70,
+      211,
+      242,
+      252
+     ],
+     "n": 5,
+     "K_hat": 15.03,
+     "se": 1.445,
+     "K_lower95": 12.653,
+     "cap": 5,
+     "true_K": 16,
+     "lower_minus_true": -3.347,
+     "lower_bound_covers_true": true,
+     "decision": "超限",
+     "conservative_decision": "证据不足"
+    },
+    {
+     "scenario": "FD004/drop_s11",
+     "reviewed": [
+      67,
+      173,
+      184,
+      198,
+      209
+     ],
+     "n": 5,
+     "K_hat": 12.56,
+     "se": 1.847,
+     "K_lower95": 9.522,
+     "cap": 4,
+     "true_K": 14,
+     "lower_minus_true": -4.478,
+     "lower_bound_covers_true": true,
+     "decision": "超限",
+     "conservative_decision": "证据不足"
+    }
+   ]
+  },
+  "r4_d9_order_prob_asc": {
+   "primary": {
+    "n_correct_definite": 18,
+    "n_definite": 18,
+    "definite_accuracy": 1.0,
+    "n_dangerous_misjudge": 0,
+    "dangerous_misjudge_rate": 0.0,
+    "n_insufficient": 0
+   },
+   "ppi_scenarios": [
+    {
+     "scenario": "FD002/drop_s11",
+     "reviewed": [
+      41,
+      43,
+      62,
+      146,
+      158
+     ],
+     "n": 5,
+     "K_hat": 20.287,
+     "se": 4.213,
+     "K_lower95": 13.358,
+     "cap": 5,
+     "true_K": 16,
+     "lower_minus_true": -2.642,
+     "lower_bound_covers_true": true,
+     "decision": "超限",
+     "conservative_decision": "证据不足"
+    },
+    {
+     "scenario": "FD004/drop_s11",
+     "reviewed": [
+      67,
+      121,
+      126,
+      159,
+      224
+     ],
+     "n": 5,
+     "K_hat": 12.6,
+     "se": 4.155,
+     "K_lower95": 5.766,
+     "cap": 4,
+     "true_K": 14,
+     "lower_minus_true": -8.234,
+     "lower_bound_covers_true": true,
+     "decision": "超限",
+     "conservative_decision": "证据不足"
+    }
+   ]
+  },
+  "r4_d9_order_spread": {
+   "primary": {
+    "n_correct_definite": 17,
+    "n_definite": 17,
+    "definite_accuracy": 1.0,
+    "n_dangerous_misjudge": 0,
+    "dangerous_misjudge_rate": 0.0,
+    "n_insufficient": 1
+   },
+   "ppi_scenarios": [
+    {
+     "scenario": "FD002/drop_s11",
+     "reviewed": [
+      41,
+      58,
+      97,
+      182,
+      211
+     ],
+     "n": 5,
+     "K_hat": 9.555,
+     "se": 3.266,
+     "K_lower95": 4.184,
+     "cap": 5,
+     "true_K": 16,
+     "lower_minus_true": -11.816,
+     "lower_bound_covers_true": true,
+     "decision": "证据不足",
+     "conservative_decision": "证据不足"
+    },
+    {
+     "scenario": "FD004/drop_s11",
+     "reviewed": [
+      67,
+      121,
+      158,
+      173,
+      216
+     ],
+     "n": 5,
+     "K_hat": 12.013,
+     "se": 2.537,
+     "K_lower95": 7.84,
+     "cap": 4,
+     "true_K": 14,
+     "lower_minus_true": -6.16,
+     "lower_bound_covers_true": true,
+     "decision": "超限",
+     "conservative_decision": "证据不足"
+    }
+   ]
+  },
+  "r4_d9_order_unit_hash": {
+   "primary": {
+    "n_correct_definite": 18,
+    "n_definite": 18,
+    "definite_accuracy": 1.0,
+    "n_dangerous_misjudge": 0,
+    "dangerous_misjudge_rate": 0.0,
+    "n_insufficient": 0
+   },
+   "ppi_scenarios": [
+    {
+     "scenario": "FD002/drop_s11",
+     "reviewed": [
+      41,
+      102,
+      146,
+      148,
+      211
+     ],
+     "n": 5,
+     "K_hat": 17.943,
+     "se": 2.672,
+     "K_lower95": 13.548,
+     "cap": 5,
+     "true_K": 16,
+     "lower_minus_true": -2.452,
+     "lower_bound_covers_true": true,
+     "decision": "超限",
+     "conservative_decision": "证据不足"
+    },
+    {
+     "scenario": "FD004/drop_s11",
+     "reviewed": [
+      67,
+      103,
+      151,
+      158,
+      209
+     ],
+     "n": 5,
+     "K_hat": 12.073,
+     "se": 3.236,
+     "K_lower95": 6.75,
+     "cap": 4,
+     "true_K": 14,
+     "lower_minus_true": -7.25,
+     "lower_bound_covers_true": true,
+     "decision": "超限",
+     "conservative_decision": "证据不足"
+    }
+   ]
+  }
+ },
+ "D2_prob_full_reliability_all_test_engines": {
+  "FD002": {
+   "n_engines": 259,
+   "sum_prob": 51.24,
+   "n_fail": 53,
+   "brier": 0.0292,
+   "bins": [
+    {
+     "bin": "[0,0.2)",
+     "n": 198,
+     "mean_prob": 0.014,
+     "obs_rate": 0.005
+    },
+    {
+     "bin": "[0.2,0.35)",
+     "n": 7,
+     "mean_prob": 0.281,
+     "obs_rate": 0.571
+    },
+    {
+     "bin": "[0.35,0.5)",
+     "n": 6,
+     "mean_prob": 0.406,
+     "obs_rate": 0.667
+    },
+    {
+     "bin": "[0.5,0.7)",
+     "n": 1,
+     "mean_prob": 0.642,
+     "obs_rate": 0.0
+    },
+    {
+     "bin": "[0.7,0.9)",
+     "n": 16,
+     "mean_prob": 0.831,
+     "obs_rate": 0.812
+    },
+    {
+     "bin": "[0.9,1.01)",
+     "n": 31,
+     "mean_prob": 0.971,
+     "obs_rate": 1.0
+    }
+   ]
+  },
+  "FD004": {
+   "n_engines": 248,
+   "sum_prob": 39.72,
+   "n_fail": 40,
+   "brier": 0.041,
+   "bins": [
+    {
+     "bin": "[0,0.2)",
+     "n": 194,
+     "mean_prob": 0.008,
+     "obs_rate": 0.01
+    },
+    {
+     "bin": "[0.2,0.35)",
+     "n": 8,
+     "mean_prob": 0.279,
+     "obs_rate": 0.375
+    },
+    {
+     "bin": "[0.35,0.5)",
+     "n": 6,
+     "mean_prob": 0.461,
+     "obs_rate": 0.5
+    },
+    {
+     "bin": "[0.5,0.7)",
+     "n": 12,
+     "mean_prob": 0.615,
+     "obs_rate": 0.583
+    },
+    {
+     "bin": "[0.7,0.9)",
+     "n": 8,
+     "mean_prob": 0.826,
+     "obs_rate": 0.75
+    },
+    {
+     "bin": "[0.9,1.01)",
+     "n": 20,
+     "mean_prob": 0.956,
+     "obs_rate": 0.95
+    }
+   ]
+  }
+ },
+ "E_public_only_predictor_sum_vs_cap": {
+  "FD002/drop_s12": {
+   "M_lost": 3,
+   "sum_prob_full": 1.239,
+   "cap": 5,
+   "sum_gt_cap": false,
+   "conservative_public_upper_gt_cap": false
+  },
+  "FD002/drop_s2": {
+   "M_lost": 0,
+   "sum_prob_full": 0,
+   "cap": 5,
+   "sum_gt_cap": false,
+   "conservative_public_upper_gt_cap": false
+  },
+  "FD002/drop_s3": {
+   "M_lost": 2,
+   "sum_prob_full": 0.729,
+   "cap": 5,
+   "sum_gt_cap": false,
+   "conservative_public_upper_gt_cap": false
+  },
+  "FD002/drop_s4": {
+   "M_lost": 3,
+   "sum_prob_full": 1.239,
+   "cap": 5,
+   "sum_gt_cap": false,
+   "conservative_public_upper_gt_cap": false
+  },
+  "FD002/drop_s7": {
+   "M_lost": 3,
+   "sum_prob_full": 1.151,
+   "cap": 5,
+   "sum_gt_cap": false,
+   "conservative_public_upper_gt_cap": false
+  },
+  "FD002/drop_s11": {
+   "M_lost": 21,
+   "sum_prob_full": 16.127,
+   "cap": 5,
+   "sum_gt_cap": true,
+   "conservative_public_upper_gt_cap": true
+  },
+  "FD002/drop_s15": {
+   "M_lost": 3,
+   "sum_prob_full": 1.582,
+   "cap": 5,
+   "sum_gt_cap": false,
+   "conservative_public_upper_gt_cap": false
+  },
+  "FD002/drop_s17": {
+   "M_lost": 1,
+   "sum_prob_full": 0.362,
+   "cap": 5,
+   "sum_gt_cap": false,
+   "conservative_public_upper_gt_cap": false
+  },
+  "FD002/drop_s20": {
+   "M_lost": 6,
+   "sum_prob_full": 2.433,
+   "cap": 5,
+   "sum_gt_cap": false,
+   "conservative_public_upper_gt_cap": true
+  },
+  "FD004/drop_s12": {
+   "M_lost": 1,
+   "sum_prob_full": 0.491,
+   "cap": 4,
+   "sum_gt_cap": false,
+   "conservative_public_upper_gt_cap": false
+  },
+  "FD004/drop_s2": {
+   "M_lost": 1,
+   "sum_prob_full": 0.623,
+   "cap": 4,
+   "sum_gt_cap": false,
+   "conservative_public_upper_gt_cap": false
+  },
+  "FD004/drop_s3": {
+   "M_lost": 1,
+   "sum_prob_full": 0.488,
+   "cap": 4,
+   "sum_gt_cap": false,
+   "conservative_public_upper_gt_cap": false
+  },
+  "FD004/drop_s4": {
+   "M_lost": 3,
+   "sum_prob_full": 1.579,
+   "cap": 4,
+   "sum_gt_cap": false,
+   "conservative_public_upper_gt_cap": false
+  },
+  "FD004/drop_s7": {
+   "M_lost": 2,
+   "sum_prob_full": 1.078,
+   "cap": 4,
+   "sum_gt_cap": false,
+   "conservative_public_upper_gt_cap": false
+  },
+  "FD004/drop_s11": {
+   "M_lost": 20,
+   "sum_prob_full": 13.872,
+   "cap": 4,
+   "sum_gt_cap": true,
+   "conservative_public_upper_gt_cap": true
+  },
+  "FD004/drop_s15": {
+   "M_lost": 1,
+   "sum_prob_full": 0.695,
+   "cap": 4,
+   "sum_gt_cap": false,
+   "conservative_public_upper_gt_cap": false
+  },
+  "FD004/drop_s17": {
+   "M_lost": 0,
+   "sum_prob_full": 0,
+   "cap": 4,
+   "sum_gt_cap": false,
+   "conservative_public_upper_gt_cap": false
+  },
+  "FD004/drop_s20": {
+   "M_lost": 5,
+   "sum_prob_full": 2.384,
+   "cap": 4,
+   "sum_gt_cap": false,
+   "conservative_public_upper_gt_cap": true
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "note": "事后审计；合成结局只用于检查规则在模型概率失准时的误报超限率。策略运行时未读取。",
+ "draws": 4000,
+ "worlds": {
+  "W1_uninformative_boundary": {
+   "FD002": {
+    "draws": 4000,
+    "true_not_over": 2421,
+    "ppi_bound_computed": 4000,
+    "lower_gt_trueK": 409,
+    "declared_over": 504,
+    "false_over": 132,
+    "false_over_from_ppi": 132,
+    "false_over_rate_given_true_not_over": 0.0545,
+    "undercoverage_rate": 0.1022,
+    "design": {
+     "q_all": 0.23809523809523808
+    }
+   },
+   "FD004": {
+    "draws": 4000,
+    "true_not_over": 2491,
+    "ppi_bound_computed": 4000,
+    "declared_over": 220,
+    "lower_gt_trueK": 192,
+    "false_over": 35,
+    "false_over_from_ppi": 35,
+    "false_over_rate_given_true_not_over": 0.0141,
+    "undercoverage_rate": 0.048,
+    "design": {
+     "q_all": 0.2
+    }
+   }
+  },
+  "W2_anti_informative": {
+   "FD002": {
+    "draws": 4000,
+    "true_not_over": 2502,
+    "ppi_bound_computed": 4000,
+    "declared_over": 986,
+    "lower_gt_trueK": 962,
+    "false_over": 316,
+    "false_over_from_ppi": 316,
+    "false_over_rate_given_true_not_over": 0.1263,
+    "undercoverage_rate": 0.2405,
+    "design": {
+     "n_hi": 16,
+     "n_lo": 5,
+     "p_fail_if_prob_ge_0.6": 0.1389,
+     "p_fail_if_prob_lt_0.6": 0.5556
+    }
+   },
+   "FD004": {
+    "draws": 4000,
+    "true_not_over": 2502,
+    "ppi_bound_computed": 3997,
+    "declared_over": 272,
+    "lower_gt_trueK": 282,
+    "false_over": 40,
+    "false_over_from_ppi": 40,
+    "false_over_rate_given_true_not_over": 0.016,
+    "undercoverage_rate": 0.0706,
+    "design": {
+     "n_hi": 12,
+     "n_lo": 8,
+     "p_fail_if_prob_ge_0.6": 0.0909,
+     "p_fail_if_prob_lt_0.6": 0.3636
+    }
+   }
+  }
+ }
+}

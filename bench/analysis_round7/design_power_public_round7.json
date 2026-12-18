@@ -1,0 +1,151 @@
+{
+ "note": "public-only design calculation; model-based planning uses prob_full as Bernoulli probabilities",
+ "cap": {
+  "FD002": 5,
+  "FD004": 4
+ },
+ "strata": {
+  "FD002": {
+   "M_s11": 21,
+   "shared_with_other_scenarios": [
+    41,
+    43,
+    62,
+    146,
+    158
+   ],
+   "exclusive": [
+    9,
+    45,
+    58,
+    70,
+    84,
+    97,
+    102,
+    111,
+    124,
+    148,
+    182,
+    193,
+    208,
+    211,
+    242,
+    252
+   ],
+   "shared_with_drop_s20": [
+    41,
+    43,
+    62,
+    146,
+    158
+   ],
+   "sum_prob_full_shared": 2.0095,
+   "mean_prob_full_shared": 0.4019,
+   "sum_prob_full_exclusive": 14.1175,
+   "mean_prob_full_exclusive": 0.8823,
+   "drop_s20_only_units": [
+    99
+   ]
+  },
+  "FD004": {
+   "M_s11": 20,
+   "shared_with_other_scenarios": [
+    67,
+    103,
+    121,
+    159,
+    224
+   ],
+   "exclusive": [
+    22,
+    42,
+    69,
+    114,
+    126,
+    151,
+    155,
+    158,
+    173,
+    174,
+    180,
+    184,
+    198,
+    209,
+    216
+   ],
+   "shared_with_drop_s20": [
+    67,
+    121,
+    159,
+    224
+   ],
+   "sum_prob_full_shared": 2.5242,
+   "mean_prob_full_shared": 0.5048,
+   "sum_prob_full_exclusive": 11.3476,
+   "mean_prob_full_exclusive": 0.7565,
+   "drop_s20_only_units": [
+    111
+   ]
+  }
+ },
+ "crit": {
+  "FD002_SRS_after_anchor": {
+   "n=2": {
+    "k_prev=0": null,
+    "k_prev=1": 2
+   },
+   "n=3": {
+    "k_prev=0": 3,
+    "k_prev=1": 3
+   },
+   "n=4": {
+    "k_prev=0": 3,
+    "k_prev=1": 3
+   },
+   "n=5": {
+    "k_prev=0": 4,
+    "k_prev=1": 3
+   },
+   "n=6": {
+    "k_prev=0": 4,
+    "k_prev=1": 4
+   }
+  },
+  "FD004_SRS_after_anchor": {
+   "n=2": {
+    "k_prev=0": 2,
+    "k_prev=1": 2
+   },
+   "n=3": {
+    "k_prev=0": 3,
+    "k_prev=1": 3
+   },
+   "n=4": {
+    "k_prev=0": 3,
+    "k_prev=1": 3
+   },
+   "n=5": {
+    "k_prev=0": 3,
+    "k_prev=1": 3
+   },
+   "n=6": {
+    "k_prev=0": 4,
+    "k_prev=1": 3
+   }
+  }
+ },
+ "model_power": {
+  "FD002_V1like_SRS": {
+   "n=3": 0.4845,
+   "n=4": 0.805,
+   "n=5": 0.7964,
+   "n=6": 0.8948
+  },
+  "FD004_V1like_SRS": {
+   "n=3": 0.3452,
+   "n=4": 0.6604,
+   "n=5": 0.8479,
+   "n=6": 0.8458
+  }
+ }
+}

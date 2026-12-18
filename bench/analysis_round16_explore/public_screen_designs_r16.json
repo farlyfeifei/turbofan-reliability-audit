@@ -1,0 +1,30 @@
+{
+ "note": "Round-16 PUBLIC-ONLY planning screen of guaranteed designs (planning model Y ~ Bernoulli(public prob_full),\nboth V1 anchors assumed Y=0, frames M=20 / 19, k_prev=0). Enumerates ordered sequential-PPS paths exactly.\nDesigns: 14B S1 reference; S1 + randomized tests; randomized A1 (reverse order); fixed splits with randomized tests.\nReads config/locked.json and public/ only. Output: public_screen_designs_r16.json (this directory).",
+ "results": {
+  "S1_ref_planning": {
+   "p_both": 0.7422114828056318,
+   "hist_n_second": {
+    "4": 0.3418776037912647,
+    "5": 0.6339638174857252,
+    "6": 0.024158578723002578
+   }
+  },
+  "S1_rand_all_n6g0.0_planning": {
+   "p_both": 0.7424484618955681,
+   "hist_n_second": {
+    "4": 0.3418776037912647,
+    "5": 0.6339638174857252,
+    "6": 0.024158578723002578
+   }
+  },
+  "S1_rand_all_n6g2.3_planning": {
+   "p_both": 0.7424484618955681,
+   "hist_n_second": {
+    "4": 0.3418776037912647,
+    "5": 0.6339638174857252,
+    "6": 0.024158578723002578
+   }
+  }
+ },
+ "elapsed_sec": 14.2
+}

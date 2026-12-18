@@ -1,0 +1,69 @@
+{
+  "locked_before_outcome_review": true,
+  "note": "Rebuilt week-1; not teacher prototype. Sensor ids are NASA measurement numbers.",
+  "fill_rule": "Replace raw sensor values in the WINDOW with frozen training median, then recompute features. Model not retrained.",
+  "primary": {
+    "id": "drop_s12",
+    "missing_sensor": 12,
+    "reason": "Named in the brief FD004 example."
+  },
+  "extra": [
+    {
+      "id": "drop_s2",
+      "missing_sensor": 2,
+      "reason": "Prespecified single-sensor dropout"
+    },
+    {
+      "id": "drop_s3",
+      "missing_sensor": 3,
+      "reason": "Prespecified single-sensor dropout"
+    },
+    {
+      "id": "drop_s4",
+      "missing_sensor": 4,
+      "reason": "Prespecified single-sensor dropout"
+    },
+    {
+      "id": "drop_s7",
+      "missing_sensor": 7,
+      "reason": "Prespecified single-sensor dropout"
+    },
+    {
+      "id": "drop_s11",
+      "missing_sensor": 11,
+      "reason": "Prespecified single-sensor dropout"
+    },
+    {
+      "id": "drop_s15",
+      "missing_sensor": 15,
+      "reason": "Prespecified single-sensor dropout"
+    },
+    {
+      "id": "drop_s17",
+      "missing_sensor": 17,
+      "reason": "Prespecified single-sensor dropout"
+    },
+    {
+      "id": "drop_s20",
+      "missing_sensor": 20,
+      "reason": "Prespecified single-sensor dropout"
+    }
+  ],
+  "budget_hypotheses": [
+    {
+      "budget_B": 5,
+      "limit_L_per_N": 0.02,
+      "note": "HYPOTHESIS only; teacher did not give B/L"
+    },
+    {
+      "budget_B": 10,
+      "limit_L_per_N": 0.02,
+      "note": "HYPOTHESIS only"
+    },
+    {
+      "budget_B": 20,
+      "limit_L_per_N": 0.03,
+      "note": "HYPOTHESIS only"
+    }
+  ]
+}

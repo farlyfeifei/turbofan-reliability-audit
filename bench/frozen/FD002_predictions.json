@@ -1,0 +1,4171 @@
+{
+  "dataset": "FD002",
+  "threshold": 0.35,
+  "horizon": 20,
+  "primary_missing_sensor": 12,
+  "full": {
+    "dataset": "FD002",
+    "threshold": 0.35,
+    "missing_sensor": null,
+    "n_engines": 259,
+    "n_fail_within_horizon": 53,
+    "records": [
+      {
+        "unit": 1,
+        "cycle": 258,
+        "rul": 18.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9862024502777785,
+        "alarm": 1
+      },
+      {
+        "unit": 2,
+        "cycle": 55,
+        "rul": 79.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.000810554289270966,
+        "alarm": 0
+      },
+      {
+        "unit": 3,
+        "cycle": 165,
+        "rul": 106.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0016257458300880522,
+        "alarm": 0
+      },
+      {
+        "unit": 4,
+        "cycle": 86,
+        "rul": 110.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0019678019365720265,
+        "alarm": 0
+      },
+      {
+        "unit": 5,
+        "cycle": 148,
+        "rul": 15.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.888338430401001,
+        "alarm": 1
+      },
+      {
+        "unit": 6,
+        "cycle": 63,
+        "rul": 155.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0002873818543038713,
+        "alarm": 0
+      },
+      {
+        "unit": 7,
+        "cycle": 184,
+        "rul": 6.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9372661525836639,
+        "alarm": 1
+      },
+      {
+        "unit": 8,
+        "cycle": 173,
+        "rul": 90.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.010528952622956663,
+        "alarm": 0
+      },
+      {
+        "unit": 9,
+        "cycle": 161,
+        "rul": 11.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9122518312342314,
+        "alarm": 1
+      },
+      {
+        "unit": 10,
+        "cycle": 84,
+        "rul": 79.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00021093292511435594,
+        "alarm": 0
+      },
+      {
+        "unit": 11,
+        "cycle": 162,
+        "rul": 6.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9820096756289933,
+        "alarm": 1
+      },
+      {
+        "unit": 12,
+        "cycle": 74,
+        "rul": 73.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00021763182715060512,
+        "alarm": 0
+      },
+      {
+        "unit": 13,
+        "cycle": 164,
+        "rul": 30.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.03201332094413239,
+        "alarm": 0
+      },
+      {
+        "unit": 14,
+        "cycle": 160,
+        "rul": 11.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9809410562808201,
+        "alarm": 1
+      },
+      {
+        "unit": 15,
+        "cycle": 165,
+        "rul": 37.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.06347974037479857,
+        "alarm": 0
+      },
+      {
+        "unit": 16,
+        "cycle": 88,
+        "rul": 67.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0001563736147923206,
+        "alarm": 0
+      },
+      {
+        "unit": 17,
+        "cycle": 264,
+        "rul": 68.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.01304690496202865,
+        "alarm": 0
+      },
+      {
+        "unit": 18,
+        "cycle": 40,
+        "rul": 99.0,
+        "y_fail_within_horizon": 0,
+        "prob": 6.780561757601946e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 19,
+        "cycle": 172,
+        "rul": 22.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.18620568077656793,
+        "alarm": 0
+      },
+      {
+        "unit": 20,
+        "cycle": 101,
+        "rul": 54.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0013344282488208722,
+        "alarm": 0
+      },
+      {
+        "unit": 21,
+        "cycle": 128,
+        "rul": 97.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.011265267667003332,
+        "alarm": 0
+      },
+      {
+        "unit": 22,
+        "cycle": 159,
+        "rul": 10.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.7913132416197094,
+        "alarm": 1
+      },
+      {
+        "unit": 23,
+        "cycle": 49,
+        "rul": 142.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0005097752483538681,
+        "alarm": 0
+      },
+      {
+        "unit": 24,
+        "cycle": 210,
+        "rul": 77.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.003216970491442313,
+        "alarm": 0
+      },
+      {
+        "unit": 25,
+        "cycle": 147,
+        "rul": 88.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.002306917506625709,
+        "alarm": 0
+      },
+      {
+        "unit": 26,
+        "cycle": 76,
+        "rul": 163.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00018449594036802955,
+        "alarm": 0
+      },
+      {
+        "unit": 27,
+        "cycle": 68,
+        "rul": 126.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0002806053713318968,
+        "alarm": 0
+      },
+      {
+        "unit": 28,
+        "cycle": 23,
+        "rul": 138.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0003695147378783692,
+        "alarm": 0
+      },
+      {
+        "unit": 29,
+        "cycle": 101,
+        "rul": 83.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00021683102269232337,
+        "alarm": 0
+      },
+      {
+        "unit": 30,
+        "cycle": 184,
+        "rul": 78.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.008444794417232783,
+        "alarm": 0
+      },
+      {
+        "unit": 31,
+        "cycle": 123,
+        "rul": 75.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00028010513225476644,
+        "alarm": 0
+      },
+      {
+        "unit": 32,
+        "cycle": 170,
+        "rul": 11.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.7478051010103524,
+        "alarm": 1
+      },
+      {
+        "unit": 33,
+        "cycle": 135,
+        "rul": 53.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.05959886115270969,
+        "alarm": 0
+      },
+      {
+        "unit": 34,
+        "cycle": 52,
+        "rul": 173.0,
+        "y_fail_within_horizon": 0,
+        "prob": 7.710326145326215e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 35,
+        "cycle": 77,
+        "rul": 63.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0015085435429963011,
+        "alarm": 0
+      },
+      {
+        "unit": 36,
+        "cycle": 163,
+        "rul": 100.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0014362169102756024,
+        "alarm": 0
+      },
+      {
+        "unit": 37,
+        "cycle": 49,
+        "rul": 151.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00016622133938026833,
+        "alarm": 0
+      },
+      {
+        "unit": 38,
+        "cycle": 127,
+        "rul": 55.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.10960206662137993,
+        "alarm": 0
+      },
+      {
+        "unit": 39,
+        "cycle": 149,
+        "rul": 48.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.140640104479951,
+        "alarm": 0
+      },
+      {
+        "unit": 40,
+        "cycle": 183,
+        "rul": 37.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.09116825104296365,
+        "alarm": 0
+      },
+      {
+        "unit": 41,
+        "cycle": 210,
+        "rul": 44.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.3672264245083705,
+        "alarm": 1
+      },
+      {
+        "unit": 42,
+        "cycle": 137,
+        "rul": 27.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.10490767325052827,
+        "alarm": 0
+      },
+      {
+        "unit": 43,
+        "cycle": 184,
+        "rul": 18.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.42244953831564147,
+        "alarm": 1
+      },
+      {
+        "unit": 44,
+        "cycle": 164,
+        "rul": 6.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9553203291919112,
+        "alarm": 1
+      },
+      {
+        "unit": 45,
+        "cycle": 195,
+        "rul": 15.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.8651290541064354,
+        "alarm": 1
+      },
+      {
+        "unit": 46,
+        "cycle": 132,
+        "rul": 112.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0007790360900246193,
+        "alarm": 0
+      },
+      {
+        "unit": 47,
+        "cycle": 81,
+        "rul": 131.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00021510104263522072,
+        "alarm": 0
+      },
+      {
+        "unit": 48,
+        "cycle": 132,
+        "rul": 13.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.18335847926801735,
+        "alarm": 0
+      },
+      {
+        "unit": 49,
+        "cycle": 65,
+        "rul": 122.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00015181731098430073,
+        "alarm": 0
+      },
+      {
+        "unit": 50,
+        "cycle": 164,
+        "rul": 13.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.93733531141114,
+        "alarm": 1
+      },
+      {
+        "unit": 51,
+        "cycle": 37,
+        "rul": 98.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0002659238844196809,
+        "alarm": 0
+      },
+      {
+        "unit": 52,
+        "cycle": 165,
+        "rul": 53.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.22257355106693263,
+        "alarm": 0
+      },
+      {
+        "unit": 53,
+        "cycle": 149,
+        "rul": 52.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.019994629007222577,
+        "alarm": 0
+      },
+      {
+        "unit": 54,
+        "cycle": 74,
+        "rul": 106.0,
+        "y_fail_within_horizon": 0,
+        "prob": 3.9991543832663375e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 55,
+        "cycle": 123,
+        "rul": 103.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.005576213274731787,
+        "alarm": 0
+      },
+      {
+        "unit": 56,
+        "cycle": 73,
+        "rul": 152.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00012941144296566316,
+        "alarm": 0
+      },
+      {
+        "unit": 57,
+        "cycle": 76,
+        "rul": 123.0,
+        "y_fail_within_horizon": 0,
+        "prob": 8.238845054813932e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 58,
+        "cycle": 247,
+        "rul": 26.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.7397576954609801,
+        "alarm": 1
+      },
+      {
+        "unit": 59,
+        "cycle": 22,
+        "rul": 178.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00044537856791830545,
+        "alarm": 0
+      },
+      {
+        "unit": 60,
+        "cycle": 144,
+        "rul": 73.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0008064503637224609,
+        "alarm": 0
+      },
+      {
+        "unit": 61,
+        "cycle": 70,
+        "rul": 169.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00019625234833861756,
+        "alarm": 0
+      },
+      {
+        "unit": 62,
+        "cycle": 205,
+        "rul": 39.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.36175835958638153,
+        "alarm": 1
+      },
+      {
+        "unit": 63,
+        "cycle": 174,
+        "rul": 39.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.018709929805286414,
+        "alarm": 0
+      },
+      {
+        "unit": 64,
+        "cycle": 233,
+        "rul": 14.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9722666667209643,
+        "alarm": 1
+      },
+      {
+        "unit": 65,
+        "cycle": 367,
+        "rul": 11.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.8347015822685124,
+        "alarm": 1
+      },
+      {
+        "unit": 66,
+        "cycle": 63,
+        "rul": 121.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0034394426545584843,
+        "alarm": 0
+      },
+      {
+        "unit": 67,
+        "cycle": 146,
+        "rul": 86.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00042086534381289577,
+        "alarm": 0
+      },
+      {
+        "unit": 68,
+        "cycle": 218,
+        "rul": 56.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0787551165080111,
+        "alarm": 0
+      },
+      {
+        "unit": 69,
+        "cycle": 158,
+        "rul": 115.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00028248424535626124,
+        "alarm": 0
+      },
+      {
+        "unit": 70,
+        "cycle": 264,
+        "rul": 17.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9648357763561185,
+        "alarm": 1
+      },
+      {
+        "unit": 71,
+        "cycle": 65,
+        "rul": 148.0,
+        "y_fail_within_horizon": 0,
+        "prob": 7.906832108969706e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 72,
+        "cycle": 143,
+        "rul": 104.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.007234552357079282,
+        "alarm": 0
+      },
+      {
+        "unit": 73,
+        "cycle": 151,
+        "rul": 78.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00074556762124441,
+        "alarm": 0
+      },
+      {
+        "unit": 74,
+        "cycle": 103,
+        "rul": 86.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00014000893048343998,
+        "alarm": 0
+      },
+      {
+        "unit": 75,
+        "cycle": 192,
+        "rul": 98.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0012121513284465352,
+        "alarm": 0
+      },
+      {
+        "unit": 76,
+        "cycle": 222,
+        "rul": 36.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.03647841787065113,
+        "alarm": 0
+      },
+      {
+        "unit": 77,
+        "cycle": 67,
+        "rul": 94.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0002444327357418819,
+        "alarm": 0
+      },
+      {
+        "unit": 78,
+        "cycle": 128,
+        "rul": 52.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.004384832298501221,
+        "alarm": 0
+      },
+      {
+        "unit": 79,
+        "cycle": 113,
+        "rul": 91.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00017798440501554344,
+        "alarm": 0
+      },
+      {
+        "unit": 80,
+        "cycle": 278,
+        "rul": 15.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9952413923795931,
+        "alarm": 1
+      },
+      {
+        "unit": 81,
+        "cycle": 76,
+        "rul": 141.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00093569788936242,
+        "alarm": 0
+      },
+      {
+        "unit": 82,
+        "cycle": 96,
+        "rul": 74.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0009932543451271196,
+        "alarm": 0
+      },
+      {
+        "unit": 83,
+        "cycle": 21,
+        "rul": 146.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0001314895456649097,
+        "alarm": 0
+      },
+      {
+        "unit": 84,
+        "cycle": 204,
+        "rul": 17.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.8298631858793819,
+        "alarm": 1
+      },
+      {
+        "unit": 85,
+        "cycle": 183,
+        "rul": 47.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.02777522587543896,
+        "alarm": 0
+      },
+      {
+        "unit": 86,
+        "cycle": 83,
+        "rul": 194.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0003637371364290471,
+        "alarm": 0
+      },
+      {
+        "unit": 87,
+        "cycle": 131,
+        "rul": 21.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.17754616078017257,
+        "alarm": 0
+      },
+      {
+        "unit": 88,
+        "cycle": 166,
+        "rul": 79.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.01406502211052174,
+        "alarm": 0
+      },
+      {
+        "unit": 89,
+        "cycle": 59,
+        "rul": 97.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.009327131357387263,
+        "alarm": 0
+      },
+      {
+        "unit": 90,
+        "cycle": 163,
+        "rul": 8.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9886502114339243,
+        "alarm": 1
+      },
+      {
+        "unit": 91,
+        "cycle": 278,
+        "rul": 9.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9973797657697495,
+        "alarm": 1
+      },
+      {
+        "unit": 92,
+        "cycle": 123,
+        "rul": 73.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0006965054701964839,
+        "alarm": 0
+      },
+      {
+        "unit": 93,
+        "cycle": 76,
+        "rul": 183.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0003425660469279662,
+        "alarm": 0
+      },
+      {
+        "unit": 94,
+        "cycle": 117,
+        "rul": 97.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0004635525920960921,
+        "alarm": 0
+      },
+      {
+        "unit": 95,
+        "cycle": 78,
+        "rul": 73.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.005257580789239071,
+        "alarm": 0
+      },
+      {
+        "unit": 96,
+        "cycle": 140,
+        "rul": 49.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.08975923263298387,
+        "alarm": 0
+      },
+      {
+        "unit": 97,
+        "cycle": 213,
+        "rul": 31.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.6422077615742177,
+        "alarm": 1
+      },
+      {
+        "unit": 98,
+        "cycle": 113,
+        "rul": 97.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.07611605550959394,
+        "alarm": 0
+      },
+      {
+        "unit": 99,
+        "cycle": 163,
+        "rul": 9.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.4237675277735144,
+        "alarm": 1
+      },
+      {
+        "unit": 100,
+        "cycle": 149,
+        "rul": 14.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.8131785388431344,
+        "alarm": 1
+      },
+      {
+        "unit": 101,
+        "cycle": 38,
+        "rul": 106.0,
+        "y_fail_within_horizon": 0,
+        "prob": 8.546504253654232e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 102,
+        "cycle": 122,
+        "rul": 8.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.8612458168970142,
+        "alarm": 1
+      },
+      {
+        "unit": 103,
+        "cycle": 186,
+        "rul": 8.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9953550095768766,
+        "alarm": 1
+      },
+      {
+        "unit": 104,
+        "cycle": 141,
+        "rul": 106.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00854647428839476,
+        "alarm": 0
+      },
+      {
+        "unit": 105,
+        "cycle": 61,
+        "rul": 116.0,
+        "y_fail_within_horizon": 0,
+        "prob": 3.7734622526733154e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 106,
+        "cycle": 72,
+        "rul": 120.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0005188209981796914,
+        "alarm": 0
+      },
+      {
+        "unit": 107,
+        "cycle": 132,
+        "rul": 61.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.06096081725314012,
+        "alarm": 0
+      },
+      {
+        "unit": 108,
+        "cycle": 174,
+        "rul": 168.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00022737522211680914,
+        "alarm": 0
+      },
+      {
+        "unit": 109,
+        "cycle": 144,
+        "rul": 35.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.1062978464759516,
+        "alarm": 0
+      },
+      {
+        "unit": 110,
+        "cycle": 219,
+        "rul": 80.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0003854720576009502,
+        "alarm": 0
+      },
+      {
+        "unit": 111,
+        "cycle": 131,
+        "rul": 9.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9319336372613437,
+        "alarm": 1
+      },
+      {
+        "unit": 112,
+        "cycle": 109,
+        "rul": 50.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0015564126076034216,
+        "alarm": 0
+      },
+      {
+        "unit": 113,
+        "cycle": 45,
+        "rul": 151.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00012151494975089711,
+        "alarm": 0
+      },
+      {
+        "unit": 114,
+        "cycle": 153,
+        "rul": 78.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.002386039526265997,
+        "alarm": 0
+      },
+      {
+        "unit": 115,
+        "cycle": 210,
+        "rul": 91.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.04133229555367339,
+        "alarm": 0
+      },
+      {
+        "unit": 116,
+        "cycle": 171,
+        "rul": 7.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9990116594759614,
+        "alarm": 1
+      },
+      {
+        "unit": 117,
+        "cycle": 55,
+        "rul": 181.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.001647580596465858,
+        "alarm": 0
+      },
+      {
+        "unit": 118,
+        "cycle": 97,
+        "rul": 150.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00022081522942225639,
+        "alarm": 0
+      },
+      {
+        "unit": 119,
+        "cycle": 202,
+        "rul": 106.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00029204451763710027,
+        "alarm": 0
+      },
+      {
+        "unit": 120,
+        "cycle": 160,
+        "rul": 15.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.3202910465718551,
+        "alarm": 0
+      },
+      {
+        "unit": 121,
+        "cycle": 59,
+        "rul": 67.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00042302721920332826,
+        "alarm": 0
+      },
+      {
+        "unit": 122,
+        "cycle": 29,
+        "rul": 145.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00036684531632943647,
+        "alarm": 0
+      },
+      {
+        "unit": 123,
+        "cycle": 61,
+        "rul": 180.0,
+        "y_fail_within_horizon": 0,
+        "prob": 7.469893778511652e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 124,
+        "cycle": 149,
+        "rul": 7.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9454923505807901,
+        "alarm": 1
+      },
+      {
+        "unit": 125,
+        "cycle": 79,
+        "rul": 179.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0001833774781790341,
+        "alarm": 0
+      },
+      {
+        "unit": 126,
+        "cycle": 99,
+        "rul": 124.0,
+        "y_fail_within_horizon": 0,
+        "prob": 2.6436783735730627e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 127,
+        "cycle": 126,
+        "rul": 82.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0023043455762248493,
+        "alarm": 0
+      },
+      {
+        "unit": 128,
+        "cycle": 110,
+        "rul": 108.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0003602320065200935,
+        "alarm": 0
+      },
+      {
+        "unit": 129,
+        "cycle": 218,
+        "rul": 79.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00157530840403753,
+        "alarm": 0
+      },
+      {
+        "unit": 130,
+        "cycle": 141,
+        "rul": 121.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0012324106446066304,
+        "alarm": 0
+      },
+      {
+        "unit": 131,
+        "cycle": 73,
+        "rul": 120.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0003979082243717566,
+        "alarm": 0
+      },
+      {
+        "unit": 132,
+        "cycle": 122,
+        "rul": 39.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.04715331102290963,
+        "alarm": 0
+      },
+      {
+        "unit": 133,
+        "cycle": 186,
+        "rul": 38.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.012383574700675162,
+        "alarm": 0
+      },
+      {
+        "unit": 134,
+        "cycle": 186,
+        "rul": 9.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9958828116077719,
+        "alarm": 1
+      },
+      {
+        "unit": 135,
+        "cycle": 120,
+        "rul": 167.0,
+        "y_fail_within_horizon": 0,
+        "prob": 6.958923913114261e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 136,
+        "cycle": 77,
+        "rul": 87.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.02790530720660172,
+        "alarm": 0
+      },
+      {
+        "unit": 137,
+        "cycle": 226,
+        "rul": 88.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0019608907666559296,
+        "alarm": 0
+      },
+      {
+        "unit": 138,
+        "cycle": 200,
+        "rul": 7.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9997073797636209,
+        "alarm": 1
+      },
+      {
+        "unit": 139,
+        "cycle": 116,
+        "rul": 51.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.002272718358103211,
+        "alarm": 0
+      },
+      {
+        "unit": 140,
+        "cycle": 306,
+        "rul": 55.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.14832681513706536,
+        "alarm": 0
+      },
+      {
+        "unit": 141,
+        "cycle": 69,
+        "rul": 155.0,
+        "y_fail_within_horizon": 0,
+        "prob": 3.284921723475262e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 142,
+        "cycle": 163,
+        "rul": 47.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.08958852393154165,
+        "alarm": 0
+      },
+      {
+        "unit": 143,
+        "cycle": 226,
+        "rul": 81.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0009526625703299178,
+        "alarm": 0
+      },
+      {
+        "unit": 144,
+        "cycle": 143,
+        "rul": 43.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0047433918092050446,
+        "alarm": 0
+      },
+      {
+        "unit": 145,
+        "cycle": 142,
+        "rul": 98.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00018586700839961717,
+        "alarm": 0
+      },
+      {
+        "unit": 146,
+        "cycle": 144,
+        "rul": 10.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.45467753380818743,
+        "alarm": 1
+      },
+      {
+        "unit": 147,
+        "cycle": 78,
+        "rul": 92.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0006658380834203931,
+        "alarm": 0
+      },
+      {
+        "unit": 148,
+        "cycle": 157,
+        "rul": 11.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.8962657247559828,
+        "alarm": 1
+      },
+      {
+        "unit": 149,
+        "cycle": 70,
+        "rul": 165.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0002283914272303856,
+        "alarm": 0
+      },
+      {
+        "unit": 150,
+        "cycle": 196,
+        "rul": 34.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.10298859277960103,
+        "alarm": 0
+      },
+      {
+        "unit": 151,
+        "cycle": 141,
+        "rul": 115.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00037890689451029833,
+        "alarm": 0
+      },
+      {
+        "unit": 152,
+        "cycle": 90,
+        "rul": 59.0,
+        "y_fail_within_horizon": 0,
+        "prob": 7.091646273911554e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 153,
+        "cycle": 146,
+        "rul": 99.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0008114191683509884,
+        "alarm": 0
+      },
+      {
+        "unit": 154,
+        "cycle": 58,
+        "rul": 103.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.000308581681588087,
+        "alarm": 0
+      },
+      {
+        "unit": 155,
+        "cycle": 72,
+        "rul": 108.0,
+        "y_fail_within_horizon": 0,
+        "prob": 8.855940792138832e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 156,
+        "cycle": 75,
+        "rul": 83.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0003543265084265886,
+        "alarm": 0
+      },
+      {
+        "unit": 157,
+        "cycle": 161,
+        "rul": 171.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0001018924528543624,
+        "alarm": 0
+      },
+      {
+        "unit": 158,
+        "cycle": 171,
+        "rul": 15.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.40339295620027377,
+        "alarm": 1
+      },
+      {
+        "unit": 159,
+        "cycle": 187,
+        "rul": 9.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9795694968247187,
+        "alarm": 1
+      },
+      {
+        "unit": 160,
+        "cycle": 124,
+        "rul": 42.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.010307162279343434,
+        "alarm": 0
+      },
+      {
+        "unit": 161,
+        "cycle": 174,
+        "rul": 13.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.26101522383401293,
+        "alarm": 0
+      },
+      {
+        "unit": 162,
+        "cycle": 185,
+        "rul": 41.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.025142931645068617,
+        "alarm": 0
+      },
+      {
+        "unit": 163,
+        "cycle": 144,
+        "rul": 88.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0005306409817154729,
+        "alarm": 0
+      },
+      {
+        "unit": 164,
+        "cycle": 199,
+        "rul": 14.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.3330584705586747,
+        "alarm": 0
+      },
+      {
+        "unit": 165,
+        "cycle": 35,
+        "rul": 155.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0003719684106932114,
+        "alarm": 0
+      },
+      {
+        "unit": 166,
+        "cycle": 97,
+        "rul": 188.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0003028795285997341,
+        "alarm": 0
+      },
+      {
+        "unit": 167,
+        "cycle": 78,
+        "rul": 96.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0005132385192449505,
+        "alarm": 0
+      },
+      {
+        "unit": 168,
+        "cycle": 107,
+        "rul": 82.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0002520879104845446,
+        "alarm": 0
+      },
+      {
+        "unit": 169,
+        "cycle": 80,
+        "rul": 135.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.002800188729665604,
+        "alarm": 0
+      },
+      {
+        "unit": 170,
+        "cycle": 85,
+        "rul": 182.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0002808781708633728,
+        "alarm": 0
+      },
+      {
+        "unit": 171,
+        "cycle": 243,
+        "rul": 36.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.2592834078837009,
+        "alarm": 0
+      },
+      {
+        "unit": 172,
+        "cycle": 128,
+        "rul": 107.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0005224531314759926,
+        "alarm": 0
+      },
+      {
+        "unit": 173,
+        "cycle": 117,
+        "rul": 14.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9579835029652592,
+        "alarm": 1
+      },
+      {
+        "unit": 174,
+        "cycle": 51,
+        "rul": 95.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0002785085319488585,
+        "alarm": 0
+      },
+      {
+        "unit": 175,
+        "cycle": 83,
+        "rul": 142.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0008215671058986964,
+        "alarm": 0
+      },
+      {
+        "unit": 176,
+        "cycle": 200,
+        "rul": 23.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.16657906180624502,
+        "alarm": 0
+      },
+      {
+        "unit": 177,
+        "cycle": 191,
+        "rul": 6.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9967337669290431,
+        "alarm": 1
+      },
+      {
+        "unit": 178,
+        "cycle": 54,
+        "rul": 144.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0007994346003796239,
+        "alarm": 0
+      },
+      {
+        "unit": 179,
+        "cycle": 156,
+        "rul": 35.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.2854371868126791,
+        "alarm": 0
+      },
+      {
+        "unit": 180,
+        "cycle": 154,
+        "rul": 97.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00019860883989162074,
+        "alarm": 0
+      },
+      {
+        "unit": 181,
+        "cycle": 199,
+        "rul": 68.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.009791846559752897,
+        "alarm": 0
+      },
+      {
+        "unit": 182,
+        "cycle": 134,
+        "rul": 14.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.8274041846967466,
+        "alarm": 1
+      },
+      {
+        "unit": 183,
+        "cycle": 150,
+        "rul": 67.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00126632030115087,
+        "alarm": 0
+      },
+      {
+        "unit": 184,
+        "cycle": 64,
+        "rul": 191.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0001002968028040638,
+        "alarm": 0
+      },
+      {
+        "unit": 185,
+        "cycle": 254,
+        "rul": 19.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9768953821166634,
+        "alarm": 1
+      },
+      {
+        "unit": 186,
+        "cycle": 166,
+        "rul": 10.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.8617337676384961,
+        "alarm": 1
+      },
+      {
+        "unit": 187,
+        "cycle": 84,
+        "rul": 158.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0003810049314684945,
+        "alarm": 0
+      },
+      {
+        "unit": 188,
+        "cycle": 86,
+        "rul": 183.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00020320714289810896,
+        "alarm": 0
+      },
+      {
+        "unit": 189,
+        "cycle": 178,
+        "rul": 43.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.007942889981351111,
+        "alarm": 0
+      },
+      {
+        "unit": 190,
+        "cycle": 158,
+        "rul": 12.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.7096915642988058,
+        "alarm": 1
+      },
+      {
+        "unit": 191,
+        "cycle": 95,
+        "rul": 148.0,
+        "y_fail_within_horizon": 0,
+        "prob": 6.204388868037473e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 192,
+        "cycle": 161,
+        "rul": 13.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.28779807493287596,
+        "alarm": 0
+      },
+      {
+        "unit": 193,
+        "cycle": 245,
+        "rul": 37.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.836386742705371,
+        "alarm": 1
+      },
+      {
+        "unit": 194,
+        "cycle": 50,
+        "rul": 122.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0005993933476302362,
+        "alarm": 0
+      },
+      {
+        "unit": 195,
+        "cycle": 262,
+        "rul": 80.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.003830405856190918,
+        "alarm": 0
+      },
+      {
+        "unit": 196,
+        "cycle": 109,
+        "rul": 93.0,
+        "y_fail_within_horizon": 0,
+        "prob": 8.757862368523256e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 197,
+        "cycle": 59,
+        "rul": 132.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00018490463997229023,
+        "alarm": 0
+      },
+      {
+        "unit": 198,
+        "cycle": 120,
+        "rul": 32.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0012716114349851618,
+        "alarm": 0
+      },
+      {
+        "unit": 199,
+        "cycle": 117,
+        "rul": 103.0,
+        "y_fail_within_horizon": 0,
+        "prob": 3.8703087295813114e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 200,
+        "cycle": 60,
+        "rul": 174.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.010412961054256296,
+        "alarm": 0
+      },
+      {
+        "unit": 201,
+        "cycle": 25,
+        "rul": 111.0,
+        "y_fail_within_horizon": 0,
+        "prob": 4.2249344099649546e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 202,
+        "cycle": 124,
+        "rul": 68.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00020656267593624822,
+        "alarm": 0
+      },
+      {
+        "unit": 203,
+        "cycle": 115,
+        "rul": 192.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00015060995542375867,
+        "alarm": 0
+      },
+      {
+        "unit": 204,
+        "cycle": 41,
+        "rul": 121.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00022554660018371235,
+        "alarm": 0
+      },
+      {
+        "unit": 205,
+        "cycle": 31,
+        "rul": 134.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0003977516871955295,
+        "alarm": 0
+      },
+      {
+        "unit": 206,
+        "cycle": 162,
+        "rul": 48.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.04473554015162836,
+        "alarm": 0
+      },
+      {
+        "unit": 207,
+        "cycle": 141,
+        "rul": 85.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.004384676404170111,
+        "alarm": 0
+      },
+      {
+        "unit": 208,
+        "cycle": 166,
+        "rul": 8.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9356597531718496,
+        "alarm": 1
+      },
+      {
+        "unit": 209,
+        "cycle": 131,
+        "rul": 23.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0008820113563061796,
+        "alarm": 0
+      },
+      {
+        "unit": 210,
+        "cycle": 182,
+        "rul": 8.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9928379311281081,
+        "alarm": 1
+      },
+      {
+        "unit": 211,
+        "cycle": 155,
+        "rul": 6.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9881390480893392,
+        "alarm": 1
+      },
+      {
+        "unit": 212,
+        "cycle": 187,
+        "rul": 57.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00013692664932224527,
+        "alarm": 0
+      },
+      {
+        "unit": 213,
+        "cycle": 159,
+        "rul": 83.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0072302907875134385,
+        "alarm": 0
+      },
+      {
+        "unit": 214,
+        "cycle": 75,
+        "rul": 172.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0001542997547149476,
+        "alarm": 0
+      },
+      {
+        "unit": 215,
+        "cycle": 71,
+        "rul": 101.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00036918826129594625,
+        "alarm": 0
+      },
+      {
+        "unit": 216,
+        "cycle": 100,
+        "rul": 81.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.002098638546393057,
+        "alarm": 0
+      },
+      {
+        "unit": 217,
+        "cycle": 49,
+        "rul": 86.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00011426880942912159,
+        "alarm": 0
+      },
+      {
+        "unit": 218,
+        "cycle": 33,
+        "rul": 165.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0001890830567497384,
+        "alarm": 0
+      },
+      {
+        "unit": 219,
+        "cycle": 161,
+        "rul": 73.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0013927087977188488,
+        "alarm": 0
+      },
+      {
+        "unit": 220,
+        "cycle": 54,
+        "rul": 121.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0001958651737465229,
+        "alarm": 0
+      },
+      {
+        "unit": 221,
+        "cycle": 55,
+        "rul": 139.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0003126200906514602,
+        "alarm": 0
+      },
+      {
+        "unit": 222,
+        "cycle": 180,
+        "rul": 75.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.1091590107103782,
+        "alarm": 0
+      },
+      {
+        "unit": 223,
+        "cycle": 29,
+        "rul": 151.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00011759698286043904,
+        "alarm": 0
+      },
+      {
+        "unit": 224,
+        "cycle": 43,
+        "rul": 145.0,
+        "y_fail_within_horizon": 0,
+        "prob": 6.605509501997801e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 225,
+        "cycle": 166,
+        "rul": 11.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9683561863461023,
+        "alarm": 1
+      },
+      {
+        "unit": 226,
+        "cycle": 165,
+        "rul": 108.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0002537117929199745,
+        "alarm": 0
+      },
+      {
+        "unit": 227,
+        "cycle": 180,
+        "rul": 14.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9863180971064291,
+        "alarm": 1
+      },
+      {
+        "unit": 228,
+        "cycle": 44,
+        "rul": 126.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.001968867127301794,
+        "alarm": 0
+      },
+      {
+        "unit": 229,
+        "cycle": 109,
+        "rul": 61.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.002011825136053727,
+        "alarm": 0
+      },
+      {
+        "unit": 230,
+        "cycle": 125,
+        "rul": 85.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00011327459709119815,
+        "alarm": 0
+      },
+      {
+        "unit": 231,
+        "cycle": 187,
+        "rul": 8.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.8938293977148453,
+        "alarm": 1
+      },
+      {
+        "unit": 232,
+        "cycle": 159,
+        "rul": 101.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.003756023570399191,
+        "alarm": 0
+      },
+      {
+        "unit": 233,
+        "cycle": 40,
+        "rul": 153.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00010517207389992989,
+        "alarm": 0
+      },
+      {
+        "unit": 234,
+        "cycle": 147,
+        "rul": 89.0,
+        "y_fail_within_horizon": 0,
+        "prob": 9.718111314909359e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 235,
+        "cycle": 102,
+        "rul": 190.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00020012617614521372,
+        "alarm": 0
+      },
+      {
+        "unit": 236,
+        "cycle": 274,
+        "rul": 12.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9755416817542707,
+        "alarm": 1
+      },
+      {
+        "unit": 237,
+        "cycle": 235,
+        "rul": 62.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.048328000700678476,
+        "alarm": 0
+      },
+      {
+        "unit": 238,
+        "cycle": 94,
+        "rul": 134.0,
+        "y_fail_within_horizon": 0,
+        "prob": 8.963234528129531e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 239,
+        "cycle": 106,
+        "rul": 101.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0005990351759071941,
+        "alarm": 0
+      },
+      {
+        "unit": 240,
+        "cycle": 50,
+        "rul": 121.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00022763783856709902,
+        "alarm": 0
+      },
+      {
+        "unit": 241,
+        "cycle": 44,
+        "rul": 167.0,
+        "y_fail_within_horizon": 0,
+        "prob": 3.0220725007880312e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 242,
+        "cycle": 194,
+        "rul": 17.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9674838891178329,
+        "alarm": 1
+      },
+      {
+        "unit": 243,
+        "cycle": 40,
+        "rul": 161.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0026862199038380262,
+        "alarm": 0
+      },
+      {
+        "unit": 244,
+        "cycle": 49,
+        "rul": 181.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00037186217285892616,
+        "alarm": 0
+      },
+      {
+        "unit": 245,
+        "cycle": 265,
+        "rul": 16.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9138594020644961,
+        "alarm": 1
+      },
+      {
+        "unit": 246,
+        "cycle": 80,
+        "rul": 152.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0003471828668442614,
+        "alarm": 0
+      },
+      {
+        "unit": 247,
+        "cycle": 87,
+        "rul": 148.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00012524680145919938,
+        "alarm": 0
+      },
+      {
+        "unit": 248,
+        "cycle": 162,
+        "rul": 56.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.006369628315564568,
+        "alarm": 0
+      },
+      {
+        "unit": 249,
+        "cycle": 36,
+        "rul": 111.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00012294718120517062,
+        "alarm": 0
+      },
+      {
+        "unit": 250,
+        "cycle": 234,
+        "rul": 23.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.8940089360106719,
+        "alarm": 1
+      },
+      {
+        "unit": 251,
+        "cycle": 64,
+        "rul": 84.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00031992548268618137,
+        "alarm": 0
+      },
+      {
+        "unit": 252,
+        "cycle": 249,
+        "rul": 12.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9734387636737183,
+        "alarm": 1
+      },
+      {
+        "unit": 253,
+        "cycle": 139,
+        "rul": 43.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.009211537472973819,
+        "alarm": 0
+      },
+      {
+        "unit": 254,
+        "cycle": 131,
+        "rul": 48.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.018728492052620737,
+        "alarm": 0
+      },
+      {
+        "unit": 255,
+        "cycle": 150,
+        "rul": 122.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0001308581711131552,
+        "alarm": 0
+      },
+      {
+        "unit": 256,
+        "cycle": 59,
+        "rul": 191.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0023276626233822684,
+        "alarm": 0
+      },
+      {
+        "unit": 257,
+        "cycle": 199,
+        "rul": 56.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0070349089511544905,
+        "alarm": 0
+      },
+      {
+        "unit": 258,
+        "cycle": 98,
+        "rul": 131.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00029959017586935025,
+        "alarm": 0
+      },
+      {
+        "unit": 259,
+        "cycle": 123,
+        "rul": 51.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.000542633628468396,
+        "alarm": 0
+      }
+    ],
+    "rebuild_note": "Rebuilt predictions; not teacher prototype files."
+  },
+  "missing": {
+    "dataset": "FD002",
+    "threshold": 0.35,
+    "missing_sensor": 12,
+    "n_engines": 259,
+    "n_fail_within_horizon": 53,
+    "records": [
+      {
+        "unit": 1,
+        "cycle": 258,
+        "rul": 18.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9763081721081951,
+        "alarm": 1
+      },
+      {
+        "unit": 2,
+        "cycle": 55,
+        "rul": 79.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0024122563518380116,
+        "alarm": 0
+      },
+      {
+        "unit": 3,
+        "cycle": 165,
+        "rul": 106.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0014638462185593642,
+        "alarm": 0
+      },
+      {
+        "unit": 4,
+        "cycle": 86,
+        "rul": 110.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0025262887125946766,
+        "alarm": 0
+      },
+      {
+        "unit": 5,
+        "cycle": 148,
+        "rul": 15.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9117537797231777,
+        "alarm": 1
+      },
+      {
+        "unit": 6,
+        "cycle": 63,
+        "rul": 155.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0003297155289556031,
+        "alarm": 0
+      },
+      {
+        "unit": 7,
+        "cycle": 184,
+        "rul": 6.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.8564926066878434,
+        "alarm": 1
+      },
+      {
+        "unit": 8,
+        "cycle": 173,
+        "rul": 90.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.022283397630379037,
+        "alarm": 0
+      },
+      {
+        "unit": 9,
+        "cycle": 161,
+        "rul": 11.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.8616911029863995,
+        "alarm": 1
+      },
+      {
+        "unit": 10,
+        "cycle": 84,
+        "rul": 79.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00029993997946025676,
+        "alarm": 0
+      },
+      {
+        "unit": 11,
+        "cycle": 162,
+        "rul": 6.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9642595342480627,
+        "alarm": 1
+      },
+      {
+        "unit": 12,
+        "cycle": 74,
+        "rul": 73.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0007426115721095444,
+        "alarm": 0
+      },
+      {
+        "unit": 13,
+        "cycle": 164,
+        "rul": 30.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.059142556595363896,
+        "alarm": 0
+      },
+      {
+        "unit": 14,
+        "cycle": 160,
+        "rul": 11.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.948164852508962,
+        "alarm": 1
+      },
+      {
+        "unit": 15,
+        "cycle": 165,
+        "rul": 37.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.11284710322006658,
+        "alarm": 0
+      },
+      {
+        "unit": 16,
+        "cycle": 88,
+        "rul": 67.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00029707087935570357,
+        "alarm": 0
+      },
+      {
+        "unit": 17,
+        "cycle": 264,
+        "rul": 68.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.016485011497632422,
+        "alarm": 0
+      },
+      {
+        "unit": 18,
+        "cycle": 40,
+        "rul": 99.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0002086818755841598,
+        "alarm": 0
+      },
+      {
+        "unit": 19,
+        "cycle": 172,
+        "rul": 22.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.13145746435565714,
+        "alarm": 0
+      },
+      {
+        "unit": 20,
+        "cycle": 101,
+        "rul": 54.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0045766870751460095,
+        "alarm": 0
+      },
+      {
+        "unit": 21,
+        "cycle": 128,
+        "rul": 97.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.024149998779372447,
+        "alarm": 0
+      },
+      {
+        "unit": 22,
+        "cycle": 159,
+        "rul": 10.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.8402300013246328,
+        "alarm": 1
+      },
+      {
+        "unit": 23,
+        "cycle": 49,
+        "rul": 142.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00037000939554029233,
+        "alarm": 0
+      },
+      {
+        "unit": 24,
+        "cycle": 210,
+        "rul": 77.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.07875697961235122,
+        "alarm": 0
+      },
+      {
+        "unit": 25,
+        "cycle": 147,
+        "rul": 88.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.004201448044730935,
+        "alarm": 0
+      },
+      {
+        "unit": 26,
+        "cycle": 76,
+        "rul": 163.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0001806823572349568,
+        "alarm": 0
+      },
+      {
+        "unit": 27,
+        "cycle": 68,
+        "rul": 126.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0008584424529586042,
+        "alarm": 0
+      },
+      {
+        "unit": 28,
+        "cycle": 23,
+        "rul": 138.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0005214818141987461,
+        "alarm": 0
+      },
+      {
+        "unit": 29,
+        "cycle": 101,
+        "rul": 83.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0016110042964496082,
+        "alarm": 0
+      },
+      {
+        "unit": 30,
+        "cycle": 184,
+        "rul": 78.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.011829935115956283,
+        "alarm": 0
+      },
+      {
+        "unit": 31,
+        "cycle": 123,
+        "rul": 75.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00047729939054744295,
+        "alarm": 0
+      },
+      {
+        "unit": 32,
+        "cycle": 170,
+        "rul": 11.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.8077908750337318,
+        "alarm": 1
+      },
+      {
+        "unit": 33,
+        "cycle": 135,
+        "rul": 53.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.03319396439661523,
+        "alarm": 0
+      },
+      {
+        "unit": 34,
+        "cycle": 52,
+        "rul": 173.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00022973978880638248,
+        "alarm": 0
+      },
+      {
+        "unit": 35,
+        "cycle": 77,
+        "rul": 63.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0027871225040881705,
+        "alarm": 0
+      },
+      {
+        "unit": 36,
+        "cycle": 163,
+        "rul": 100.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0014327719881432018,
+        "alarm": 0
+      },
+      {
+        "unit": 37,
+        "cycle": 49,
+        "rul": 151.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00027723381072828815,
+        "alarm": 0
+      },
+      {
+        "unit": 38,
+        "cycle": 127,
+        "rul": 55.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.11278477143618788,
+        "alarm": 0
+      },
+      {
+        "unit": 39,
+        "cycle": 149,
+        "rul": 48.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.05766058667189958,
+        "alarm": 0
+      },
+      {
+        "unit": 40,
+        "cycle": 183,
+        "rul": 37.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.043191161263938425,
+        "alarm": 0
+      },
+      {
+        "unit": 41,
+        "cycle": 210,
+        "rul": 44.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.41845705846254627,
+        "alarm": 1
+      },
+      {
+        "unit": 42,
+        "cycle": 137,
+        "rul": 27.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.05115641534044004,
+        "alarm": 0
+      },
+      {
+        "unit": 43,
+        "cycle": 184,
+        "rul": 18.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.2836785989116728,
+        "alarm": 0
+      },
+      {
+        "unit": 44,
+        "cycle": 164,
+        "rul": 6.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9637577203909639,
+        "alarm": 1
+      },
+      {
+        "unit": 45,
+        "cycle": 195,
+        "rul": 15.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.7851731697062165,
+        "alarm": 1
+      },
+      {
+        "unit": 46,
+        "cycle": 132,
+        "rul": 112.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0014562086073334648,
+        "alarm": 0
+      },
+      {
+        "unit": 47,
+        "cycle": 81,
+        "rul": 131.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00021661245156577886,
+        "alarm": 0
+      },
+      {
+        "unit": 48,
+        "cycle": 132,
+        "rul": 13.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.23573140407021054,
+        "alarm": 0
+      },
+      {
+        "unit": 49,
+        "cycle": 65,
+        "rul": 122.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0010000473759146393,
+        "alarm": 0
+      },
+      {
+        "unit": 50,
+        "cycle": 164,
+        "rul": 13.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9500123696419959,
+        "alarm": 1
+      },
+      {
+        "unit": 51,
+        "cycle": 37,
+        "rul": 98.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0005938320551564933,
+        "alarm": 0
+      },
+      {
+        "unit": 52,
+        "cycle": 165,
+        "rul": 53.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.2683183590844179,
+        "alarm": 0
+      },
+      {
+        "unit": 53,
+        "cycle": 149,
+        "rul": 52.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.037783434020409644,
+        "alarm": 0
+      },
+      {
+        "unit": 54,
+        "cycle": 74,
+        "rul": 106.0,
+        "y_fail_within_horizon": 0,
+        "prob": 9.376127215815014e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 55,
+        "cycle": 123,
+        "rul": 103.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.043100920194186286,
+        "alarm": 0
+      },
+      {
+        "unit": 56,
+        "cycle": 73,
+        "rul": 152.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00035357690590831877,
+        "alarm": 0
+      },
+      {
+        "unit": 57,
+        "cycle": 76,
+        "rul": 123.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00021191911661740573,
+        "alarm": 0
+      },
+      {
+        "unit": 58,
+        "cycle": 247,
+        "rul": 26.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.6975922920158558,
+        "alarm": 1
+      },
+      {
+        "unit": 59,
+        "cycle": 22,
+        "rul": 178.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0007770097421229213,
+        "alarm": 0
+      },
+      {
+        "unit": 60,
+        "cycle": 144,
+        "rul": 73.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0016651522946802267,
+        "alarm": 0
+      },
+      {
+        "unit": 61,
+        "cycle": 70,
+        "rul": 169.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0006409377753839223,
+        "alarm": 0
+      },
+      {
+        "unit": 62,
+        "cycle": 205,
+        "rul": 39.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.24188659566642434,
+        "alarm": 0
+      },
+      {
+        "unit": 63,
+        "cycle": 174,
+        "rul": 39.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.025302773217689995,
+        "alarm": 0
+      },
+      {
+        "unit": 64,
+        "cycle": 233,
+        "rul": 14.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9741418545926399,
+        "alarm": 1
+      },
+      {
+        "unit": 65,
+        "cycle": 367,
+        "rul": 11.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.6825752191723718,
+        "alarm": 1
+      },
+      {
+        "unit": 66,
+        "cycle": 63,
+        "rul": 121.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.005052586391636306,
+        "alarm": 0
+      },
+      {
+        "unit": 67,
+        "cycle": 146,
+        "rul": 86.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0006053726453719725,
+        "alarm": 0
+      },
+      {
+        "unit": 68,
+        "cycle": 218,
+        "rul": 56.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.04149314245196445,
+        "alarm": 0
+      },
+      {
+        "unit": 69,
+        "cycle": 158,
+        "rul": 115.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0004922529817916845,
+        "alarm": 0
+      },
+      {
+        "unit": 70,
+        "cycle": 264,
+        "rul": 17.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.931374533303554,
+        "alarm": 1
+      },
+      {
+        "unit": 71,
+        "cycle": 65,
+        "rul": 148.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00013000564111017755,
+        "alarm": 0
+      },
+      {
+        "unit": 72,
+        "cycle": 143,
+        "rul": 104.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00880519567026996,
+        "alarm": 0
+      },
+      {
+        "unit": 73,
+        "cycle": 151,
+        "rul": 78.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0015470287135519302,
+        "alarm": 0
+      },
+      {
+        "unit": 74,
+        "cycle": 103,
+        "rul": 86.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0002825831137561533,
+        "alarm": 0
+      },
+      {
+        "unit": 75,
+        "cycle": 192,
+        "rul": 98.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.004114125435105199,
+        "alarm": 0
+      },
+      {
+        "unit": 76,
+        "cycle": 222,
+        "rul": 36.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.05254788125157254,
+        "alarm": 0
+      },
+      {
+        "unit": 77,
+        "cycle": 67,
+        "rul": 94.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.001345405735304139,
+        "alarm": 0
+      },
+      {
+        "unit": 78,
+        "cycle": 128,
+        "rul": 52.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.01698309220999887,
+        "alarm": 0
+      },
+      {
+        "unit": 79,
+        "cycle": 113,
+        "rul": 91.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.000405330680078177,
+        "alarm": 0
+      },
+      {
+        "unit": 80,
+        "cycle": 278,
+        "rul": 15.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9946790733495587,
+        "alarm": 1
+      },
+      {
+        "unit": 81,
+        "cycle": 76,
+        "rul": 141.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0023649515906181678,
+        "alarm": 0
+      },
+      {
+        "unit": 82,
+        "cycle": 96,
+        "rul": 74.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0013198882773253144,
+        "alarm": 0
+      },
+      {
+        "unit": 83,
+        "cycle": 21,
+        "rul": 146.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0001693350127475163,
+        "alarm": 0
+      },
+      {
+        "unit": 84,
+        "cycle": 204,
+        "rul": 17.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.6210656415467797,
+        "alarm": 1
+      },
+      {
+        "unit": 85,
+        "cycle": 183,
+        "rul": 47.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.02090080511290486,
+        "alarm": 0
+      },
+      {
+        "unit": 86,
+        "cycle": 83,
+        "rul": 194.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0005496252782858289,
+        "alarm": 0
+      },
+      {
+        "unit": 87,
+        "cycle": 131,
+        "rul": 21.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.4586128197062831,
+        "alarm": 1
+      },
+      {
+        "unit": 88,
+        "cycle": 166,
+        "rul": 79.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.019985871850484272,
+        "alarm": 0
+      },
+      {
+        "unit": 89,
+        "cycle": 59,
+        "rul": 97.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.06003332760049525,
+        "alarm": 0
+      },
+      {
+        "unit": 90,
+        "cycle": 163,
+        "rul": 8.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9871767304818995,
+        "alarm": 1
+      },
+      {
+        "unit": 91,
+        "cycle": 278,
+        "rul": 9.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9958388699319601,
+        "alarm": 1
+      },
+      {
+        "unit": 92,
+        "cycle": 123,
+        "rul": 73.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0015965110602186553,
+        "alarm": 0
+      },
+      {
+        "unit": 93,
+        "cycle": 76,
+        "rul": 183.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.000754411651911667,
+        "alarm": 0
+      },
+      {
+        "unit": 94,
+        "cycle": 117,
+        "rul": 97.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.001453869487039427,
+        "alarm": 0
+      },
+      {
+        "unit": 95,
+        "cycle": 78,
+        "rul": 73.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.004906391307323328,
+        "alarm": 0
+      },
+      {
+        "unit": 96,
+        "cycle": 140,
+        "rul": 49.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.06689619368811789,
+        "alarm": 0
+      },
+      {
+        "unit": 97,
+        "cycle": 213,
+        "rul": 31.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.41548757194013436,
+        "alarm": 1
+      },
+      {
+        "unit": 98,
+        "cycle": 113,
+        "rul": 97.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.20012797672874721,
+        "alarm": 0
+      },
+      {
+        "unit": 99,
+        "cycle": 163,
+        "rul": 9.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.587674786809401,
+        "alarm": 1
+      },
+      {
+        "unit": 100,
+        "cycle": 149,
+        "rul": 14.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.8971771957444682,
+        "alarm": 1
+      },
+      {
+        "unit": 101,
+        "cycle": 38,
+        "rul": 106.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00016052411859798375,
+        "alarm": 0
+      },
+      {
+        "unit": 102,
+        "cycle": 122,
+        "rul": 8.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.8276816131278207,
+        "alarm": 1
+      },
+      {
+        "unit": 103,
+        "cycle": 186,
+        "rul": 8.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9946935453624522,
+        "alarm": 1
+      },
+      {
+        "unit": 104,
+        "cycle": 141,
+        "rul": 106.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0167656382172293,
+        "alarm": 0
+      },
+      {
+        "unit": 105,
+        "cycle": 61,
+        "rul": 116.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0003539481694070003,
+        "alarm": 0
+      },
+      {
+        "unit": 106,
+        "cycle": 72,
+        "rul": 120.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0007172295126802495,
+        "alarm": 0
+      },
+      {
+        "unit": 107,
+        "cycle": 132,
+        "rul": 61.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.06045078254415811,
+        "alarm": 0
+      },
+      {
+        "unit": 108,
+        "cycle": 174,
+        "rul": 168.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0007993632975187444,
+        "alarm": 0
+      },
+      {
+        "unit": 109,
+        "cycle": 144,
+        "rul": 35.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.14102190102413306,
+        "alarm": 0
+      },
+      {
+        "unit": 110,
+        "cycle": 219,
+        "rul": 80.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0006773486728591562,
+        "alarm": 0
+      },
+      {
+        "unit": 111,
+        "cycle": 131,
+        "rul": 9.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.8510115925507471,
+        "alarm": 1
+      },
+      {
+        "unit": 112,
+        "cycle": 109,
+        "rul": 50.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0048233109406096795,
+        "alarm": 0
+      },
+      {
+        "unit": 113,
+        "cycle": 45,
+        "rul": 151.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0003203563204820272,
+        "alarm": 0
+      },
+      {
+        "unit": 114,
+        "cycle": 153,
+        "rul": 78.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0028802314427005824,
+        "alarm": 0
+      },
+      {
+        "unit": 115,
+        "cycle": 210,
+        "rul": 91.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.05193154895325535,
+        "alarm": 0
+      },
+      {
+        "unit": 116,
+        "cycle": 171,
+        "rul": 7.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.997375059476653,
+        "alarm": 1
+      },
+      {
+        "unit": 117,
+        "cycle": 55,
+        "rul": 181.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0019558535579483685,
+        "alarm": 0
+      },
+      {
+        "unit": 118,
+        "cycle": 97,
+        "rul": 150.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0007299478817070147,
+        "alarm": 0
+      },
+      {
+        "unit": 119,
+        "cycle": 202,
+        "rul": 106.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00016949129835783713,
+        "alarm": 0
+      },
+      {
+        "unit": 120,
+        "cycle": 160,
+        "rul": 15.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.40209796496235317,
+        "alarm": 1
+      },
+      {
+        "unit": 121,
+        "cycle": 59,
+        "rul": 67.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0006436409774538354,
+        "alarm": 0
+      },
+      {
+        "unit": 122,
+        "cycle": 29,
+        "rul": 145.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0005154883596745825,
+        "alarm": 0
+      },
+      {
+        "unit": 123,
+        "cycle": 61,
+        "rul": 180.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00018956943453125074,
+        "alarm": 0
+      },
+      {
+        "unit": 124,
+        "cycle": 149,
+        "rul": 7.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9660719184869916,
+        "alarm": 1
+      },
+      {
+        "unit": 125,
+        "cycle": 79,
+        "rul": 179.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00012751377183516555,
+        "alarm": 0
+      },
+      {
+        "unit": 126,
+        "cycle": 99,
+        "rul": 124.0,
+        "y_fail_within_horizon": 0,
+        "prob": 9.371283854107295e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 127,
+        "cycle": 126,
+        "rul": 82.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.004010323016299194,
+        "alarm": 0
+      },
+      {
+        "unit": 128,
+        "cycle": 110,
+        "rul": 108.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00038611441355463754,
+        "alarm": 0
+      },
+      {
+        "unit": 129,
+        "cycle": 218,
+        "rul": 79.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.015769064368796087,
+        "alarm": 0
+      },
+      {
+        "unit": 130,
+        "cycle": 141,
+        "rul": 121.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0009085167219405627,
+        "alarm": 0
+      },
+      {
+        "unit": 131,
+        "cycle": 73,
+        "rul": 120.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.001081635441815371,
+        "alarm": 0
+      },
+      {
+        "unit": 132,
+        "cycle": 122,
+        "rul": 39.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.09745733085039356,
+        "alarm": 0
+      },
+      {
+        "unit": 133,
+        "cycle": 186,
+        "rul": 38.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.051844003179639275,
+        "alarm": 0
+      },
+      {
+        "unit": 134,
+        "cycle": 186,
+        "rul": 9.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9931261095155912,
+        "alarm": 1
+      },
+      {
+        "unit": 135,
+        "cycle": 120,
+        "rul": 167.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00016120931886359682,
+        "alarm": 0
+      },
+      {
+        "unit": 136,
+        "cycle": 77,
+        "rul": 87.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.013080903142336774,
+        "alarm": 0
+      },
+      {
+        "unit": 137,
+        "cycle": 226,
+        "rul": 88.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.005991664229691433,
+        "alarm": 0
+      },
+      {
+        "unit": 138,
+        "cycle": 200,
+        "rul": 7.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9994853707787237,
+        "alarm": 1
+      },
+      {
+        "unit": 139,
+        "cycle": 116,
+        "rul": 51.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.007266557911716887,
+        "alarm": 0
+      },
+      {
+        "unit": 140,
+        "cycle": 306,
+        "rul": 55.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.2156506728316654,
+        "alarm": 0
+      },
+      {
+        "unit": 141,
+        "cycle": 69,
+        "rul": 155.0,
+        "y_fail_within_horizon": 0,
+        "prob": 4.704832648953365e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 142,
+        "cycle": 163,
+        "rul": 47.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.2582805122473985,
+        "alarm": 0
+      },
+      {
+        "unit": 143,
+        "cycle": 226,
+        "rul": 81.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.003948432713221983,
+        "alarm": 0
+      },
+      {
+        "unit": 144,
+        "cycle": 143,
+        "rul": 43.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.003261578666174214,
+        "alarm": 0
+      },
+      {
+        "unit": 145,
+        "cycle": 142,
+        "rul": 98.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.000273410173750802,
+        "alarm": 0
+      },
+      {
+        "unit": 146,
+        "cycle": 144,
+        "rul": 10.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.26505431546848107,
+        "alarm": 0
+      },
+      {
+        "unit": 147,
+        "cycle": 78,
+        "rul": 92.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0014471691707305726,
+        "alarm": 0
+      },
+      {
+        "unit": 148,
+        "cycle": 157,
+        "rul": 11.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.8832031720044522,
+        "alarm": 1
+      },
+      {
+        "unit": 149,
+        "cycle": 70,
+        "rul": 165.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00019595865293474936,
+        "alarm": 0
+      },
+      {
+        "unit": 150,
+        "cycle": 196,
+        "rul": 34.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.05588964141428831,
+        "alarm": 0
+      },
+      {
+        "unit": 151,
+        "cycle": 141,
+        "rul": 115.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0006416957933273905,
+        "alarm": 0
+      },
+      {
+        "unit": 152,
+        "cycle": 90,
+        "rul": 59.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0006100684726683759,
+        "alarm": 0
+      },
+      {
+        "unit": 153,
+        "cycle": 146,
+        "rul": 99.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00179354960210255,
+        "alarm": 0
+      },
+      {
+        "unit": 154,
+        "cycle": 58,
+        "rul": 103.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0003939498296263884,
+        "alarm": 0
+      },
+      {
+        "unit": 155,
+        "cycle": 72,
+        "rul": 108.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0006806981319947991,
+        "alarm": 0
+      },
+      {
+        "unit": 156,
+        "cycle": 75,
+        "rul": 83.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0033101100953755523,
+        "alarm": 0
+      },
+      {
+        "unit": 157,
+        "cycle": 161,
+        "rul": 171.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00024420966583889515,
+        "alarm": 0
+      },
+      {
+        "unit": 158,
+        "cycle": 171,
+        "rul": 15.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.6012534100462253,
+        "alarm": 1
+      },
+      {
+        "unit": 159,
+        "cycle": 187,
+        "rul": 9.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9184287624865421,
+        "alarm": 1
+      },
+      {
+        "unit": 160,
+        "cycle": 124,
+        "rul": 42.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.02210536521452067,
+        "alarm": 0
+      },
+      {
+        "unit": 161,
+        "cycle": 174,
+        "rul": 13.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.4491510337705745,
+        "alarm": 1
+      },
+      {
+        "unit": 162,
+        "cycle": 185,
+        "rul": 41.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.059489686099684816,
+        "alarm": 0
+      },
+      {
+        "unit": 163,
+        "cycle": 144,
+        "rul": 88.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.000577642626951944,
+        "alarm": 0
+      },
+      {
+        "unit": 164,
+        "cycle": 199,
+        "rul": 14.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.32072184944477095,
+        "alarm": 0
+      },
+      {
+        "unit": 165,
+        "cycle": 35,
+        "rul": 155.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0007009982279563769,
+        "alarm": 0
+      },
+      {
+        "unit": 166,
+        "cycle": 97,
+        "rul": 188.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0004358359173272855,
+        "alarm": 0
+      },
+      {
+        "unit": 167,
+        "cycle": 78,
+        "rul": 96.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0007588572088492736,
+        "alarm": 0
+      },
+      {
+        "unit": 168,
+        "cycle": 107,
+        "rul": 82.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0006276857568532576,
+        "alarm": 0
+      },
+      {
+        "unit": 169,
+        "cycle": 80,
+        "rul": 135.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.002201718470958701,
+        "alarm": 0
+      },
+      {
+        "unit": 170,
+        "cycle": 85,
+        "rul": 182.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00033101165201092147,
+        "alarm": 0
+      },
+      {
+        "unit": 171,
+        "cycle": 243,
+        "rul": 36.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.393815222461285,
+        "alarm": 1
+      },
+      {
+        "unit": 172,
+        "cycle": 128,
+        "rul": 107.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0008865823497349437,
+        "alarm": 0
+      },
+      {
+        "unit": 173,
+        "cycle": 117,
+        "rul": 14.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9163210052796286,
+        "alarm": 1
+      },
+      {
+        "unit": 174,
+        "cycle": 51,
+        "rul": 95.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0009163821976316084,
+        "alarm": 0
+      },
+      {
+        "unit": 175,
+        "cycle": 83,
+        "rul": 142.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0006589100112026641,
+        "alarm": 0
+      },
+      {
+        "unit": 176,
+        "cycle": 200,
+        "rul": 23.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.17884145733191725,
+        "alarm": 0
+      },
+      {
+        "unit": 177,
+        "cycle": 191,
+        "rul": 6.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9931322513990197,
+        "alarm": 1
+      },
+      {
+        "unit": 178,
+        "cycle": 54,
+        "rul": 144.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.000668223730579613,
+        "alarm": 0
+      },
+      {
+        "unit": 179,
+        "cycle": 156,
+        "rul": 35.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.10764856264028333,
+        "alarm": 0
+      },
+      {
+        "unit": 180,
+        "cycle": 154,
+        "rul": 97.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.000265850375332802,
+        "alarm": 0
+      },
+      {
+        "unit": 181,
+        "cycle": 199,
+        "rul": 68.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.009754626074450004,
+        "alarm": 0
+      },
+      {
+        "unit": 182,
+        "cycle": 134,
+        "rul": 14.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.7898937407708707,
+        "alarm": 1
+      },
+      {
+        "unit": 183,
+        "cycle": 150,
+        "rul": 67.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.002176382094672279,
+        "alarm": 0
+      },
+      {
+        "unit": 184,
+        "cycle": 64,
+        "rul": 191.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00019872602645698199,
+        "alarm": 0
+      },
+      {
+        "unit": 185,
+        "cycle": 254,
+        "rul": 19.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9672775585480649,
+        "alarm": 1
+      },
+      {
+        "unit": 186,
+        "cycle": 166,
+        "rul": 10.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.8500361529022816,
+        "alarm": 1
+      },
+      {
+        "unit": 187,
+        "cycle": 84,
+        "rul": 158.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00037946735106343844,
+        "alarm": 0
+      },
+      {
+        "unit": 188,
+        "cycle": 86,
+        "rul": 183.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0002680084400624641,
+        "alarm": 0
+      },
+      {
+        "unit": 189,
+        "cycle": 178,
+        "rul": 43.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0074510262745596965,
+        "alarm": 0
+      },
+      {
+        "unit": 190,
+        "cycle": 158,
+        "rul": 12.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.6867008786868932,
+        "alarm": 1
+      },
+      {
+        "unit": 191,
+        "cycle": 95,
+        "rul": 148.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0001075629708618354,
+        "alarm": 0
+      },
+      {
+        "unit": 192,
+        "cycle": 161,
+        "rul": 13.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.19466049891403714,
+        "alarm": 0
+      },
+      {
+        "unit": 193,
+        "cycle": 245,
+        "rul": 37.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.809127182361575,
+        "alarm": 1
+      },
+      {
+        "unit": 194,
+        "cycle": 50,
+        "rul": 122.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0014568387140064393,
+        "alarm": 0
+      },
+      {
+        "unit": 195,
+        "cycle": 262,
+        "rul": 80.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.038439503127612684,
+        "alarm": 0
+      },
+      {
+        "unit": 196,
+        "cycle": 109,
+        "rul": 93.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00013438903632629956,
+        "alarm": 0
+      },
+      {
+        "unit": 197,
+        "cycle": 59,
+        "rul": 132.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00020605023799358395,
+        "alarm": 0
+      },
+      {
+        "unit": 198,
+        "cycle": 120,
+        "rul": 32.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0005951418177787669,
+        "alarm": 0
+      },
+      {
+        "unit": 199,
+        "cycle": 117,
+        "rul": 103.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00015756266630797113,
+        "alarm": 0
+      },
+      {
+        "unit": 200,
+        "cycle": 60,
+        "rul": 174.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.01173715047054732,
+        "alarm": 0
+      },
+      {
+        "unit": 201,
+        "cycle": 25,
+        "rul": 111.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00012983094666158413,
+        "alarm": 0
+      },
+      {
+        "unit": 202,
+        "cycle": 124,
+        "rul": 68.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00029930284127008207,
+        "alarm": 0
+      },
+      {
+        "unit": 203,
+        "cycle": 115,
+        "rul": 192.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0001424605359091982,
+        "alarm": 0
+      },
+      {
+        "unit": 204,
+        "cycle": 41,
+        "rul": 121.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.000274404237735783,
+        "alarm": 0
+      },
+      {
+        "unit": 205,
+        "cycle": 31,
+        "rul": 134.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0006654987304430892,
+        "alarm": 0
+      },
+      {
+        "unit": 206,
+        "cycle": 162,
+        "rul": 48.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.03510820089056359,
+        "alarm": 0
+      },
+      {
+        "unit": 207,
+        "cycle": 141,
+        "rul": 85.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.007249322622807133,
+        "alarm": 0
+      },
+      {
+        "unit": 208,
+        "cycle": 166,
+        "rul": 8.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.8798738985768917,
+        "alarm": 1
+      },
+      {
+        "unit": 209,
+        "cycle": 131,
+        "rul": 23.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0007777612490296755,
+        "alarm": 0
+      },
+      {
+        "unit": 210,
+        "cycle": 182,
+        "rul": 8.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9897536011212269,
+        "alarm": 1
+      },
+      {
+        "unit": 211,
+        "cycle": 155,
+        "rul": 6.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9537599451655523,
+        "alarm": 1
+      },
+      {
+        "unit": 212,
+        "cycle": 187,
+        "rul": 57.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.000316631974678589,
+        "alarm": 0
+      },
+      {
+        "unit": 213,
+        "cycle": 159,
+        "rul": 83.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.008002788130295575,
+        "alarm": 0
+      },
+      {
+        "unit": 214,
+        "cycle": 75,
+        "rul": 172.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00015363451962482273,
+        "alarm": 0
+      },
+      {
+        "unit": 215,
+        "cycle": 71,
+        "rul": 101.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0007424396084022533,
+        "alarm": 0
+      },
+      {
+        "unit": 216,
+        "cycle": 100,
+        "rul": 81.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.011602246581369416,
+        "alarm": 0
+      },
+      {
+        "unit": 217,
+        "cycle": 49,
+        "rul": 86.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00027499513681264763,
+        "alarm": 0
+      },
+      {
+        "unit": 218,
+        "cycle": 33,
+        "rul": 165.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0002949583887932271,
+        "alarm": 0
+      },
+      {
+        "unit": 219,
+        "cycle": 161,
+        "rul": 73.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.009152293551511348,
+        "alarm": 0
+      },
+      {
+        "unit": 220,
+        "cycle": 54,
+        "rul": 121.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0004644679871872531,
+        "alarm": 0
+      },
+      {
+        "unit": 221,
+        "cycle": 55,
+        "rul": 139.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0003264154800753471,
+        "alarm": 0
+      },
+      {
+        "unit": 222,
+        "cycle": 180,
+        "rul": 75.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.08165309917937852,
+        "alarm": 0
+      },
+      {
+        "unit": 223,
+        "cycle": 29,
+        "rul": 151.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00015299190196461,
+        "alarm": 0
+      },
+      {
+        "unit": 224,
+        "cycle": 43,
+        "rul": 145.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00017497688783894952,
+        "alarm": 0
+      },
+      {
+        "unit": 225,
+        "cycle": 166,
+        "rul": 11.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9417795559003818,
+        "alarm": 1
+      },
+      {
+        "unit": 226,
+        "cycle": 165,
+        "rul": 108.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00033052299701105816,
+        "alarm": 0
+      },
+      {
+        "unit": 227,
+        "cycle": 180,
+        "rul": 14.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9665157277219483,
+        "alarm": 1
+      },
+      {
+        "unit": 228,
+        "cycle": 44,
+        "rul": 126.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0038816580691802176,
+        "alarm": 0
+      },
+      {
+        "unit": 229,
+        "cycle": 109,
+        "rul": 61.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0012804048331949156,
+        "alarm": 0
+      },
+      {
+        "unit": 230,
+        "cycle": 125,
+        "rul": 85.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0002303212408950203,
+        "alarm": 0
+      },
+      {
+        "unit": 231,
+        "cycle": 187,
+        "rul": 8.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.8876844587995979,
+        "alarm": 1
+      },
+      {
+        "unit": 232,
+        "cycle": 159,
+        "rul": 101.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0016365345906245027,
+        "alarm": 0
+      },
+      {
+        "unit": 233,
+        "cycle": 40,
+        "rul": 153.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0007386513545567991,
+        "alarm": 0
+      },
+      {
+        "unit": 234,
+        "cycle": 147,
+        "rul": 89.0,
+        "y_fail_within_horizon": 0,
+        "prob": 6.99125225953211e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 235,
+        "cycle": 102,
+        "rul": 190.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0006333515947468316,
+        "alarm": 0
+      },
+      {
+        "unit": 236,
+        "cycle": 274,
+        "rul": 12.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9734594527924217,
+        "alarm": 1
+      },
+      {
+        "unit": 237,
+        "cycle": 235,
+        "rul": 62.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.04208555858212107,
+        "alarm": 0
+      },
+      {
+        "unit": 238,
+        "cycle": 94,
+        "rul": 134.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0009223541794996831,
+        "alarm": 0
+      },
+      {
+        "unit": 239,
+        "cycle": 106,
+        "rul": 101.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0007742456851875966,
+        "alarm": 0
+      },
+      {
+        "unit": 240,
+        "cycle": 50,
+        "rul": 121.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00035166996301506335,
+        "alarm": 0
+      },
+      {
+        "unit": 241,
+        "cycle": 44,
+        "rul": 167.0,
+        "y_fail_within_horizon": 0,
+        "prob": 9.941331351260684e-05,
+        "alarm": 0
+      },
+      {
+        "unit": 242,
+        "cycle": 194,
+        "rul": 17.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9733615959144021,
+        "alarm": 1
+      },
+      {
+        "unit": 243,
+        "cycle": 40,
+        "rul": 161.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.002724463973863602,
+        "alarm": 0
+      },
+      {
+        "unit": 244,
+        "cycle": 49,
+        "rul": 181.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00048568679879869184,
+        "alarm": 0
+      },
+      {
+        "unit": 245,
+        "cycle": 265,
+        "rul": 16.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.7576365088511859,
+        "alarm": 1
+      },
+      {
+        "unit": 246,
+        "cycle": 80,
+        "rul": 152.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0007077067811919553,
+        "alarm": 0
+      },
+      {
+        "unit": 247,
+        "cycle": 87,
+        "rul": 148.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0002227746285279067,
+        "alarm": 0
+      },
+      {
+        "unit": 248,
+        "cycle": 162,
+        "rul": 56.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.013359383867231572,
+        "alarm": 0
+      },
+      {
+        "unit": 249,
+        "cycle": 36,
+        "rul": 111.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0006875261632229806,
+        "alarm": 0
+      },
+      {
+        "unit": 250,
+        "cycle": 234,
+        "rul": 23.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.8480733872331355,
+        "alarm": 1
+      },
+      {
+        "unit": 251,
+        "cycle": 64,
+        "rul": 84.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00019186665502722477,
+        "alarm": 0
+      },
+      {
+        "unit": 252,
+        "cycle": 249,
+        "rul": 12.0,
+        "y_fail_within_horizon": 1,
+        "prob": 0.9566447951498653,
+        "alarm": 1
+      },
+      {
+        "unit": 253,
+        "cycle": 139,
+        "rul": 43.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.010530078009947316,
+        "alarm": 0
+      },
+      {
+        "unit": 254,
+        "cycle": 131,
+        "rul": 48.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.02587739577501933,
+        "alarm": 0
+      },
+      {
+        "unit": 255,
+        "cycle": 150,
+        "rul": 122.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0002419864886441191,
+        "alarm": 0
+      },
+      {
+        "unit": 256,
+        "cycle": 59,
+        "rul": 191.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.02071947589867936,
+        "alarm": 0
+      },
+      {
+        "unit": 257,
+        "cycle": 199,
+        "rul": 56.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.011840421961495366,
+        "alarm": 0
+      },
+      {
+        "unit": 258,
+        "cycle": 98,
+        "rul": 131.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.00045007007218499936,
+        "alarm": 0
+      },
+      {
+        "unit": 259,
+        "cycle": 123,
+        "rul": 51.0,
+        "y_fail_within_horizon": 0,
+        "prob": 0.0030484317079276647,
+        "alarm": 0
+      }
+    ],
+    "rebuild_note": "Rebuilt predictions; not teacher prototype files."
+  },
+  "rebuild_note": "按老师方案 Markdown 与公开 NASA C-MAPSS 重建；不是老师原型 aviation-evaluator 的原文件。"
+}

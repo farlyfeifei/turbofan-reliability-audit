@@ -1,0 +1,548 @@
+{
+  "note": "公开信息 only；不读 labels。核心结论：对任意无放回 n-子集设计，max_{|A|<=cap} P(|S∩A|>=f*) >= Hypergeometric_tail(M,K=cap,n,f*)（对 A 均匀平均）。因此若该下界 > alpha，则不存在任何设计能在临界值 f* 上把第一类错误率压到 <= alpha。",
+  "alpha": 0.05,
+  "anchors_public": {
+    "FD002": 62,
+    "FD004": 67
+  },
+  "frames": {
+    "FD002": {
+      "M": 20,
+      "cap": 5,
+      "anchor": 62
+    },
+    "FD004": {
+      "M": 19,
+      "cap": 4,
+      "anchor": 67
+    }
+  },
+  "caps": {
+    "FD002": 5,
+    "FD004": 4
+  },
+  "B_rem": 8,
+  "feasibility_table": {
+    "FD002": {
+      "1": {
+        "srs_rej_region": [],
+        "fstar_feasible": {
+          "1": {
+            "avg_over_A_equals_hyper_tail": 0.25,
+            "impossible_for_all_designs": true
+          }
+        },
+        "min_feasible_fstar_any_design": null
+      },
+      "2": {
+        "srs_rej_region": [],
+        "fstar_feasible": {
+          "1": {
+            "avg_over_A_equals_hyper_tail": 0.4473684210526316,
+            "impossible_for_all_designs": true
+          },
+          "2": {
+            "avg_over_A_equals_hyper_tail": 0.05263157894736842,
+            "impossible_for_all_designs": true
+          }
+        },
+        "min_feasible_fstar_any_design": null
+      },
+      "3": {
+        "srs_rej_region": [
+          3
+        ],
+        "fstar_feasible": {
+          "1": {
+            "avg_over_A_equals_hyper_tail": 0.6008771929824561,
+            "impossible_for_all_designs": true
+          },
+          "2": {
+            "avg_over_A_equals_hyper_tail": 0.14035087719298245,
+            "impossible_for_all_designs": true
+          },
+          "3": {
+            "avg_over_A_equals_hyper_tail": 0.008771929824561403,
+            "impossible_for_all_designs": false
+          }
+        },
+        "min_feasible_fstar_any_design": 3
+      },
+      "4": {
+        "srs_rej_region": [
+          3,
+          4
+        ],
+        "fstar_feasible": {
+          "1": {
+            "avg_over_A_equals_hyper_tail": 0.718266253869969,
+            "impossible_for_all_designs": true
+          },
+          "2": {
+            "avg_over_A_equals_hyper_tail": 0.24871001031991744,
+            "impossible_for_all_designs": true
+          },
+          "3": {
+            "avg_over_A_equals_hyper_tail": 0.03199174406604747,
+            "impossible_for_all_designs": false
+          },
+          "4": {
+            "avg_over_A_equals_hyper_tail": 0.0010319917440660474,
+            "impossible_for_all_designs": false
+          }
+        },
+        "min_feasible_fstar_any_design": 3
+      },
+      "5": {
+        "srs_rej_region": [
+          4,
+          5
+        ],
+        "fstar_feasible": {
+          "1": {
+            "avg_over_A_equals_hyper_tail": 0.8063080495356038,
+            "impossible_for_all_designs": true
+          },
+          "2": {
+            "avg_over_A_equals_hyper_tail": 0.36609907120743035,
+            "impossible_for_all_designs": true
+          },
+          "3": {
+            "avg_over_A_equals_hyper_tail": 0.07262641898864809,
+            "impossible_for_all_designs": true
+          },
+          "4": {
+            "avg_over_A_equals_hyper_tail": 0.004901960784313725,
+            "impossible_for_all_designs": false
+          },
+          "5": {
+            "avg_over_A_equals_hyper_tail": 6.449948400412796e-05,
+            "impossible_for_all_designs": false
+          }
+        },
+        "min_feasible_fstar_any_design": 4
+      },
+      "6": {
+        "srs_rej_region": [
+          4,
+          5,
+          6
+        ],
+        "fstar_feasible": {
+          "1": {
+            "avg_over_A_equals_hyper_tail": 0.8708720330237358,
+            "impossible_for_all_designs": true
+          },
+          "2": {
+            "avg_over_A_equals_hyper_tail": 0.48348813209494323,
+            "impossible_for_all_designs": true
+          },
+          "3": {
+            "avg_over_A_equals_hyper_tail": 0.13132094943240455,
+            "impossible_for_all_designs": true
+          },
+          "4": {
+            "avg_over_A_equals_hyper_tail": 0.01393188854489164,
+            "impossible_for_all_designs": false
+          },
+          "5": {
+            "avg_over_A_equals_hyper_tail": 0.0003869969040247678,
+            "impossible_for_all_designs": false
+          },
+          "6": {
+            "avg_over_A_equals_hyper_tail": 0.0,
+            "impossible_for_all_designs": false
+          }
+        },
+        "min_feasible_fstar_any_design": 4
+      },
+      "7": {
+        "srs_rej_region": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fstar_feasible": {
+          "1": {
+            "avg_over_A_equals_hyper_tail": 0.9169891640866873,
+            "impossible_for_all_designs": true
+          },
+          "2": {
+            "avg_over_A_equals_hyper_tail": 0.5941692466460269,
+            "impossible_for_all_designs": true
+          },
+          "3": {
+            "avg_over_A_equals_hyper_tail": 0.20678534571723425,
+            "impossible_for_all_designs": true
+          },
+          "4": {
+            "avg_over_A_equals_hyper_tail": 0.03070175438596491,
+            "impossible_for_all_designs": false
+          },
+          "5": {
+            "avg_over_A_equals_hyper_tail": 0.0013544891640866873,
+            "impossible_for_all_designs": false
+          },
+          "6": {
+            "avg_over_A_equals_hyper_tail": 0.0,
+            "impossible_for_all_designs": false
+          },
+          "7": {
+            "avg_over_A_equals_hyper_tail": 0.0,
+            "impossible_for_all_designs": false
+          }
+        },
+        "min_feasible_fstar_any_design": 4
+      },
+      "8": {
+        "srs_rej_region": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "fstar_feasible": {
+          "1": {
+            "avg_over_A_equals_hyper_tail": 0.9489164086687306,
+            "impossible_for_all_designs": true
+          },
+          "2": {
+            "avg_over_A_equals_hyper_tail": 0.6934984520123839,
+            "impossible_for_all_designs": true
+          },
+          "3": {
+            "avg_over_A_equals_hyper_tail": 0.2961816305469556,
+            "impossible_for_all_designs": true
+          },
+          "4": {
+            "avg_over_A_equals_hyper_tail": 0.05779153766769866,
+            "impossible_for_all_designs": true
+          },
+          "5": {
+            "avg_over_A_equals_hyper_tail": 0.003611971104231166,
+            "impossible_for_all_designs": false
+          },
+          "6": {
+            "avg_over_A_equals_hyper_tail": 0.0,
+            "impossible_for_all_designs": false
+          },
+          "7": {
+            "avg_over_A_equals_hyper_tail": 0.0,
+            "impossible_for_all_designs": false
+          },
+          "8": {
+            "avg_over_A_equals_hyper_tail": 0.0,
+            "impossible_for_all_designs": false
+          }
+        },
+        "min_feasible_fstar_any_design": 5
+      }
+    },
+    "FD004": {
+      "1": {
+        "srs_rej_region": [],
+        "fstar_feasible": {
+          "1": {
+            "avg_over_A_equals_hyper_tail": 0.21052631578947367,
+            "impossible_for_all_designs": true
+          }
+        },
+        "min_feasible_fstar_any_design": null
+      },
+      "2": {
+        "srs_rej_region": [
+          2
+        ],
+        "fstar_feasible": {
+          "1": {
+            "avg_over_A_equals_hyper_tail": 0.38596491228070173,
+            "impossible_for_all_designs": true
+          },
+          "2": {
+            "avg_over_A_equals_hyper_tail": 0.03508771929824561,
+            "impossible_for_all_designs": false
+          }
+        },
+        "min_feasible_fstar_any_design": 2
+      },
+      "3": {
+        "srs_rej_region": [
+          3
+        ],
+        "fstar_feasible": {
+          "1": {
+            "avg_over_A_equals_hyper_tail": 0.5304437564499485,
+            "impossible_for_all_designs": true
+          },
+          "2": {
+            "avg_over_A_equals_hyper_tail": 0.09700722394220847,
+            "impossible_for_all_designs": true
+          },
+          "3": {
+            "avg_over_A_equals_hyper_tail": 0.0041279669762641896,
+            "impossible_for_all_designs": false
+          }
+        },
+        "min_feasible_fstar_any_design": 3
+      },
+      "4": {
+        "srs_rej_region": [
+          3,
+          4
+        ],
+        "fstar_feasible": {
+          "1": {
+            "avg_over_A_equals_hyper_tail": 0.6478328173374613,
+            "impossible_for_all_designs": true
+          },
+          "2": {
+            "avg_over_A_equals_hyper_tail": 0.17827657378740971,
+            "impossible_for_all_designs": true
+          },
+          "3": {
+            "avg_over_A_equals_hyper_tail": 0.015737874097007224,
+            "impossible_for_all_designs": false
+          },
+          "4": {
+            "avg_over_A_equals_hyper_tail": 0.00025799793601651185,
+            "impossible_for_all_designs": false
+          }
+        },
+        "min_feasible_fstar_any_design": 3
+      },
+      "5": {
+        "srs_rej_region": [
+          3,
+          4,
+          5
+        ],
+        "fstar_feasible": {
+          "1": {
+            "avg_over_A_equals_hyper_tail": 0.7417440660474717,
+            "impossible_for_all_designs": true
+          },
+          "2": {
+            "avg_over_A_equals_hyper_tail": 0.27218782249742,
+            "impossible_for_all_designs": true
+          },
+          "3": {
+            "avg_over_A_equals_hyper_tail": 0.03740970072239422,
+            "impossible_for_all_designs": false
+          },
+          "4": {
+            "avg_over_A_equals_hyper_tail": 0.0012899896800825593,
+            "impossible_for_all_designs": false
+          },
+          "5": {
+            "avg_over_A_equals_hyper_tail": 0.0,
+            "impossible_for_all_designs": false
+          }
+        },
+        "min_feasible_fstar_any_design": 3
+      },
+      "6": {
+        "srs_rej_region": [
+          4,
+          5,
+          6
+        ],
+        "fstar_feasible": {
+          "1": {
+            "avg_over_A_equals_hyper_tail": 0.8155314757481941,
+            "impossible_for_all_designs": true
+          },
+          "2": {
+            "avg_over_A_equals_hyper_tail": 0.37280701754385964,
+            "impossible_for_all_designs": true
+          },
+          "3": {
+            "avg_over_A_equals_hyper_tail": 0.07094943240454077,
+            "impossible_for_all_designs": true
+          },
+          "4": {
+            "avg_over_A_equals_hyper_tail": 0.003869969040247678,
+            "impossible_for_all_designs": false
+          },
+          "5": {
+            "avg_over_A_equals_hyper_tail": 0.0,
+            "impossible_for_all_designs": false
+          },
+          "6": {
+            "avg_over_A_equals_hyper_tail": 0.0,
+            "impossible_for_all_designs": false
+          }
+        },
+        "min_feasible_fstar_any_design": 4
+      },
+      "7": {
+        "srs_rej_region": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fstar_feasible": {
+          "1": {
+            "avg_over_A_equals_hyper_tail": 0.8722910216718266,
+            "impossible_for_all_designs": true
+          },
+          "2": {
+            "avg_over_A_equals_hyper_tail": 0.47497420020639836,
+            "impossible_for_all_designs": true
+          },
+          "3": {
+            "avg_over_A_equals_hyper_tail": 0.1173890608875129,
+            "impossible_for_all_designs": true
+          },
+          "4": {
+            "avg_over_A_equals_hyper_tail": 0.009029927760577915,
+            "impossible_for_all_designs": false
+          },
+          "5": {
+            "avg_over_A_equals_hyper_tail": 0.0,
+            "impossible_for_all_designs": false
+          },
+          "6": {
+            "avg_over_A_equals_hyper_tail": 0.0,
+            "impossible_for_all_designs": false
+          },
+          "7": {
+            "avg_over_A_equals_hyper_tail": 0.0,
+            "impossible_for_all_designs": false
+          }
+        },
+        "min_feasible_fstar_any_design": 4
+      },
+      "8": {
+        "srs_rej_region": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "fstar_feasible": {
+          "1": {
+            "avg_over_A_equals_hyper_tail": 0.9148606811145511,
+            "impossible_for_all_designs": true
+          },
+          "2": {
+            "avg_over_A_equals_hyper_tail": 0.5743034055727554,
+            "impossible_for_all_designs": true
+          },
+          "3": {
+            "avg_over_A_equals_hyper_tail": 0.17698658410732715,
+            "impossible_for_all_designs": true
+          },
+          "4": {
+            "avg_over_A_equals_hyper_tail": 0.01805985552115583,
+            "impossible_for_all_designs": false
+          },
+          "5": {
+            "avg_over_A_equals_hyper_tail": 0.0,
+            "impossible_for_all_designs": false
+          },
+          "6": {
+            "avg_over_A_equals_hyper_tail": 0.0,
+            "impossible_for_all_designs": false
+          },
+          "7": {
+            "avg_over_A_equals_hyper_tail": 0.0,
+            "impossible_for_all_designs": false
+          },
+          "8": {
+            "avg_over_A_equals_hyper_tail": 0.0,
+            "impossible_for_all_designs": false
+          }
+        },
+        "min_feasible_fstar_any_design": 4
+      }
+    }
+  },
+  "fstar2_possibility": {
+    "FD002": {
+      "2": {
+        "avg_over_A_equals_hyper_tail": 0.05263157894736842,
+        "impossible_for_all_designs": true
+      },
+      "3": {
+        "avg_over_A_equals_hyper_tail": 0.14035087719298245,
+        "impossible_for_all_designs": true
+      },
+      "4": {
+        "avg_over_A_equals_hyper_tail": 0.24871001031991744,
+        "impossible_for_all_designs": true
+      },
+      "5": {
+        "avg_over_A_equals_hyper_tail": 0.36609907120743035,
+        "impossible_for_all_designs": true
+      },
+      "6": {
+        "avg_over_A_equals_hyper_tail": 0.48348813209494323,
+        "impossible_for_all_designs": true
+      },
+      "7": {
+        "avg_over_A_equals_hyper_tail": 0.5941692466460269,
+        "impossible_for_all_designs": true
+      },
+      "8": {
+        "avg_over_A_equals_hyper_tail": 0.6934984520123839,
+        "impossible_for_all_designs": true
+      }
+    },
+    "FD004": {
+      "2": {
+        "avg_over_A_equals_hyper_tail": 0.03508771929824561,
+        "impossible_for_all_designs": false
+      },
+      "3": {
+        "avg_over_A_equals_hyper_tail": 0.09700722394220847,
+        "impossible_for_all_designs": true
+      },
+      "4": {
+        "avg_over_A_equals_hyper_tail": 0.17827657378740971,
+        "impossible_for_all_designs": true
+      },
+      "5": {
+        "avg_over_A_equals_hyper_tail": 0.27218782249742,
+        "impossible_for_all_designs": true
+      },
+      "6": {
+        "avg_over_A_equals_hyper_tail": 0.37280701754385964,
+        "impossible_for_all_designs": true
+      },
+      "7": {
+        "avg_over_A_equals_hyper_tail": 0.47497420020639836,
+        "impossible_for_all_designs": true
+      },
+      "8": {
+        "avg_over_A_equals_hyper_tail": 0.5743034055727554,
+        "impossible_for_all_designs": true
+      }
+    }
+  },
+  "implications": {
+    "FD002_n4": {
+      "min_feasible_fstar": 3,
+      "srs_region": [
+        3,
+        4
+      ],
+      "meaning": "n=4,cap=5,M=20 时任意设计都不可能在 f*=2 上控型 I；至少需要 f>=3 才能有可能。"
+    },
+    "FD004_n4": {
+      "min_feasible_fstar": 3,
+      "srs_region": [
+        3,
+        4
+      ],
+      "meaning": "n=4,cap=4,M=19 时同样 f*=2 对所有设计不可行；临界至少 f>=3。"
+    },
+    "joint_90_percent_fixed_split_n4_4": {
+      "requirement": "若两边独立且均需 f>=3 才拒绝，则 P18 = P2(F>=3)*P4(F>=3)。要 >=0.90，需要每边约 >=0.949（对称时）。",
+      "srs_upper_if_K_known_formula": "P(F>=3) = Hypergeom_tail(M,K,n=4,f=3)；K 越大越高，但 K 受真实结局约束。"
+    }
+  },
+  "seconds": 0.023573637008666992
+}

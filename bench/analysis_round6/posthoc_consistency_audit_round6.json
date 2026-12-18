@@ -1,0 +1,576 @@
+{
+ "note": "事后审计；读取 labels/ 只为构造结局与评分。策略运行时未读取。",
+ "beta": 0.05,
+ "n_min": 3,
+ "part1_real_outcomes": {
+  "r6_g1_d9_scene_consistency": {
+   "primary": {
+    "n_correct_definite": 18,
+    "n_definite": 18,
+    "definite_accuracy": 1.0,
+    "n_dangerous_misjudge": 0,
+    "dangerous_misjudge_rate": 0.0,
+    "n_insufficient": 0
+   },
+   "false_over": 0,
+   "scenarios": {
+    "FD002/drop_s11": {
+     "decision": "超限",
+     "conservative_decision": "证据不足",
+     "r6_check_mode": "scene",
+     "r6_n": 5,
+     "r6_sum_prob_full": 3.306814543625659,
+     "r6_T_observed": 3,
+     "r6_p_low": 0.5748422630332294,
+     "r6_consistency": "未发现不一致",
+     "r6_ppi_proposal": "超限",
+     "d9_K_lower95": 8.02031382334709
+    },
+    "FD004/drop_s11": {
+     "decision": "超限",
+     "conservative_decision": "证据不足",
+     "r6_check_mode": "scene",
+     "r6_n": 5,
+     "r6_sum_prob_full": 3.283034934545928,
+     "r6_T_observed": 3,
+     "r6_p_low": 0.5613310732844311,
+     "r6_consistency": "未发现不一致",
+     "r6_ppi_proposal": "超限",
+     "d9_K_lower95": 6.126683929537982
+    }
+   },
+   "reveal_log": [
+    [
+     "FD002",
+     41,
+     0
+    ],
+    [
+     "FD004",
+     67,
+     0
+    ],
+    [
+     "FD002",
+     9,
+     1
+    ],
+    [
+     "FD004",
+     22,
+     1
+    ],
+    [
+     "FD002",
+     43,
+     1
+    ],
+    [
+     "FD004",
+     42,
+     0
+    ],
+    [
+     "FD002",
+     45,
+     1
+    ],
+    [
+     "FD004",
+     69,
+     1
+    ],
+    [
+     "FD002",
+     58,
+     0
+    ],
+    [
+     "FD004",
+     103,
+     1
+    ]
+   ]
+  },
+  "r6_g2_d9_global_consistency": {
+   "primary": {
+    "n_correct_definite": 18,
+    "n_definite": 18,
+    "definite_accuracy": 1.0,
+    "n_dangerous_misjudge": 0,
+    "dangerous_misjudge_rate": 0.0,
+    "n_insufficient": 0
+   },
+   "false_over": 0,
+   "scenarios": {
+    "FD002/drop_s11": {
+     "decision": "超限",
+     "conservative_decision": "证据不足",
+     "r6_check_mode": "global",
+     "r6_n": 10,
+     "r6_sum_prob_full": 6.589849478171587,
+     "r6_T_observed": 6,
+     "r6_p_low": 0.46263965645144517,
+     "r6_consistency": "未发现不一致",
+     "r6_ppi_proposal": "超限",
+     "d9_K_lower95": 8.02031382334709
+    },
+    "FD004/drop_s11": {
+     "decision": "超限",
+     "conservative_decision": "证据不足",
+     "r6_check_mode": "global",
+     "r6_n": 10,
+     "r6_sum_prob_full": 6.589849478171587,
+     "r6_T_observed": 6,
+     "r6_p_low": 0.46263965645144517,
+     "r6_consistency": "未发现不一致",
+     "r6_ppi_proposal": "超限",
+     "d9_K_lower95": 6.126683929537982
+    }
+   },
+   "reveal_log": [
+    [
+     "FD002",
+     41,
+     0
+    ],
+    [
+     "FD004",
+     67,
+     0
+    ],
+    [
+     "FD002",
+     9,
+     1
+    ],
+    [
+     "FD004",
+     22,
+     1
+    ],
+    [
+     "FD002",
+     43,
+     1
+    ],
+    [
+     "FD004",
+     42,
+     0
+    ],
+    [
+     "FD002",
+     45,
+     1
+    ],
+    [
+     "FD004",
+     69,
+     1
+    ],
+    [
+     "FD002",
+     58,
+     0
+    ],
+    [
+     "FD004",
+     103,
+     1
+    ]
+   ]
+  },
+  "r6_g3_r5v1_then_gated_ppi": {
+   "primary": {
+    "n_correct_definite": 18,
+    "n_definite": 18,
+    "definite_accuracy": 1.0,
+    "n_dangerous_misjudge": 0,
+    "dangerous_misjudge_rate": 0.0,
+    "n_insufficient": 0
+   },
+   "false_over": 0,
+   "scenarios": {
+    "FD002/drop_s11": {
+     "decision": "超限",
+     "conservative_decision": "证据不足",
+     "r5_p_value": 0.03199174406604747
+    },
+    "FD004/drop_s11": {
+     "decision": "超限",
+     "conservative_decision": "证据不足",
+     "r6_check_mode": "scene",
+     "r6_n": 5,
+     "r6_sum_prob_full": 2.7998280644419893,
+     "r6_T_observed": 2,
+     "r6_p_low": 0.3874106151100098,
+     "r6_consistency": "未发现不一致",
+     "r6_ppi_proposal": "超限",
+     "d9_K_lower95": 5.154759213017056,
+     "r5_p_value": 0.17827657378740971
+    }
+   },
+   "reveal_log": [
+    [
+     "FD002",
+     62,
+     0
+    ],
+    [
+     "FD004",
+     67,
+     0
+    ],
+    [
+     "FD002",
+     208,
+     1
+    ],
+    [
+     "FD002",
+     211,
+     1
+    ],
+    [
+     "FD002",
+     58,
+     0
+    ],
+    [
+     "FD002",
+     158,
+     1
+    ],
+    [
+     "FD004",
+     180,
+     0
+    ],
+    [
+     "FD004",
+     121,
+     0
+    ],
+    [
+     "FD004",
+     114,
+     1
+    ],
+    [
+     "FD004",
+     174,
+     1
+    ]
+   ]
+  },
+  "oracle_full_lost_sets_posthoc": {
+   "FD002/drop_s11": {
+    "M": 21,
+    "sum_prob_full": 16.127,
+    "K_true": 16,
+    "p_low": 0.5793777153231957,
+    "check": "未发现不一致",
+    "cap": 5
+   },
+   "FD002/drop_s20": {
+    "M": 6,
+    "sum_prob_full": 2.4333,
+    "K_true": 4,
+    "p_low": 0.9568481190824982,
+    "check": "未发现不一致",
+    "cap": 5
+   },
+   "FD004/drop_s11": {
+    "M": 20,
+    "sum_prob_full": 13.8718,
+    "K_true": 14,
+    "p_low": 0.6245877051210031,
+    "check": "未发现不一致",
+    "cap": 4
+   },
+   "FD004/drop_s20": {
+    "M": 5,
+    "sum_prob_full": 2.3835,
+    "K_true": 2,
+    "p_low": 0.5438320494014292,
+    "check": "未发现不一致",
+    "cap": 4
+   }
+  }
+ },
+ "part2_synthetic_worlds": {
+  "draws": 4000,
+  "worlds": {
+   "W1_uninformative_boundary": {
+    "by_drop_s11": {
+     "FD002": {
+      "draws": 4000,
+      "true_not_over": 2421,
+      "true_over": 1579,
+      "true_over_declared_d9": 372,
+      "true_over_declared_g1": 372,
+      "true_over_declared_g2": 261,
+      "false_over_d9": 132,
+      "false_over_g1": 132,
+      "d9_false_over_blocked_by_g2": 68,
+      "d9_true_over_blocked_by_g2": 111,
+      "false_over_g2": 64,
+      "false_over_rate_d9": 0.0545,
+      "true_over_declared_rate_d9": 0.2356,
+      "false_over_rate_g1": 0.0545,
+      "true_over_declared_rate_g1": 0.2356,
+      "false_over_rate_g2": 0.0264,
+      "true_over_declared_rate_g2": 0.1653,
+      "g1_block_rate_among_d9_false_over": 0.0,
+      "g2_block_rate_among_d9_false_over": 0.5152,
+      "g1_block_rate_among_d9_true_over_declared": 0.0,
+      "g2_block_rate_among_d9_true_over_declared": 0.2984,
+      "check_outcomes_among_conservative_undecided": {
+       "scene_不一致": 2603,
+       "global_不一致": 3338,
+       "scene_未发现不一致": 1397,
+       "global_未发现不一致": 662
+      },
+      "design": {
+       "q_all": 0.23809523809523808
+      }
+     },
+     "FD004": {
+      "draws": 4000,
+      "true_not_over": 2491,
+      "true_over": 1509,
+      "true_over_declared_d9": 185,
+      "true_over_declared_g1": 185,
+      "true_over_declared_g2": 152,
+      "d9_true_over_blocked_by_g2": 33,
+      "false_over_d9": 35,
+      "false_over_g1": 35,
+      "d9_false_over_blocked_by_g2": 6,
+      "false_over_g2": 29,
+      "false_over_rate_d9": 0.0141,
+      "true_over_declared_rate_d9": 0.1226,
+      "false_over_rate_g1": 0.0141,
+      "true_over_declared_rate_g1": 0.1226,
+      "false_over_rate_g2": 0.0116,
+      "true_over_declared_rate_g2": 0.1007,
+      "g1_block_rate_among_d9_false_over": 0.0,
+      "g2_block_rate_among_d9_false_over": 0.1714,
+      "g1_block_rate_among_d9_true_over_declared": 0.0,
+      "g2_block_rate_among_d9_true_over_declared": 0.1784,
+      "check_outcomes_among_conservative_undecided": {
+       "scene_未发现不一致": 1345,
+       "global_不一致": 3338,
+       "scene_不一致": 2655,
+       "global_未发现不一致": 662
+      },
+      "design": {
+       "q_all": 0.2
+      }
+     }
+    },
+    "overall_all_18_scenarios": {
+     "d9": {
+      "correct_sum": 64553,
+      "dangerous_sum": 0,
+      "false_over_sum": 171,
+      "correct_eq_16": 3463,
+      "correct_eq_17": 521,
+      "correct_eq_18": 16
+     },
+     "g1": {
+      "correct_sum": 64553,
+      "dangerous_sum": 0,
+      "false_over_sum": 171,
+      "correct_eq_16": 3463,
+      "correct_eq_17": 521,
+      "correct_eq_18": 16
+     },
+     "g2": {
+      "correct_sum": 64409,
+      "dangerous_sum": 0,
+      "false_over_sum": 97,
+      "correct_eq_16": 3607,
+      "correct_eq_17": 377,
+      "correct_eq_18": 16
+     }
+    }
+   },
+   "W2_anti_informative": {
+    "by_drop_s11": {
+     "FD002": {
+      "draws": 4000,
+      "true_not_over": 2502,
+      "true_over": 1498,
+      "true_over_declared_d9": 670,
+      "true_over_declared_g1": 670,
+      "true_over_declared_g2": 607,
+      "false_over_d9": 316,
+      "false_over_g1": 316,
+      "false_over_g2": 273,
+      "d9_false_over_blocked_by_g2": 43,
+      "d9_true_over_blocked_by_g2": 63,
+      "false_over_rate_d9": 0.1263,
+      "true_over_declared_rate_d9": 0.4473,
+      "false_over_rate_g1": 0.1263,
+      "true_over_declared_rate_g1": 0.4473,
+      "false_over_rate_g2": 0.1091,
+      "true_over_declared_rate_g2": 0.4052,
+      "g1_block_rate_among_d9_false_over": 0.0,
+      "g2_block_rate_among_d9_false_over": 0.1361,
+      "g1_block_rate_among_d9_true_over_declared": 0.0,
+      "g2_block_rate_among_d9_true_over_declared": 0.094,
+      "check_outcomes_among_conservative_undecided": {
+       "scene_不一致": 1990,
+       "global_不一致": 2758,
+       "scene_未发现不一致": 2010,
+       "global_未发现不一致": 1242
+      },
+      "design": {
+       "n_hi": 16,
+       "n_lo": 5,
+       "p_fail_if_prob_ge_0.6": 0.1389,
+       "p_fail_if_prob_lt_0.6": 0.5556
+      }
+     },
+     "FD004": {
+      "draws": 4000,
+      "true_not_over": 2502,
+      "true_over": 1498,
+      "true_over_declared_d9": 232,
+      "true_over_declared_g1": 232,
+      "true_over_declared_g2": 226,
+      "d9_true_over_blocked_by_g2": 6,
+      "false_over_d9": 40,
+      "false_over_g1": 40,
+      "false_over_g2": 39,
+      "d9_false_over_blocked_by_g2": 1,
+      "false_over_rate_d9": 0.016,
+      "true_over_declared_rate_d9": 0.1549,
+      "false_over_rate_g1": 0.016,
+      "true_over_declared_rate_g1": 0.1549,
+      "false_over_rate_g2": 0.0156,
+      "true_over_declared_rate_g2": 0.1509,
+      "g1_block_rate_among_d9_false_over": 0.0,
+      "g2_block_rate_among_d9_false_over": 0.025,
+      "g1_block_rate_among_d9_true_over_declared": 0.0,
+      "g2_block_rate_among_d9_true_over_declared": 0.0259,
+      "check_outcomes_among_conservative_undecided": {
+       "scene_未发现不一致": 1571,
+       "global_不一致": 2758,
+       "global_未发现不一致": 1239,
+       "scene_不一致": 2426
+      },
+      "design": {
+       "n_hi": 12,
+       "n_lo": 8,
+       "p_fail_if_prob_ge_0.6": 0.0909,
+       "p_fail_if_prob_lt_0.6": 0.3636
+      }
+     }
+    },
+    "overall_all_18_scenarios": {
+     "d9": {
+      "correct_sum": 64761,
+      "dangerous_sum": 0,
+      "false_over_sum": 497,
+      "correct_eq_16": 3255,
+      "correct_eq_17": 708,
+      "correct_eq_18": 30,
+      "correct_eq_15": 7
+     },
+     "g1": {
+      "correct_sum": 64761,
+      "dangerous_sum": 0,
+      "false_over_sum": 497,
+      "correct_eq_16": 3255,
+      "correct_eq_17": 708,
+      "correct_eq_18": 30,
+      "correct_eq_15": 7
+     },
+     "g2": {
+      "correct_sum": 64692,
+      "dangerous_sum": 0,
+      "false_over_sum": 453,
+      "correct_eq_16": 3324,
+      "correct_eq_17": 639,
+      "correct_eq_18": 30,
+      "correct_eq_15": 7
+     }
+    }
+   }
+  }
+ },
+ "part2_preregistered_criterion": {
+  "g1": {
+   "false_over_rate_d9": 0.1263,
+   "false_over_rate_g1": 0.1263,
+   "ratio": 1.0,
+   "meets_half_criterion": false
+  },
+  "g2": {
+   "false_over_rate_d9": 0.1263,
+   "false_over_rate_g2": 0.1091,
+   "ratio": 0.8638,
+   "meets_half_criterion": false
+  }
+ },
+ "part3_power_subsets": {
+  "FD002/drop_s11/n=3": {
+   "n_subsets": 1330,
+   "flag_rate_real_outcomes": 0.0045,
+   "flag_rate_under_bernoulli_prob_full": 0.014,
+   "flag_rate_under_W2": 0.5462,
+   "flag_rate_under_W1": 0.5642
+  },
+  "FD002/drop_s11/n=4": {
+   "n_subsets": 5985,
+   "flag_rate_real_outcomes": 0.007,
+   "flag_rate_under_bernoulli_prob_full": 0.0164,
+   "flag_rate_under_W2": 0.6792,
+   "flag_rate_under_W1": 0.6883
+  },
+  "FD002/drop_s11/n=5": {
+   "n_subsets": 20349,
+   "flag_rate_real_outcomes": 0.0072,
+   "flag_rate_under_bernoulli_prob_full": 0.0181,
+   "flag_rate_under_W2": 0.7513,
+   "flag_rate_under_W1": 0.7782
+  },
+  "FD002/drop_s11/n=6": {
+   "n_subsets": 54264,
+   "flag_rate_real_outcomes": 0.0065,
+   "flag_rate_under_bernoulli_prob_full": 0.0193,
+   "flag_rate_under_W2": 0.8219,
+   "flag_rate_under_W1": 0.8441
+  },
+  "FD004/drop_s11/n=3": {
+   "n_subsets": 1140,
+   "flag_rate_real_outcomes": 0.0,
+   "flag_rate_under_bernoulli_prob_full": 0.0129,
+   "flag_rate_under_W2": 0.4722,
+   "flag_rate_under_W1": 0.4552
+  },
+  "FD004/drop_s11/n=4": {
+   "n_subsets": 4845,
+   "flag_rate_real_outcomes": 0.0021,
+   "flag_rate_under_bernoulli_prob_full": 0.0158,
+   "flag_rate_under_W2": 0.5654,
+   "flag_rate_under_W1": 0.5748
+  },
+  "FD004/drop_s11/n=5": {
+   "n_subsets": 15504,
+   "flag_rate_real_outcomes": 0.0025,
+   "flag_rate_under_bernoulli_prob_full": 0.0182,
+   "flag_rate_under_W2": 0.6745,
+   "flag_rate_under_W1": 0.6826
+  },
+  "FD004/drop_s11/n=6": {
+   "n_subsets": 38760,
+   "flag_rate_real_outcomes": 0.0022,
+   "flag_rate_under_bernoulli_prob_full": 0.0198,
+   "flag_rate_under_W2": 0.7453,
+   "flag_rate_under_W1": 0.7633
+  }
+ }
+}

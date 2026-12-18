@@ -1,0 +1,233 @@
+{
+  "note": "事后审计；读取 labels/ 只为枚举设计下的结果与评分。策略运行时没有读取。设计下成功率与锁定种子分数分开报告。",
+  "locked_seed_metrics": {
+    "agents.r8_p1_planned_repair_confirm_excl": [
+      17,
+      0,
+      1,
+      0,
+      10
+    ],
+    "agents.r8_c2_pooled_split_check_ppi": [
+      16,
+      0,
+      2,
+      0,
+      10
+    ],
+    "agents.r5_v1_anchor_srs_split": [
+      17,
+      0,
+      1,
+      0,
+      10
+    ],
+    "agents.r7_s1_anchor_stratified": [
+      18,
+      0,
+      0,
+      0,
+      10
+    ],
+    "agents.shared_hard_priority": [
+      17,
+      0,
+      1,
+      0,
+      10
+    ]
+  },
+  "P1_deterministic_reveals": [
+    {
+      "dataset": "FD002",
+      "unit": 62,
+      "y_posthoc": 0
+    },
+    {
+      "dataset": "FD004",
+      "unit": 67,
+      "y_posthoc": 0
+    },
+    {
+      "dataset": "FD004",
+      "unit": 173,
+      "y_posthoc": 1
+    },
+    {
+      "dataset": "FD004",
+      "unit": 198,
+      "y_posthoc": 1
+    },
+    {
+      "dataset": "FD004",
+      "unit": 209,
+      "y_posthoc": 1
+    },
+    {
+      "dataset": "FD004",
+      "unit": 184,
+      "y_posthoc": 1
+    },
+    {
+      "dataset": "FD004",
+      "unit": 174,
+      "y_posthoc": 1
+    }
+  ],
+  "P1_sampling": {
+    "FD002/drop_s11": {
+      "n": 3,
+      "k_known": 0,
+      "M_exclusive_unrevealed": 16,
+      "exclusive_candidates": [
+        9,
+        45,
+        58,
+        70,
+        84,
+        97,
+        102,
+        111,
+        124,
+        148,
+        182,
+        193,
+        208,
+        211,
+        242,
+        252
+      ]
+    }
+  },
+  "P1_exact": {
+    "total_design_outcomes": 560,
+    "distribution_correct": {
+      "17": 0.48928571428571427,
+      "18": 0.5107142857142857
+    },
+    "counts": {
+      "17": 274,
+      "18": 286
+    },
+    "P_dangerous_gt0": 0.0,
+    "P_false_over_gt0": 0.0,
+    "P_drop_s11_decided_over": {
+      "FD002/drop_s11": 0.5107142857142857
+    }
+  },
+  "seed_sensitivity": {
+    "n_seeds": 2000,
+    "versions": {
+      "agents.r8_p1_planned_repair_confirm_excl": {
+        "distribution_over_seeds": {
+          "correct=17,dangerous=0,insufficient=1,false_over=0": 974,
+          "correct=18,dangerous=0,insufficient=0,false_over=0": 1026
+        },
+        "share_correct_18": 0.513,
+        "share_dangerous_gt0": 0.0,
+        "share_false_over_gt0": 0.0,
+        "mean_correct": 17.513,
+        "locked_seed_metrics": [
+          17,
+          0,
+          1,
+          0,
+          10
+        ]
+      },
+      "agents.r8_c2_pooled_split_check_ppi": {
+        "distribution_over_seeds": {
+          "correct=14,dangerous=0,insufficient=4,false_over=0": 35,
+          "correct=15,dangerous=0,insufficient=3,false_over=0": 321,
+          "correct=16,dangerous=0,insufficient=2,false_over=0": 715,
+          "correct=17,dangerous=0,insufficient=1,false_over=0": 703,
+          "correct=18,dangerous=0,insufficient=0,false_over=0": 226
+        },
+        "share_correct_18": 0.113,
+        "share_dangerous_gt0": 0.0,
+        "share_false_over_gt0": 0.0,
+        "mean_correct": 16.382,
+        "locked_seed_metrics": [
+          16,
+          0,
+          2,
+          0,
+          10
+        ],
+        "ppi_set_sizes": {
+          "('FD002', 3)": 2000,
+          "('FD004', 3)": 2000
+        },
+        "ppi_proposal_and_check": {
+          "('FD002', '证据不足', '不一致')": 4,
+          "('FD002', '证据不足', '未发现不一致')": 707,
+          "('FD002', '超限', '不一致')": 16,
+          "('FD002', '超限', '未发现不一致')": 1273,
+          "('FD004', '证据不足', '不一致')": 1,
+          "('FD004', '证据不足', '未发现不一致')": 565,
+          "('FD004', '超限', '不一致')": 19,
+          "('FD004', '超限', '未发现不一致')": 1415
+        }
+      },
+      "agents.r5_v1_anchor_srs_split": {
+        "distribution_over_seeds": {
+          "correct=16,dangerous=0,insufficient=2,false_over=0": 105,
+          "correct=17,dangerous=0,insufficient=1,false_over=0": 662,
+          "correct=18,dangerous=0,insufficient=0,false_over=0": 1233
+        },
+        "share_correct_18": 0.6165,
+        "share_dangerous_gt0": 0.0,
+        "share_false_over_gt0": 0.0,
+        "mean_correct": 17.564,
+        "locked_seed_metrics": [
+          17,
+          0,
+          1,
+          0,
+          10
+        ]
+      },
+      "agents.r7_s1_anchor_stratified": {
+        "distribution_over_seeds": {
+          "correct=16,dangerous=0,insufficient=2,false_over=0": 113,
+          "correct=17,dangerous=0,insufficient=1,false_over=0": 744,
+          "correct=18,dangerous=0,insufficient=0,false_over=0": 1143
+        },
+        "share_correct_18": 0.5715,
+        "share_dangerous_gt0": 0.0,
+        "share_false_over_gt0": 0.0,
+        "mean_correct": 17.515,
+        "locked_seed_metrics": [
+          18,
+          0,
+          0,
+          0,
+          10
+        ]
+      },
+      "agents.r7_c1_split_check_ppi": {
+        "distribution_over_seeds": {
+          "correct=14,dangerous=0,insufficient=4,false_over=0": 291,
+          "correct=15,dangerous=0,insufficient=3,false_over=0": 1113,
+          "correct=16,dangerous=0,insufficient=2,false_over=0": 596
+        },
+        "share_correct_18": 0.0,
+        "share_dangerous_gt0": 0.0,
+        "share_false_over_gt0": 0.0,
+        "mean_correct": 15.1525,
+        "locked_seed_metrics": null
+      }
+    }
+  },
+  "size_check_exclusive_test": {
+    "FD002/drop_s11": {
+      "M_E": 16,
+      "n": 3,
+      "k_known": 0,
+      "rejection_region_f": [
+        3
+      ],
+      "max_type1_over_H0prime": 0.017857142857142856
+    }
+  }
+}

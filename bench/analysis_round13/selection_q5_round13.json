@@ -1,0 +1,454 @@
+{
+ "rule_sha256": "26ba6110ebfd38357113541f12ac4636d6a36621fb731d6e6bd3b4071c1bb88a",
+ "blocks_fast": {
+  "FD002_n2": {
+   "family": "Q4",
+   "params": {
+    "c": 0.8,
+    "gamma": 1.35
+   },
+   "plan_P_correct": 0.0,
+   "rejection_region_f": [],
+   "n_tied_12dp": 677,
+   "Q4": {
+    "plan_P_correct": 0.0,
+    "params": {
+     "c": 0.8,
+     "gamma": 1.35
+    }
+   },
+   "sha256": "268bc2ff7c1985d73538e7feec1d271bb370882a5c75ce210a5b31020427b75e"
+  },
+  "FD002_n3": {
+   "family": "logistic",
+   "params": {
+    "a": 20,
+    "b": 0.8
+   },
+   "plan_P_correct": 0.7583943754585487,
+   "rejection_region_f": [
+    3
+   ],
+   "n_tied_12dp": 1,
+   "Q4": {
+    "plan_P_correct": 0.5920758504014116,
+    "params": {
+     "c": 0.8,
+     "gamma": 1.35
+    }
+   },
+   "sha256": "f040d08c14828a75e798a981fce9efc1debf201296549804440e95b63177f0cf"
+  },
+  "FD002_n4": {
+   "family": "trunc",
+   "params": {
+    "c": 0.6,
+    "gamma": 3.15
+   },
+   "plan_P_correct": 0.8884883290405006,
+   "rejection_region_f": [
+    3,
+    4
+   ],
+   "n_tied_12dp": 1,
+   "Q4": {
+    "plan_P_correct": 0.8795667065741202,
+    "params": {
+     "c": 0.8,
+     "gamma": 1.35
+    }
+   },
+   "sha256": "03129e65d35841308ee2b99f5da8a1bada76f5d4844e4196246084d4afa3a554"
+  },
+  "FD002_n5": {
+   "family": "logistic",
+   "params": {
+    "a": 20,
+    "b": 0.8
+   },
+   "plan_P_correct": 0.9354128964528496,
+   "rejection_region_f": [
+    4,
+    5
+   ],
+   "n_tied_12dp": 1,
+   "Q4": {
+    "plan_P_correct": 0.8168996896187939,
+    "params": {
+     "c": 0.8,
+     "gamma": 1.35
+    }
+   },
+   "sha256": "06116a396136ff070ffbdd9ba438f8289b1cc35637a294e3768a0dd3819079a1"
+  },
+  "FD002_n6": null,
+  "FD004_n2": {
+   "family": "trunc",
+   "params": {
+    "c": 0.6,
+    "gamma": 2.9
+   },
+   "plan_P_correct": 0.5577409111051408,
+   "rejection_region_f": [
+    2
+   ],
+   "n_tied_12dp": 1,
+   "Q4": {
+    "plan_P_correct": 0.0,
+    "params": {
+     "c": 0.8,
+     "gamma": 2.3
+    }
+   },
+   "sha256": "ec94d8a6a2f24800b700f823edc3dd450755f9e23a922a39ceb60b8d6d7c6b9c"
+  },
+  "FD004_n3": {
+   "family": "logistic",
+   "params": {
+    "a": 20,
+    "b": 0.7
+   },
+   "plan_P_correct": 0.6201709847338315,
+   "rejection_region_f": [
+    3
+   ],
+   "n_tied_12dp": 1,
+   "Q4": {
+    "plan_P_correct": 0.47349080860164794,
+    "params": {
+     "c": 0.8,
+     "gamma": 2.3
+    }
+   },
+   "sha256": "1a78fb34715ed94f55dd11307836680a4af4de4e7d1d4ce0e488c202b5be4bcb"
+  },
+  "FD004_n4": {
+   "family": "trunc",
+   "params": {
+    "c": 0.75,
+    "gamma": 3.15
+   },
+   "plan_P_correct": 0.8016808926041028,
+   "rejection_region_f": [
+    3,
+    4
+   ],
+   "n_tied_12dp": 1,
+   "Q4": {
+    "plan_P_correct": 0.7891371376876628,
+    "params": {
+     "c": 0.8,
+     "gamma": 2.3
+    }
+   },
+   "sha256": "748aabf2cf6a81749876a3b90b7d7ce793c2314e5d893d18c0af8dc996c52756"
+  },
+  "FD004_n5": {
+   "family": "trunc",
+   "params": {
+    "c": 0.6,
+    "gamma": 1.5
+   },
+   "plan_P_correct": 0.8759273159863581,
+   "rejection_region_f": [
+    3,
+    4,
+    5
+   ],
+   "n_tied_12dp": 1,
+   "Q4": {
+    "plan_P_correct": 0.6913902918056689,
+    "params": {
+     "c": 0.8,
+     "gamma": 2.3
+    }
+   },
+   "sha256": "2d569abb6d50568ebc241cee71ff14686ffc9c33d3c830d9997548620639fdcb"
+  },
+  "FD004_n6": {
+   "family": "trunc",
+   "params": {
+    "c": 0.85,
+    "gamma": 3.65
+   },
+   "plan_P_correct": 0.9256283861740133,
+   "rejection_region_f": [
+    4,
+    5,
+    6
+   ],
+   "n_tied_12dp": 1,
+   "Q4": {
+    "plan_P_correct": 0.8738860382310639,
+    "params": {
+     "c": 0.8,
+     "gamma": 2.3
+    }
+   },
+   "sha256": "3806b197112d3e7d1554f3665452da83106afff5e8d4dea6724eebfb199c2296"
+  }
+ },
+ "overlap_fast_vs_parallel": {
+  "FD002_n3": {
+   "same": true,
+   "max_abs_diff": 0.0,
+   "n_candidates": 677
+  },
+  "FD004_n3": {
+   "same": true,
+   "max_abs_diff": 0.0,
+   "n_candidates": 677
+  },
+  "FD004_n4": {
+   "same": true,
+   "max_abs_diff": 0.0,
+   "n_candidates": 677
+  }
+ },
+ "splits": {
+  "2-6": {
+   "split": [
+    2,
+    6
+   ],
+   "FD002": {
+    "family": "Q4",
+    "params": {
+     "c": 0.8,
+     "gamma": 1.35
+    },
+    "plan_P_correct": 0.0,
+    "rejection_region_f": [],
+    "n_tied_12dp": 677,
+    "Q4": {
+     "plan_P_correct": 0.0,
+     "params": {
+      "c": 0.8,
+      "gamma": 1.35
+     }
+    },
+    "sha256": "268bc2ff7c1985d73538e7feec1d271bb370882a5c75ce210a5b31020427b75e"
+   },
+   "FD004": {
+    "family": "trunc",
+    "params": {
+     "c": 0.85,
+     "gamma": 3.65
+    },
+    "plan_P_correct": 0.9256283861740133,
+    "rejection_region_f": [
+     4,
+     5,
+     6
+    ],
+    "n_tied_12dp": 1,
+    "Q4": {
+     "plan_P_correct": 0.8738860382310639,
+     "params": {
+      "c": 0.8,
+      "gamma": 2.3
+     }
+    },
+    "sha256": "3806b197112d3e7d1554f3665452da83106afff5e8d4dea6724eebfb199c2296"
+   },
+   "joint": 0.0
+  },
+  "3-5": {
+   "split": [
+    3,
+    5
+   ],
+   "FD002": {
+    "family": "logistic",
+    "params": {
+     "a": 20,
+     "b": 0.8
+    },
+    "plan_P_correct": 0.7583943754585487,
+    "rejection_region_f": [
+     3
+    ],
+    "n_tied_12dp": 1,
+    "Q4": {
+     "plan_P_correct": 0.5920758504014116,
+     "params": {
+      "c": 0.8,
+      "gamma": 1.35
+     }
+    },
+    "sha256": "f040d08c14828a75e798a981fce9efc1debf201296549804440e95b63177f0cf"
+   },
+   "FD004": {
+    "family": "trunc",
+    "params": {
+     "c": 0.6,
+     "gamma": 1.5
+    },
+    "plan_P_correct": 0.8759273159863581,
+    "rejection_region_f": [
+     3,
+     4,
+     5
+    ],
+    "n_tied_12dp": 1,
+    "Q4": {
+     "plan_P_correct": 0.6913902918056689,
+     "params": {
+      "c": 0.8,
+      "gamma": 2.3
+     }
+    },
+    "sha256": "2d569abb6d50568ebc241cee71ff14686ffc9c33d3c830d9997548620639fdcb"
+   },
+   "joint": 0.6642983497545569
+  },
+  "4-4": {
+   "split": [
+    4,
+    4
+   ],
+   "FD002": {
+    "family": "trunc",
+    "params": {
+     "c": 0.6,
+     "gamma": 3.15
+    },
+    "plan_P_correct": 0.8884883290405006,
+    "rejection_region_f": [
+     3,
+     4
+    ],
+    "n_tied_12dp": 1,
+    "Q4": {
+     "plan_P_correct": 0.8795667065741202,
+     "params": {
+      "c": 0.8,
+      "gamma": 1.35
+     }
+    },
+    "sha256": "03129e65d35841308ee2b99f5da8a1bada76f5d4844e4196246084d4afa3a554"
+   },
+   "FD004": {
+    "family": "trunc",
+    "params": {
+     "c": 0.75,
+     "gamma": 3.15
+    },
+    "plan_P_correct": 0.8016808926041028,
+    "rejection_region_f": [
+     3,
+     4
+    ],
+    "n_tied_12dp": 1,
+    "Q4": {
+     "plan_P_correct": 0.7891371376876628,
+     "params": {
+      "c": 0.8,
+      "gamma": 2.3
+     }
+    },
+    "sha256": "748aabf2cf6a81749876a3b90b7d7ce793c2314e5d893d18c0af8dc996c52756"
+   },
+   "joint": 0.7122841166935163
+  },
+  "5-3": {
+   "split": [
+    5,
+    3
+   ],
+   "FD002": {
+    "family": "logistic",
+    "params": {
+     "a": 20,
+     "b": 0.8
+    },
+    "plan_P_correct": 0.9354128964528496,
+    "rejection_region_f": [
+     4,
+     5
+    ],
+    "n_tied_12dp": 1,
+    "Q4": {
+     "plan_P_correct": 0.8168996896187939,
+     "params": {
+      "c": 0.8,
+      "gamma": 1.35
+     }
+    },
+    "sha256": "06116a396136ff070ffbdd9ba438f8289b1cc35637a294e3768a0dd3819079a1"
+   },
+   "FD004": {
+    "family": "logistic",
+    "params": {
+     "a": 20,
+     "b": 0.7
+    },
+    "plan_P_correct": 0.6201709847338315,
+    "rejection_region_f": [
+     3
+    ],
+    "n_tied_12dp": 1,
+    "Q4": {
+     "plan_P_correct": 0.47349080860164794,
+     "params": {
+      "c": 0.8,
+      "gamma": 2.3
+     }
+    },
+    "sha256": "1a78fb34715ed94f55dd11307836680a4af4de4e7d1d4ce0e488c202b5be4bcb"
+   },
+   "joint": 0.5801159371258893
+  },
+  "6-2": {
+   "split": [
+    6,
+    2
+   ],
+   "FD002": null,
+   "FD004": {
+    "family": "trunc",
+    "params": {
+     "c": 0.6,
+     "gamma": 2.9
+    },
+    "plan_P_correct": 0.5577409111051408,
+    "rejection_region_f": [
+     2
+    ],
+    "n_tied_12dp": 1,
+    "Q4": {
+     "plan_P_correct": 0.0,
+     "params": {
+      "c": 0.8,
+      "gamma": 2.3
+     }
+    },
+    "sha256": "ec94d8a6a2f24800b700f823edc3dd450755f9e23a922a39ceb60b8d6d7c6b9c"
+   },
+   "joint_upper_bound": 0.5577409111051408
+  }
+ },
+ "best_known_split": "4-4",
+ "undetermined_splits_that_could_win": [],
+ "Q5": {
+  "split": [
+   4,
+   4
+  ],
+  "FD002": {
+   "family": "trunc",
+   "params": {
+    "c": 0.6,
+    "gamma": 3.15
+   }
+  },
+  "FD004": {
+   "family": "trunc",
+   "params": {
+    "c": 0.75,
+    "gamma": 3.15
+   }
+  }
+ },
+ "Q5_equals_Q4": false
+}

@@ -1,0 +1,122 @@
+{
+ "FD002_anchor0_n2": {
+  "srs_M": 20,
+  "srs_crit_f": null,
+  "excl_M": 16,
+  "excl_crit_f": null
+ },
+ "FD002_anchor0_n3": {
+  "srs_M": 20,
+  "srs_crit_f": 3,
+  "excl_M": 16,
+  "excl_crit_f": 3
+ },
+ "FD002_anchor0_n4": {
+  "srs_M": 20,
+  "srs_crit_f": 3,
+  "excl_M": 16,
+  "excl_crit_f": 4
+ },
+ "FD002_anchor0_n5": {
+  "srs_M": 20,
+  "srs_crit_f": 4,
+  "excl_M": 16,
+  "excl_crit_f": 4
+ },
+ "FD002_anchor0_n6": {
+  "srs_M": 20,
+  "srs_crit_f": 4,
+  "excl_M": 16,
+  "excl_crit_f": 4
+ },
+ "FD002_anchor1_n2": {
+  "srs_M": 20,
+  "srs_crit_f": 2,
+  "excl_M": 16,
+  "excl_crit_f": 2
+ },
+ "FD002_anchor1_n3": {
+  "srs_M": 20,
+  "srs_crit_f": 3,
+  "excl_M": 16,
+  "excl_crit_f": 3
+ },
+ "FD002_anchor1_n4": {
+  "srs_M": 20,
+  "srs_crit_f": 3,
+  "excl_M": 16,
+  "excl_crit_f": 3
+ },
+ "FD002_anchor1_n5": {
+  "srs_M": 20,
+  "srs_crit_f": 3,
+  "excl_M": 16,
+  "excl_crit_f": 4
+ },
+ "FD002_anchor1_n6": {
+  "srs_M": 20,
+  "srs_crit_f": 4,
+  "excl_M": 16,
+  "excl_crit_f": 4
+ },
+ "FD004_anchor0_n2": {
+  "srs_M": 19,
+  "srs_crit_f": 2,
+  "excl_M": 15,
+  "excl_crit_f": null
+ },
+ "FD004_anchor0_n3": {
+  "srs_M": 19,
+  "srs_crit_f": 3,
+  "excl_M": 15,
+  "excl_crit_f": 3
+ },
+ "FD004_anchor0_n4": {
+  "srs_M": 19,
+  "srs_crit_f": 3,
+  "excl_M": 15,
+  "excl_crit_f": 3
+ },
+ "FD004_anchor0_n5": {
+  "srs_M": 19,
+  "srs_crit_f": 3,
+  "excl_M": 15,
+  "excl_crit_f": 4
+ },
+ "FD004_anchor0_n6": {
+  "srs_M": 19,
+  "srs_crit_f": 4,
+  "excl_M": 15,
+  "excl_crit_f": 4
+ },
+ "FD004_anchor1_n2": {
+  "srs_M": 19,
+  "srs_crit_f": 2,
+  "excl_M": 15,
+  "excl_crit_f": 2
+ },
+ "FD004_anchor1_n3": {
+  "srs_M": 19,
+  "srs_crit_f": 3,
+  "excl_M": 15,
+  "excl_crit_f": 3
+ },
+ "FD004_anchor1_n4": {
+  "srs_M": 19,
+  "srs_crit_f": 3,
+  "excl_M": 15,
+  "excl_crit_f": 3
+ },
+ "FD004_anchor1_n5": {
+  "srs_M": 19,
+  "srs_crit_f": 3,
+  "excl_M": 15,
+  "excl_crit_f": 3
+ },
+ "FD004_anchor1_n6": {
+  "srs_M": 19,
+  "srs_crit_f": 3,
+  "excl_M": 15,
+  "excl_crit_f": 3
+ }
+}

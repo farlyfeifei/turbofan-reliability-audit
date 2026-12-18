@@ -1,0 +1,99 @@
+{
+  "note": "POST-HOC audit; reads hidden outcomes through the evaluator session; sampling seed varied, locked config unchanged",
+  "n_seeds": 2000,
+  "versions": {
+    "agents.r5_v1_anchor_srs_split": {
+      "locked_seed": 20261217,
+      "locked_metrics": [
+        17,
+        0,
+        1,
+        0
+      ],
+      "distribution_over_seeds": {
+        "correct=16,dangerous=0,insufficient=2,false_over=0": 105,
+        "correct=17,dangerous=0,insufficient=1,false_over=0": 662,
+        "correct=18,dangerous=0,insufficient=0,false_over=0": 1233
+      },
+      "share_correct_18": 0.6165,
+      "share_dangerous_gt0": 0.0,
+      "share_false_over_gt0": 0.0,
+      "insufficient_scenarios": {
+        "FD004/drop_s11": 439,
+        "(none)": 1233,
+        "FD002/drop_s11;FD004/drop_s11": 105,
+        "FD002/drop_s11": 223
+      }
+    },
+    "agents.r5_v2_conservative_then_srs": {
+      "locked_seed": 20261217,
+      "locked_metrics": [
+        17,
+        0,
+        1,
+        0
+      ],
+      "distribution_over_seeds": {
+        "correct=17,dangerous=0,insufficient=1,false_over=0": 1002,
+        "correct=18,dangerous=0,insufficient=0,false_over=0": 998
+      },
+      "share_correct_18": 0.499,
+      "share_dangerous_gt0": 0.0,
+      "share_false_over_gt0": 0.0,
+      "insufficient_scenarios": {
+        "FD002/drop_s11": 1002,
+        "(none)": 998
+      }
+    },
+    "agents.r5_v3_anytime_srs": {
+      "locked_seed": 20261217,
+      "locked_metrics": [
+        16,
+        0,
+        2,
+        0
+      ],
+      "distribution_over_seeds": {
+        "correct=16,dangerous=0,insufficient=2,false_over=0": 788,
+        "correct=17,dangerous=0,insufficient=1,false_over=0": 922,
+        "correct=18,dangerous=0,insufficient=0,false_over=0": 290
+      },
+      "share_correct_18": 0.145,
+      "share_dangerous_gt0": 0.0,
+      "share_false_over_gt0": 0.0,
+      "insufficient_scenarios": {
+        "FD002/drop_s11;FD004/drop_s11": 788,
+        "FD002/drop_s11": 458,
+        "FD004/drop_s11": 464,
+        "(none)": 290
+      }
+    }
+  },
+  "exact_enumeration": {
+    "V1": {
+      "P_reject_FD002_s11": 0.8379772961816305,
+      "P_reject_FD004_s11": 0.72781217750258,
+      "P_correct_18": 0.6098900806316769,
+      "P_correct_17": 0.3460093124208567,
+      "P_correct_16": 0.044100606947466404,
+      "counts": {
+        "FD002": [
+          4060,
+          4845
+        ],
+        "FD004": [
+          2821,
+          3876
+        ]
+      }
+    },
+    "V2": {
+      "P_reject_FD002_s11": 0.49122807017543857,
+      "counts": [
+        560,
+        1140
+      ],
+      "assumption": "FD004/drop_s11 conservatively proved and all other scenarios settled, as in locked run"
+    }
+  }
+}

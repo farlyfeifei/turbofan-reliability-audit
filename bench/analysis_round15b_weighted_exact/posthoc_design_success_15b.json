@@ -1,0 +1,88 @@
+{
+  "note": "事后审计；labels/ 仅事后使用。",
+  "locked_seed_metrics": {
+    "agents.r15b_w1_seq_enrich_ipw": [
+      18,
+      0,
+      0,
+      0,
+      10
+    ],
+    "agents.r15b_w2_seq_enrich_invw": [
+      18,
+      0,
+      0,
+      0,
+      10
+    ],
+    "agents.r14b_s1_seq_fd002_q4_fd004_mild_n5": [
+      18,
+      0,
+      0,
+      0,
+      10
+    ],
+    "agents.r12_q4_anchor_pps_truncated_size": [
+      18,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  "component_powers": {
+    "FD002_count": 0.8771230147403831,
+    "FD002_W1_enrich": 0.8775078300452192,
+    "FD002_W2_enrich": 0.8777236928840667,
+    "FD004_n4_count": 0.8804462846814717,
+    "FD004_n4_enrich": 0.8810080176181834,
+    "FD004_n5_mild": 0.9362130005047122,
+    "Q4_P18_count": 0.7722596995367821
+  },
+  "S1_count_ref": {
+    "P_FD002_reject": 0.8771230147410523,
+    "P18": 0.8025894379062075,
+    "n2_distribution": {
+      "4": 0.39130386415178753,
+      "5": 0.5859466126641899,
+      "6": 0.02274952318411819
+    },
+    "vs_Q4": 0.03032973836942543
+  },
+  "W1_exact": {
+    "P_FD002_reject": 0.877310635682883,
+    "P18": 0.8029419337161109,
+    "n2_distribution": {
+      "4": 0.39130386415178753,
+      "5": 0.5859466126641899,
+      "6": 0.02274952318411819
+    },
+    "label": "W1",
+    "vs_Q4": 0.030682234179328804,
+    "vs_14B_S1": 0.0003524958099033748,
+    "breakthrough_77": true,
+    "breakthrough_90": false
+  },
+  "W2_exact": {
+    "P_FD002_reject": 0.8774160358879293,
+    "P18": 0.8030347921418156,
+    "n2_distribution": {
+      "4": 0.39130386415178753,
+      "5": 0.5859466126641899,
+      "6": 0.02274952318411819
+    },
+    "label": "W2",
+    "vs_Q4": 0.030775092605033527,
+    "vs_14B_S1": 0.0004453542356080975,
+    "breakthrough_77": true,
+    "breakthrough_90": false
+  },
+  "seed_sensitivity_W1": {
+    "n_seeds": 500,
+    "share_correct_18": 0.79,
+    "share_dangerous_gt0": 0.0
+  },
+  "typeI_ref": "analysis_round15b_weighted_exact/typeI_exact_15b.json",
+  "prereg_sha256": "84242941c8a4f9f3e0f3e6a0fa40772549db4402d227e878d68a7dfda56d4ae9",
+  "elapsed_sec": 39.3
+}

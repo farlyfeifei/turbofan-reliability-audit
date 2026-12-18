@@ -1,0 +1,98 @@
+{
+  "note": "Exact max Type I; k_prev=0",
+  "alpha": 0.05,
+  "A1": {
+    "FD004_Q4_n4_ge3": 0.04921328093612105,
+    "FD004_Q4_n3_eq3": 0.013755657973243194,
+    "FD002_Q4_n4_ge3": 0.04952280073301119,
+    "FD002_Q4_n3_eq3": 0.013963255598835114,
+    "FD002_Q4_n5_ge4": 0.0090701188260512,
+    "FD002_Q4_n6_ge4": 0.02512183535552595,
+    "FD002_Q4_n5_ge3_exceeds": 0.10915828328208971,
+    "uncond_note": "FD004 n from own stop; FD002 n from FD004 path only (independent frames) => uncond TypeI = E[TypeI|n] <= 0.05."
+  },
+  "C1": {
+    "seq_region_bound_typeI": 0.023033374424886316,
+    "components": {
+      "P_f5_ge4": 0.0090701188260512,
+      "P_f3_eq3": 0.013963255598835114
+    },
+    "FD004_mild_n5_ge3": 0.04991282903135699,
+    "FD004_Q4_n4_ge3": 0.04921328093612105,
+    "note": "R={f3=3}∪{f5>=4}; P(R)=P(f5>=4)+P(f3=3,f5=3)<=P(f5>=4)+P(f3=3)."
+  },
+  "B1": {
+    "FD002_Q4_n3": 0.013963255598835114,
+    "FD002_Q4_n4": 0.04952280073301119,
+    "FD002_Q4_n5_ge4": 0.0090701188260512,
+    "FD004_mild_n3": 0.005705751813286175,
+    "FD004_mild_n4": 0.02137985116792091,
+    "FD004_mild_n5": 0.04991282903135699,
+    "FD002_nesting_bound_typeI": 0.04952280073301119,
+    "FD004_nesting_bound_typeI": 0.04991282903135699,
+    "FD002_topweight_adv_spotcheck": 0.049522800733011824,
+    "FD004_topweight_adv_spotcheck": 0.049912829031357304,
+    "allowed_extra_FD002": {
+      "0": [
+        0,
+        1,
+        2
+      ],
+      "1": [
+        0,
+        1,
+        2
+      ],
+      "2": [
+        1,
+        2
+      ],
+      "3": [
+        0
+      ]
+    },
+    "allowed_extra_FD004": {
+      "0": [
+        0,
+        1,
+        2
+      ],
+      "1": [
+        0,
+        1,
+        2
+      ],
+      "2": [
+        1,
+        2
+      ],
+      "3": [
+        0
+      ]
+    },
+    "proof": "FD002: under prereg alloc, reject only if (f2=3) or (f2=2 & a2=1 & 4th fail) or (f2=2 & a2=2 & both extras fail). The last implies f4=3. All cases ⊆ {f>=3 on n=4 prefix}. f2<=1 with a2=2 cannot reach f5>=4. Hence TypeI <= P_n4(f>=3). FD004 mild: all rejects have f_n>=3 for n in {3,4,5}, and f3=3 or f4>=3 => f5>=3 on the same without-replacement continuation to 5; TypeI <= P_n5(f>=3)."
+  },
+  "checks": {
+    "A1_FD004_n4": true,
+    "A1_FD004_n3": true,
+    "A1_FD002_n4": true,
+    "A1_FD002_n3": true,
+    "A1_FD002_n5_f4": true,
+    "A1_FD002_n6_f4": true,
+    "C1_seq_bound": true,
+    "C1_FD004_mild_n5": true,
+    "C1_FD004_n4": true,
+    "B1_FD002_nesting": true,
+    "B1_FD004_nesting": true,
+    "B1_FD002_spot": true,
+    "B1_FD004_spot": true,
+    "B1_FD002_n3": true,
+    "B1_FD002_n4": true,
+    "B1_FD002_n5_f4": true,
+    "B1_FD004_mild_n3": true,
+    "B1_FD004_mild_n4": true,
+    "B1_FD004_mild_n5": true
+  },
+  "all_pass": true,
+  "elapsed_sec": 16.9
+}

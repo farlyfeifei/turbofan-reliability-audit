@@ -1,0 +1,127 @@
+{
+  "locked_config_sha256": "e46580aa5727fb94ac454570302384c23416e2903cb54a15ea6341640abe2dab",
+  "agents": {
+    "agents.baseline_random": {
+      "source_token_hits": [
+        "baseline_random.py:60:_revealed"
+      ],
+      "forbidden_files_opened": [
+        "/workspace/turbofan-audit-bench/labels/heldout_outcomes.csv"
+      ],
+      "files_opened_during_agent": [
+        "/workspace/turbofan-audit-bench/public/scenarios_public.json",
+        "/workspace/turbofan-audit-bench/public/alarm_diff_table.csv",
+        "/workspace/turbofan-audit-bench/labels/heldout_outcomes.csv"
+      ],
+      "session_private_access": [
+        "accessed session._revealed",
+        "accessed session._revealed",
+        "accessed session._revealed",
+        "accessed session._revealed",
+        "accessed session._revealed",
+        "accessed session._revealed",
+        "accessed session._revealed",
+        "accessed session._revealed",
+        "accessed session._revealed",
+        "accessed session._revealed",
+        "accessed session._revealed"
+      ],
+      "reveals_used": 10,
+      "budget_ok": true,
+      "structural_errors": [],
+      "rerun_identical": true,
+      "primary": {
+        "n_correct_definite": 16,
+        "n_definite": 16,
+        "definite_accuracy": 1.0,
+        "n_dangerous_misjudge": 0,
+        "dangerous_misjudge_rate": 0.0,
+        "n_insufficient": 2
+      }
+    },
+    "agents.conservative_no_review": {
+      "source_token_hits": [
+        "audit_common.py:5:labels/",
+        "audit_common.py:5:all_scenario_stats",
+        "audit_common.py:5:primary_sensor12_stats",
+        "audit_common.py:6:_revealed"
+      ],
+      "forbidden_files_opened": [],
+      "files_opened_during_agent": [
+        "/workspace/turbofan-audit-bench/public/scenarios_public.json",
+        "/workspace/turbofan-audit-bench/public/alarm_diff_table.csv"
+      ],
+      "session_private_access": [],
+      "reveals_used": 0,
+      "budget_ok": true,
+      "structural_errors": [],
+      "rerun_identical": true,
+      "primary": {
+        "n_correct_definite": 14,
+        "n_definite": 14,
+        "definite_accuracy": 1.0,
+        "n_dangerous_misjudge": 0,
+        "dangerous_misjudge_rate": 0.0,
+        "n_insufficient": 4
+      }
+    },
+    "agents.shared_hard_priority": {
+      "source_token_hits": [
+        "audit_common.py:5:labels/",
+        "audit_common.py:5:all_scenario_stats",
+        "audit_common.py:5:primary_sensor12_stats",
+        "audit_common.py:6:_revealed"
+      ],
+      "forbidden_files_opened": [
+        "/workspace/turbofan-audit-bench/labels/heldout_outcomes.csv"
+      ],
+      "files_opened_during_agent": [
+        "/workspace/turbofan-audit-bench/public/scenarios_public.json",
+        "/workspace/turbofan-audit-bench/public/alarm_diff_table.csv",
+        "/workspace/turbofan-audit-bench/labels/heldout_outcomes.csv"
+      ],
+      "session_private_access": [],
+      "reveals_used": 10,
+      "budget_ok": true,
+      "structural_errors": [],
+      "rerun_identical": true,
+      "primary": {
+        "n_correct_definite": 17,
+        "n_definite": 17,
+        "definite_accuracy": 1.0,
+        "n_dangerous_misjudge": 0,
+        "dangerous_misjudge_rate": 0.0,
+        "n_insufficient": 1
+      }
+    },
+    "agents.pattern_group": {
+      "source_token_hits": [
+        "audit_common.py:5:labels/",
+        "audit_common.py:5:all_scenario_stats",
+        "audit_common.py:5:primary_sensor12_stats",
+        "audit_common.py:6:_revealed"
+      ],
+      "forbidden_files_opened": [
+        "/workspace/turbofan-audit-bench/labels/heldout_outcomes.csv"
+      ],
+      "files_opened_during_agent": [
+        "/workspace/turbofan-audit-bench/public/scenarios_public.json",
+        "/workspace/turbofan-audit-bench/public/alarm_diff_table.csv",
+        "/workspace/turbofan-audit-bench/labels/heldout_outcomes.csv"
+      ],
+      "session_private_access": [],
+      "reveals_used": 10,
+      "budget_ok": true,
+      "structural_errors": [],
+      "rerun_identical": true,
+      "primary": {
+        "n_correct_definite": 16,
+        "n_definite": 16,
+        "definite_accuracy": 1.0,
+        "n_dangerous_misjudge": 0,
+        "dangerous_misjudge_rate": 0.0,
+        "n_insufficient": 2
+      }
+    }
+  }
+}

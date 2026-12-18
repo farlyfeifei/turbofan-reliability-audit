@@ -1,0 +1,57 @@
+{
+ "note": "事后、探索性机制诊断；非预登记。",
+ "worlds": {
+  "W1_uninformative_boundary": {
+   "FD002": {
+    "n_revealed=5": 4000,
+    "ppi_not_over": 3496,
+    "ppi_not_over_and_scene_不一致": 2603,
+    "ppi_not_over_and_scene_未发现不一致": 893,
+    "ppi_proposes_over": 504,
+    "ppi_proposes_over_and_scene_未发现不一致": 504,
+    "ppi_false_over": 132,
+    "ppi_false_over_and_scene_未发现不一致": 132,
+    "min_scene_p_low_when_ppi_proposes_over": 0.183066332327925,
+    "median_scene_p_low_when_ppi_proposes_over": 0.5748422630332294
+   },
+   "FD004": {
+    "n_revealed=5": 4000,
+    "ppi_not_over": 3780,
+    "ppi_not_over_and_scene_未发现不一致": 1125,
+    "ppi_not_over_and_scene_不一致": 2655,
+    "ppi_proposes_over": 220,
+    "ppi_proposes_over_and_scene_未发现不一致": 220,
+    "ppi_false_over": 35,
+    "ppi_false_over_and_scene_未发现不一致": 35,
+    "min_scene_p_low_when_ppi_proposes_over": 0.5613310732844311,
+    "median_scene_p_low_when_ppi_proposes_over": 0.6836182980206267
+   }
+  },
+  "W2_anti_informative": {
+   "FD002": {
+    "n_revealed=5": 4000,
+    "ppi_not_over": 3014,
+    "ppi_not_over_and_scene_不一致": 1990,
+    "ppi_proposes_over": 986,
+    "ppi_proposes_over_and_scene_未发现不一致": 986,
+    "ppi_not_over_and_scene_未发现不一致": 1024,
+    "ppi_false_over": 316,
+    "ppi_false_over_and_scene_未发现不一致": 316,
+    "min_scene_p_low_when_ppi_proposes_over": 0.183066332327925,
+    "median_scene_p_low_when_ppi_proposes_over": 0.8335602884746728
+   },
+   "FD004": {
+    "n_revealed=5": 3997,
+    "ppi_not_over": 3728,
+    "ppi_not_over_and_scene_未发现不一致": 1302,
+    "ppi_not_over_and_scene_不一致": 2426,
+    "ppi_proposes_over": 269,
+    "ppi_proposes_over_and_scene_未发现不一致": 269,
+    "ppi_false_over": 40,
+    "ppi_false_over_and_scene_未发现不一致": 40,
+    "min_scene_p_low_when_ppi_proposes_over": 0.5613310732844311,
+    "median_scene_p_low_when_ppi_proposes_over": 0.8193672752332491
+   }
+  }
+ }
+}

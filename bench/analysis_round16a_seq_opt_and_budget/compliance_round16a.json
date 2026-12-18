@@ -1,0 +1,73 @@
+{
+  "locked_sha256_expected": "e46580aa5727fb94ac454570302384c23416e2903cb54a15ea6341640abe2dab",
+  "locked_sha256_actual": "e46580aa5727fb94ac454570302384c23416e2903cb54a15ea6341640abe2dab",
+  "locked_unchanged": true,
+  "agents": {
+    "agents.r16a_a1_seq_joint_opt": {
+      "agent": "agents.r16a_a1_seq_joint_opt",
+      "budget_ok": true,
+      "reveals_used": 10,
+      "n_correct_definite": 18,
+      "n_dangerous_misjudge": 0,
+      "n_false_over_alarm": 0,
+      "n_insufficient": 0,
+      "rerun_identical": true,
+      "result_path": "/workspace/turbofan-audit-bench/results/r16a_a1_seq_joint_opt.json",
+      "forbidden_tokens_in_agent_source": []
+    },
+    "agents.r16a_a2_seq_joint_opt_enrich": {
+      "agent": "agents.r16a_a2_seq_joint_opt_enrich",
+      "budget_ok": true,
+      "reveals_used": 10,
+      "n_correct_definite": 17,
+      "n_dangerous_misjudge": 0,
+      "n_false_over_alarm": 0,
+      "n_insufficient": 1,
+      "rerun_identical": true,
+      "result_path": "/workspace/turbofan-audit-bench/results/r16a_a2_seq_joint_opt_enrich.json",
+      "forbidden_tokens_in_agent_source": []
+    }
+  },
+  "typeI_all_pass": true,
+  "posthoc_A1_P18": 0.8048491214994543,
+  "posthoc_A2_P18": 0.8053613074321343,
+  "budget_first_90": {
+    "static_SRS": {
+      "B": 14,
+      "P18": 0.9090201829480004,
+      "detail": {
+        "n2": 7,
+        "n4": 5,
+        "n4_eff": 5,
+        "fmin2": 4,
+        "fmin4": 3,
+        "typeI2": 0.030701754385965,
+        "typeI4": 0.0374097007223943,
+        "P18": 0.9090201829480004
+      }
+    },
+    "static_PPS": {
+      "B": 13,
+      "P18": 0.9085015069880902,
+      "detail": {
+        "n2": 6,
+        "n4": 5,
+        "n4_eff": 5,
+        "fmin2": 4,
+        "fmin4": 3,
+        "typeI2": 0.030006925018832196,
+        "typeI4": 0.04991282903135699,
+        "P18": 0.9085015069880902,
+        "g2": 2.0,
+        "c2": 0.8,
+        "g4": 0.5,
+        "c4": 0.8
+      }
+    },
+    "sequential": null
+  },
+  "prereg_exists": true,
+  "prereg_sha256": "459ffc70d595a9a0b820ed34f70f4acf36f48b9d0b0ba5e7afaa1955625c695d",
+  "all_agents_ok": true,
+  "pass": true
+}

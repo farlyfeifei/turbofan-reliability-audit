@@ -1,0 +1,43 @@
+{
+  "checks": [
+    {
+      "name": "public_inputs_have_no_outcome_fields",
+      "pass": true,
+      "leaks": []
+    },
+    {
+      "name": "labels_not_under_public",
+      "pass": true,
+      "found": []
+    },
+    {
+      "name": "over_budget_reveal_fails",
+      "pass": true,
+      "reveals_used": 10,
+      "B": 10,
+      "error": "reveal budget exceeded: used=10 B=10; refused (FD002, 102)"
+    },
+    {
+      "name": "same_config_rerun_identical",
+      "pass": true,
+      "a_primary": {
+        "n_correct_definite": 16,
+        "n_definite": 16,
+        "definite_accuracy": 1.0,
+        "n_dangerous_misjudge": 0,
+        "dangerous_misjudge_rate": 0.0,
+        "n_insufficient": 2
+      },
+      "b_primary": {
+        "n_correct_definite": 16,
+        "n_definite": 16,
+        "definite_accuracy": 1.0,
+        "n_dangerous_misjudge": 0,
+        "dangerous_misjudge_rate": 0.0,
+        "n_insufficient": 2
+      }
+    }
+  ],
+  "all_pass": true
+}
+all_pass= True

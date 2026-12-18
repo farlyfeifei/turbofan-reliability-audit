@@ -1,0 +1,97 @@
+{
+  "note": "事后审计；labels/ 仅事后使用。",
+  "Q4_ref": 0.7722596995367821,
+  "S1_14b_ref": 0.8025894379062075,
+  "locked_seed_metrics": {
+    "agents.r15a_a1_seq_fd004_first_fd002_n5": [
+      17,
+      0,
+      1,
+      0,
+      10
+    ],
+    "agents.r15a_b1_stage3_then_transfer2": [
+      18,
+      0,
+      0,
+      0,
+      8
+    ],
+    "agents.r15a_c1_seq_fd002_regionC_fd004_mild": [
+      16,
+      0,
+      2,
+      0,
+      10
+    ],
+    "agents.r14b_s1_seq_fd002_q4_fd004_mild_n5": [
+      18,
+      0,
+      0,
+      0,
+      10
+    ],
+    "agents.r12_q4_anchor_pps_truncated_size": [
+      18,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  "A1_exact": {
+    "P_FD004": 0.8804462846814451,
+    "P18": 0.733087028849389,
+    "hist": {
+      "4": 0.3840497099275465,
+      "5": 0.594486323461863,
+      "6": 0.021463966610550483
+    },
+    "vs_Q4": -0.03917267068739305,
+    "vs_S1": -0.06950240905681848,
+    "breakthrough_77": false,
+    "breakthrough_90": false
+  },
+  "B1_exact": {
+    "P18": 0.7435727556108689,
+    "alloc": {
+      "0+0": 0.22734212940276424,
+      "0+2": 0.3459443112132938,
+      "1+1": 0.18588085767955598,
+      "2+0": 0.2408327017014846
+    },
+    "vs_Q4": -0.0286869439259132,
+    "vs_S1": -0.05901668229533863,
+    "breakthrough_77": false,
+    "breakthrough_90": false
+  },
+  "C1_exact": {
+    "P_FD002": 0.8243038856412612,
+    "P18": 0.6644912337929275,
+    "hist": {
+      "3": 0.39130386415228907,
+      "5": 0.6086961358482161
+    },
+    "vs_Q4": -0.10776846574385457,
+    "vs_S1": -0.13809820411328,
+    "breakthrough_77": false,
+    "breakthrough_90": false
+  },
+  "seed_sensitivity": {
+    "A1": {
+      "n_seeds": 500,
+      "share_correct_18": 0.742,
+      "share_dangerous_gt0": 0.0
+    },
+    "B1": {
+      "n_seeds": 500,
+      "share_correct_18": 0.748,
+      "share_dangerous_gt0": 0.0
+    },
+    "C1": {
+      "n_seeds": 0,
+      "note": "exact only; locked 16 correct / 2 insufficient"
+    }
+  },
+  "elapsed_sec": 170.1
+}

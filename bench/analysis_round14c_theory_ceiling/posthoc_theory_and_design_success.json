@@ -1,0 +1,244 @@
+{
+  "note": "事后审计；不用于选策略。",
+  "locked_primary": {
+    "M1": {
+      "n_correct_definite": 18,
+      "n_definite": 18,
+      "definite_accuracy": 1.0,
+      "n_dangerous_misjudge": 0,
+      "dangerous_misjudge_rate": 0.0,
+      "n_insufficient": 0
+    },
+    "M2": {
+      "n_correct_definite": 18,
+      "n_definite": 18,
+      "definite_accuracy": 1.0,
+      "n_dangerous_misjudge": 0,
+      "dangerous_misjudge_rate": 0.0,
+      "n_insufficient": 0
+    },
+    "Q4": {
+      "n_correct_definite": 18,
+      "n_definite": 18,
+      "definite_accuracy": 1.0,
+      "n_dangerous_misjudge": 0,
+      "dangerous_misjudge_rate": 0.0,
+      "n_insufficient": 0
+    }
+  },
+  "frames_truth": {
+    "FD002": {
+      "frame": [
+        9,
+        41,
+        43,
+        45,
+        58,
+        70,
+        84,
+        97,
+        102,
+        111,
+        124,
+        146,
+        148,
+        158,
+        182,
+        193,
+        208,
+        211,
+        242,
+        252
+      ],
+      "n": 4,
+      "k_prev": 0,
+      "cap": 5,
+      "M": 20,
+      "K": 16
+    },
+    "FD004": {
+      "frame": [
+        22,
+        42,
+        69,
+        103,
+        114,
+        121,
+        126,
+        151,
+        155,
+        158,
+        159,
+        173,
+        174,
+        180,
+        184,
+        198,
+        209,
+        216,
+        224
+      ],
+      "n": 4,
+      "k_prev": 0,
+      "cap": 4,
+      "M": 19,
+      "K": 14
+    }
+  },
+  "exact_design_success": {
+    "M1": {
+      "per": {
+        "FD002": {
+          "rej": [
+            3,
+            4
+          ],
+          "P_reject": 0.8626397566092576,
+          "K": 16,
+          "M": 20,
+          "n": 4
+        },
+        "FD004": {
+          "rej": [
+            3,
+            4
+          ],
+          "P_reject": 0.8831426646288026,
+          "K": 14,
+          "M": 19,
+          "n": 4
+        }
+      },
+      "P18": 0.7618339732666416
+    },
+    "M2": {
+      "per": {
+        "FD002": {
+          "rej": [
+            3,
+            4
+          ],
+          "P_reject": 0.8622889877894186,
+          "K": 16,
+          "M": 20,
+          "n": 4
+        },
+        "FD004": {
+          "rej": [
+            3,
+            4
+          ],
+          "P_reject": 0.8822635940953991,
+          "K": 14,
+          "M": 19,
+          "n": 4
+        }
+      },
+      "P18": 0.7607661815159762
+    },
+    "Q4": {
+      "per": {
+        "FD002": {
+          "rej": [
+            3,
+            4
+          ],
+          "P_reject": 0.8771230147403831,
+          "K": 16,
+          "M": 20,
+          "n": 4
+        },
+        "FD004": {
+          "rej": [
+            3,
+            4
+          ],
+          "P_reject": 0.8804462846814717,
+          "K": 14,
+          "M": 19,
+          "n": 4
+        }
+      },
+      "P18": 0.7722596995367821
+    }
+  },
+  "theory_ceiling_posthoc": {
+    "label": "事后审计理论上界（真实结局），不用于选策略",
+    "FD002": {
+      "M": 20,
+      "K": 16,
+      "n": 4,
+      "cap": 5,
+      "srs_rej": [
+        3,
+        4
+      ],
+      "srs_power": 0.8379772961816305,
+      "H0_avg_tail_fstar2": 0.24871001031991744,
+      "fstar2_impossible_all_designs": true,
+      "H0_avg_tail_fstar3": 0.03199174406604747,
+      "oracle_all_failure_subsets_size_at_f3": 0.06318681318681318,
+      "oracle_all_failure_subsets_illegal": true
+    },
+    "FD004": {
+      "M": 19,
+      "K": 14,
+      "n": 4,
+      "cap": 4,
+      "srs_rej": [
+        3,
+        4
+      ],
+      "srs_power": 0.72781217750258,
+      "H0_avg_tail_fstar2": 0.1782765737874097,
+      "fstar2_impossible_all_designs": true,
+      "H0_avg_tail_fstar3": 0.015737874097007224,
+      "oracle_all_failure_subsets_size_at_f3": 0.04095904095904096,
+      "oracle_all_failure_subsets_illegal": false
+    },
+    "srs_curves": {
+      "FD002": {
+        "0": 0.0,
+        "1": 0,
+        "2": 0,
+        "3": 0.49122807017543857,
+        "4": 0.8379772961816305,
+        "5": 0.7512899896800825,
+        "6": 0.9391124871001032,
+        "7": 0.9927760577915377,
+        "8": 0.9855521155830753
+      },
+      "FD004": {
+        "0": 0.0,
+        "1": 0,
+        "2": 0.5321637426900585,
+        "3": 0.37564499484004127,
+        "4": 0.72781217750258,
+        "5": 0.9156346749226006,
+        "6": 0.8485552115583075,
+        "7": 0.9620743034055728,
+        "8": 0.9951840385276918
+      }
+    },
+    "best_fixed_split_srs": {
+      "split": [
+        4,
+        4
+      ],
+      "P18": 0.6098900806316769,
+      "reaches_90": false
+    },
+    "joint_srs_n4_4": 0.6098900806316769,
+    "P18_Q4": 0.7722596995367821,
+    "P18_M1": 0.7618339732666416,
+    "P18_M2": 0.7607661815159762,
+    "Q4_round12_reference": 0.7722596995367821,
+    "ninety_percent_verdict": {
+      "single_stage_fixed_split_SRS_max_P18": 0.6098900806316769,
+      "single_stage_SRS_reaches_90": false,
+      "current_best_guaranteed_PPS_P18_approx": 0.7618339732666416,
+      "bottleneck": "n=4 时任意设计都无法在 f*=2 控型 I；拒绝至少要 f>=3。真实 K 下 SRS 联合最优固定分割仍远低于 0.90；把质量全放在真失败子集上的 oracle 设计在 f*=3 上 size>α，不合法。因此在严格 design-based α≤0.05、未超限须保守证明、B_rem=8 的单阶段保证设计下，90% 不可达。序贯自适应名额可能抬升联合成功率，但两边都需约 3 次失败命中才能过检，信息量仍紧，若不引入无严格保证的模型辅助假设，也不期望单靠序贯就稳定跨过 90%。"
+    }
+  },
+  "seconds": 203.75312280654907
+}

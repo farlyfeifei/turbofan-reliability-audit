@@ -1,0 +1,50 @@
+{
+  "group": "14A",
+  "preg_sha256": "fe31b39ca4d517ecb484404b9a4e47ad1e3eb977fe78c35c02ffc2c51bf9bc73",
+  "preg_path": "analysis_round14a_budget_strat/预登记_14a.md",
+  "preg_time_CST": "2026-12-17 10:10:51 CST",
+  "locked_sha256": "e46580aa5727fb94ac454570302384c23416e2903cb54a15ea6341640abe2dab",
+  "baselines": {"V1_P18": 0.60989, "Q4_P18": 0.77226},
+  "agents": {
+    "r14a_a1_plain_best44": {
+      "locked": {"correct": 18, "dangerous": 0, "insufficient": 0, "false_over": 0, "reveals": 10},
+      "max_typeI": {"FD002": 0.04994, "FD004": 0.04138},
+      "posthoc_exact_P18": 0.76901,
+      "per_ds_Ps11": {"FD002": 0.86236, "FD004": 0.89175},
+      "vs_Q4": "below",
+      "vs_90": false,
+      "rerun_identical": true
+    },
+    "r14a_a2_excl_pps44": {
+      "locked": {"correct": 18, "dangerous": 0, "insufficient": 0, "false_over": 0, "reveals": 10},
+      "max_typeI": {"FD002": 0.00417, "FD004": 0.04897},
+      "posthoc_exact_P18": 0.44472,
+      "per_ds_Ps11": {"FD002": 0.50444, "FD004": 0.88162},
+      "vs_Q4": "below",
+      "vs_90": false,
+      "rerun_identical": true
+    },
+    "r14a_a3_asym35": {
+      "locked": {"correct": 17, "dangerous": 0, "insufficient": 1, "false_over": 0, "reveals": 10},
+      "max_typeI": {"FD002": 0.03772, "FD004": 0.04993},
+      "posthoc_exact_P18": 0.72564,
+      "per_ds_Ps11": {"FD002": 0.76976, "FD004": 0.94268},
+      "vs_Q4": "below",
+      "vs_90": false,
+      "rerun_identical": true
+    }
+  },
+  "compliance_all_pass": true,
+  "selfcheck_all_pass": true,
+  "broke_77_23": false,
+  "reached_90": false,
+  "result_files": [
+    "results/r14a_a1_plain_best44.json",
+    "results/r14a_a2_excl_pps44.json",
+    "results/r14a_a3_asym35.json",
+    "analysis_round14a_budget_strat/posthoc_and_typeI_round14a.json",
+    "analysis_round14a_budget_strat/compliance_round14a.json",
+    "analysis_round14a_budget_strat/design_public_round14a.json"
+  ],
+  "conclusion": "Under exact alpha<=0.05 PPS tests with B=10, asymmetric (3,5) and exclusive-stratum PPS did not beat Q4 design P(18)=77.23%; best 14A design P18 is A1 76.90%. 90% not reached. Locked scores: A1/A2=18/0/0, A3=17/0/1."
+}

@@ -1,0 +1,75 @@
+{
+  "note": "事后审计；labels/ 仅事后使用。",
+  "locked_seed_metrics": {
+    "agents.r14b_s1_seq_fd002_q4_fd004_mild_n5": [
+      18,
+      0,
+      0,
+      0,
+      10
+    ],
+    "agents.r14b_s2_twostage_equal_then_transfer": [
+      17,
+      0,
+      1,
+      0,
+      10
+    ],
+    "agents.r12_q4_anchor_pps_truncated_size": [
+      18,
+      0,
+      0,
+      0,
+      10
+    ],
+    "agents.r5_v1_anchor_srs_split": [
+      17,
+      0,
+      1,
+      0,
+      10
+    ]
+  },
+  "Q4_exact": {
+    "FD002": 0.8771230147403831,
+    "FD004": 0.8804462846814717,
+    "P18": 0.7722596995367821
+  },
+  "FD004_powers": {
+    "mild_n5": 0.9362130005047122,
+    "q4_n4": 0.8804462846814717
+  },
+  "S1_exact": {
+    "P_FD002_reject": 0.8771230147410523,
+    "P18": 0.8025894379062075,
+    "n2_distribution": {
+      "4": 0.39130386415178753,
+      "5": 0.5859466126641899,
+      "6": 0.02274952318411819
+    },
+    "method": "Exact ordered PPS enum FD002 x exact subset power FD004|n2",
+    "vs_Q4": 0.03032973836942543,
+    "vs_V1": 0.1926993572745399,
+    "breakthrough_77": true,
+    "breakthrough_90": false
+  },
+  "seed_sensitivity_S1": {
+    "n_seeds": 500,
+    "share_correct_18": 0.804,
+    "share_dangerous_gt0": 0.0
+  },
+  "seed_sensitivity_S2": {
+    "n_seeds": 1,
+    "locked_only": [
+      17,
+      0,
+      1,
+      0,
+      10
+    ],
+    "note": "S2 secondary; locked 17/0/1"
+  },
+  "typeI_ref": "analysis_round14b_adaptive_exact/typeI_exact_14b.json",
+  "prereg_sha256": "30d1e04af23bed1d55001acd407e537efa6769845ee92932d619b85f11326baf",
+  "elapsed_sec": 49.1
+}

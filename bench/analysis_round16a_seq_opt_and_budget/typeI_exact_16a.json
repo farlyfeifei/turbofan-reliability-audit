@@ -1,0 +1,38 @@
+{
+  "note": "Exact max TypeI under H0:|K|<=cap; k_prev=0",
+  "alpha": 0.05,
+  "params": {
+    "C2": 0.7,
+    "G2": 2.0,
+    "C45": 0.7,
+    "G45": 0.81,
+    "C44": 0.73,
+    "G44": 3.688,
+    "T2": 9.840007616644286,
+    "T44": 20.280997698900116
+  },
+  "FD002_n4_Qopt": {
+    "typeI_count_fge3": 0.04998007881302659,
+    "enrich_inv_w_typeI": 0.04998007881302659
+  },
+  "FD004_n5_opt": {
+    "typeI_count_fge3": 0.04990062392554769
+  },
+  "FD004_n4_opt": {
+    "typeI_count_fge3": 0.049841723047692424,
+    "enrich_inv_w_typeI": 0.049841723047692424
+  },
+  "FD004_n3_opt": {
+    "typeI_count_fge3": 0.01379370939887949
+  },
+  "checks": {
+    "FD002_n4_count": true,
+    "FD004_n5_count": true,
+    "FD004_n4_count": true,
+    "FD004_n3_count": true,
+    "FD002_n4_enrich": true,
+    "FD004_n4_enrich": true
+  },
+  "all_pass": true,
+  "elapsed_sec": 1.81
+}

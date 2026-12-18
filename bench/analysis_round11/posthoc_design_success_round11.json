@@ -1,0 +1,642 @@
+{
+  "note": "事后审计；读取 labels/ 只为枚举设计下的结果与评分。策略运行时没有读取。设计下成功率与锁定种子分数分开报告。",
+  "locked_seed_metrics": {
+    "agents.r11_q3_anchor_pps_by_dataset_gamma": [
+      18,
+      0,
+      0,
+      0,
+      10
+    ],
+    "agents.r10_q2_anchor_pps_gamma065": [
+      17,
+      0,
+      1,
+      0,
+      10
+    ],
+    "agents.r9_q1_anchor_pps_gamma05": [
+      18,
+      0,
+      0,
+      0,
+      10
+    ],
+    "agents.r5_v1_anchor_srs_split": [
+      17,
+      0,
+      1,
+      0,
+      10
+    ],
+    "agents.r7_s1_anchor_stratified": [
+      18,
+      0,
+      0,
+      0,
+      10
+    ],
+    "agents.r8_s3_exclusive_only_srs": [
+      18,
+      0,
+      0,
+      0,
+      10
+    ],
+    "agents.shared_hard_priority": [
+      17,
+      0,
+      1,
+      0,
+      10
+    ]
+  },
+  "truth_hard_posthoc": {
+    "FD002/drop_s11": "超限",
+    "FD002/drop_s20": "未超限",
+    "FD004/drop_s11": "超限",
+    "FD004/drop_s20": "未超限"
+  },
+  "anchors_posthoc": {
+    "FD002": {
+      "unit": 62,
+      "y": 0
+    },
+    "FD004": {
+      "unit": 67,
+      "y": 0
+    }
+  },
+  "sampling": {
+    "FD002/drop_s11": {
+      "n": 4,
+      "k_prev": 0,
+      "M": 20,
+      "frame": [
+        9,
+        41,
+        43,
+        45,
+        58,
+        70,
+        84,
+        97,
+        102,
+        111,
+        124,
+        146,
+        148,
+        158,
+        182,
+        193,
+        208,
+        211,
+        242,
+        252
+      ],
+      "K_frame_posthoc": 16
+    },
+    "FD004/drop_s11": {
+      "n": 4,
+      "k_prev": 0,
+      "M": 19,
+      "frame": [
+        22,
+        42,
+        69,
+        103,
+        114,
+        121,
+        126,
+        151,
+        155,
+        158,
+        159,
+        173,
+        174,
+        180,
+        184,
+        198,
+        209,
+        216,
+        224
+      ],
+      "K_frame_posthoc": 14
+    }
+  },
+  "rejection_and_size": {
+    "FD002/drop_s11": {
+      "rejection_region_f_Q1": [
+        3,
+        4
+      ],
+      "p_by_f_Q1": {
+        "0": 1.0,
+        "1": 0.7646202942376461,
+        "2": 0.2990992147221497,
+        "3": 0.04465268223128672,
+        "4": 0.0016894466018747877
+      },
+      "rejection_region_f_Q2": [
+        3,
+        4
+      ],
+      "p_by_f_Q2": {
+        "0": 1.0,
+        "1": 0.776799379052301,
+        "2": 0.31382448890363235,
+        "3": 0.04875165223307421,
+        "4": 0.001924357332108846
+      },
+      "rejection_region_f_Q3": [
+        3,
+        4
+      ],
+      "p_by_f_Q3": {
+        "0": 1.0,
+        "1": 0.776799379052301,
+        "2": 0.31382448890363235,
+        "3": 0.04875165223307421,
+        "4": 0.001924357332108846
+      },
+      "rejection_region_f_V1": [
+        3,
+        4
+      ]
+    },
+    "FD004/drop_s11": {
+      "rejection_region_f_Q1": [
+        3,
+        4
+      ],
+      "p_by_f_Q1": {
+        "0": 0.9999999999999978,
+        "1": 0.7157375482336417,
+        "2": 0.23584176362586798,
+        "3": 0.025792202900725078,
+        "4": 0.0005309375004733298
+      },
+      "rejection_region_f_Q2": [
+        3,
+        4
+      ],
+      "p_by_f_Q2": {
+        "0": 0.9999999999999971,
+        "1": 0.7346053477527495,
+        "2": 0.25453011117398927,
+        "3": 0.029583989068954226,
+        "4": 0.00064983432186819
+      },
+      "rejection_region_f_Q3": [
+        3,
+        4
+      ],
+      "p_by_f_Q3": {
+        "0": 1.0,
+        "1": 0.8021095565491216,
+        "2": 0.3339745816383012,
+        "3": 0.04878447555083614,
+        "4": 0.0013684794813675425
+      },
+      "rejection_region_f_V1": [
+        3,
+        4
+      ]
+    }
+  },
+  "Q3_exact": {
+    "per_dataset": {
+      "FD002": {
+        "correct_in_dataset_distribution": {
+          "9": 0.8717442057235947,
+          "8": 0.12825579427640668
+        },
+        "P_dangerous": 0,
+        "P_false_over": 0,
+        "P_nontarget_changed": 0.0,
+        "P_drop_s11_correct_over": 0.8717442057235947,
+        "total": 1.0000000000000022,
+        "n_subsets": 4845
+      },
+      "FD004": {
+        "correct_in_dataset_distribution": {
+          "9": 0.8462736199534845,
+          "8": 0.1537263800465168
+        },
+        "P_dangerous": 0,
+        "P_false_over": 0,
+        "P_nontarget_changed": 0.0,
+        "P_drop_s11_correct_over": 0.8462736199534845,
+        "total": 1.0,
+        "n_subsets": 3876
+      }
+    },
+    "distribution_correct": {
+      "16": 0.019716298974102767,
+      "17": 0.2425495763747183,
+      "18": 0.7377341246511816
+    },
+    "P_dangerous_gt0": 0,
+    "P_false_over_gt0": 0,
+    "P_drop_s11_correct_over": {
+      "FD002": 0.8717442057235947,
+      "FD004": 0.8462736199534845
+    },
+    "method": "两个数据集独立抽样，逐数据集枚举后卷积；正确数 = 两数据集合计"
+  },
+  "Q2_exact": {
+    "per_dataset": {
+      "FD002": {
+        "correct_in_dataset_distribution": {
+          "9": 0.8717442057235947,
+          "8": 0.12825579427640668
+        },
+        "P_dangerous": 0,
+        "P_false_over": 0,
+        "P_nontarget_changed": 0.0,
+        "P_drop_s11_correct_over": 0.8717442057235947,
+        "total": 1.0000000000000022,
+        "n_subsets": 4845
+      },
+      "FD004": {
+        "correct_in_dataset_distribution": {
+          "9": 0.7945347217309678,
+          "8": 0.205465278269031
+        },
+        "P_dangerous": 0,
+        "P_false_over": 0,
+        "P_nontarget_changed": 0.0,
+        "P_drop_s11_correct_over": 0.7945347217309678,
+        "total": 0.9999999999999971,
+        "n_subsets": 3876
+      }
+    },
+    "distribution_correct": {
+      "16": 0.026352112460617493,
+      "17": 0.2810168476242028,
+      "18": 0.6926310399151799
+    },
+    "P_dangerous_gt0": 0,
+    "P_false_over_gt0": 0,
+    "P_drop_s11_correct_over": {
+      "FD002": 0.8717442057235947,
+      "FD004": 0.7945347217309678
+    },
+    "method": "两个数据集独立抽样，逐数据集枚举后卷积；正确数 = 两数据集合计"
+  },
+  "Q1_exact": {
+    "per_dataset": {
+      "FD002": {
+        "correct_in_dataset_distribution": {
+          "9": 0.8644523764302599,
+          "8": 0.13554762356974087
+        },
+        "P_dangerous": 0,
+        "P_false_over": 0,
+        "P_nontarget_changed": 0.0,
+        "P_drop_s11_correct_over": 0.8644523764302599,
+        "total": 1.0000000000000004,
+        "n_subsets": 4845
+      },
+      "FD004": {
+        "correct_in_dataset_distribution": {
+          "9": 0.7800678942528634,
+          "8": 0.21993210574713587
+        },
+        "P_dangerous": 0,
+        "P_false_over": 0,
+        "P_nontarget_changed": 0.0,
+        "P_drop_s11_correct_over": 0.7800678942528634,
+        "total": 0.9999999999999978,
+        "n_subsets": 3876
+      }
+    },
+    "distribution_correct": {
+      "16": 0.029811274280713215,
+      "17": 0.29585718075545037,
+      "18": 0.6743315449638364
+    },
+    "P_dangerous_gt0": 0,
+    "P_false_over_gt0": 0,
+    "P_drop_s11_correct_over": {
+      "FD002": 0.8644523764302599,
+      "FD004": 0.7800678942528634
+    },
+    "method": "两个数据集独立抽样，逐数据集枚举后卷积；正确数 = 两数据集合计"
+  },
+  "V1_exact": {
+    "per_dataset": {
+      "FD002": {
+        "correct_in_dataset_distribution": {
+          "9": 0.8379772961815884,
+          "8": 0.16202270381836797
+        },
+        "P_dangerous": 0,
+        "P_false_over": 0,
+        "P_nontarget_changed": 0.0,
+        "P_drop_s11_correct_over": 0.8379772961815884,
+        "total": 0.9999999999999482,
+        "n_subsets": 4845
+      },
+      "FD004": {
+        "correct_in_dataset_distribution": {
+          "9": 0.7278121775026054,
+          "8": 0.2721878224974239
+        },
+        "P_dangerous": 0,
+        "P_false_over": 0,
+        "P_nontarget_changed": 0.0,
+        "P_drop_s11_correct_over": 0.7278121775026054,
+        "total": 1.0000000000000675,
+        "n_subsets": 3876
+      }
+    },
+    "distribution_correct": {
+      "16": 0.044100606947466627,
+      "17": 0.34600931242085153,
+      "18": 0.6098900806316676
+    },
+    "P_dangerous_gt0": 0,
+    "P_false_over_gt0": 0,
+    "P_drop_s11_correct_over": {
+      "FD002": 0.8379772961815884,
+      "FD004": 0.7278121775026054
+    },
+    "method": "两个数据集独立抽样，逐数据集枚举后卷积；正确数 = 两数据集合计"
+  },
+  "seed_sensitivity": {
+    "n_seeds": 2000,
+    "versions": {
+      "Q3": {
+        "distribution_over_seeds": {
+          "correct=16,dangerous=0,insufficient=2,false_over=0": 45,
+          "correct=17,dangerous=0,insufficient=1,false_over=0": 490,
+          "correct=18,dangerous=0,insufficient=0,false_over=0": 1465
+        },
+        "share_correct_18": 0.7325,
+        "share_dangerous_gt0": 0.0,
+        "share_false_over_gt0": 0.0,
+        "note": "emulated from strategy sampling rules; checked against actual agent runs below"
+      },
+      "Q2": {
+        "distribution_over_seeds": {
+          "correct=16,dangerous=0,insufficient=2,false_over=0": 46,
+          "correct=17,dangerous=0,insufficient=1,false_over=0": 553,
+          "correct=18,dangerous=0,insufficient=0,false_over=0": 1401
+        },
+        "share_correct_18": 0.7005,
+        "share_dangerous_gt0": 0.0,
+        "share_false_over_gt0": 0.0,
+        "note": "emulated from strategy sampling rules; checked against actual agent runs below"
+      },
+      "Q1": {
+        "distribution_over_seeds": {
+          "correct=16,dangerous=0,insufficient=2,false_over=0": 47,
+          "correct=17,dangerous=0,insufficient=1,false_over=0": 617,
+          "correct=18,dangerous=0,insufficient=0,false_over=0": 1336
+        },
+        "share_correct_18": 0.668,
+        "share_dangerous_gt0": 0.0,
+        "share_false_over_gt0": 0.0,
+        "note": "emulated from strategy sampling rules; checked against actual agent runs below"
+      },
+      "V1": {
+        "distribution_over_seeds": {
+          "correct=16,dangerous=0,insufficient=2,false_over=0": 105,
+          "correct=17,dangerous=0,insufficient=1,false_over=0": 662,
+          "correct=18,dangerous=0,insufficient=0,false_over=0": 1233
+        },
+        "share_correct_18": 0.6165,
+        "share_dangerous_gt0": 0.0,
+        "share_false_over_gt0": 0.0,
+        "note": "emulated from strategy sampling rules; checked against actual agent runs below"
+      },
+      "emulation_check": [
+        {
+          "agent": "agents.r11_q3_anchor_pps_by_dataset_gamma",
+          "seed": 20261217,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r11_q3_anchor_pps_by_dataset_gamma",
+          "seed": 0,
+          "decisions_match": true,
+          "actual_correct": 17,
+          "emulated_correct": 17
+        },
+        {
+          "agent": "agents.r11_q3_anchor_pps_by_dataset_gamma",
+          "seed": 1,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r11_q3_anchor_pps_by_dataset_gamma",
+          "seed": 7,
+          "decisions_match": true,
+          "actual_correct": 17,
+          "emulated_correct": 17
+        },
+        {
+          "agent": "agents.r11_q3_anchor_pps_by_dataset_gamma",
+          "seed": 42,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r11_q3_anchor_pps_by_dataset_gamma",
+          "seed": 123,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r11_q3_anchor_pps_by_dataset_gamma",
+          "seed": 999,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r11_q3_anchor_pps_by_dataset_gamma",
+          "seed": 1500,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r10_q2_anchor_pps_gamma065",
+          "seed": 20261217,
+          "decisions_match": true,
+          "actual_correct": 17,
+          "emulated_correct": 17
+        },
+        {
+          "agent": "agents.r10_q2_anchor_pps_gamma065",
+          "seed": 0,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r10_q2_anchor_pps_gamma065",
+          "seed": 1,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r10_q2_anchor_pps_gamma065",
+          "seed": 7,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r10_q2_anchor_pps_gamma065",
+          "seed": 42,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r10_q2_anchor_pps_gamma065",
+          "seed": 123,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r10_q2_anchor_pps_gamma065",
+          "seed": 999,
+          "decisions_match": true,
+          "actual_correct": 16,
+          "emulated_correct": 16
+        },
+        {
+          "agent": "agents.r10_q2_anchor_pps_gamma065",
+          "seed": 1500,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r9_q1_anchor_pps_gamma05",
+          "seed": 20261217,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r9_q1_anchor_pps_gamma05",
+          "seed": 0,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r9_q1_anchor_pps_gamma05",
+          "seed": 1,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r9_q1_anchor_pps_gamma05",
+          "seed": 7,
+          "decisions_match": true,
+          "actual_correct": 17,
+          "emulated_correct": 17
+        },
+        {
+          "agent": "agents.r9_q1_anchor_pps_gamma05",
+          "seed": 42,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r9_q1_anchor_pps_gamma05",
+          "seed": 123,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r9_q1_anchor_pps_gamma05",
+          "seed": 999,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r9_q1_anchor_pps_gamma05",
+          "seed": 1500,
+          "decisions_match": true,
+          "actual_correct": 17,
+          "emulated_correct": 17
+        },
+        {
+          "agent": "agents.r5_v1_anchor_srs_split",
+          "seed": 20261217,
+          "decisions_match": true,
+          "actual_correct": 17,
+          "emulated_correct": 17
+        },
+        {
+          "agent": "agents.r5_v1_anchor_srs_split",
+          "seed": 0,
+          "decisions_match": true,
+          "actual_correct": 17,
+          "emulated_correct": 17
+        },
+        {
+          "agent": "agents.r5_v1_anchor_srs_split",
+          "seed": 1,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r5_v1_anchor_srs_split",
+          "seed": 7,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r5_v1_anchor_srs_split",
+          "seed": 42,
+          "decisions_match": true,
+          "actual_correct": 17,
+          "emulated_correct": 17
+        },
+        {
+          "agent": "agents.r5_v1_anchor_srs_split",
+          "seed": 123,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r5_v1_anchor_srs_split",
+          "seed": 999,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        },
+        {
+          "agent": "agents.r5_v1_anchor_srs_split",
+          "seed": 1500,
+          "decisions_match": true,
+          "actual_correct": 18,
+          "emulated_correct": 18
+        }
+      ]
+    }
+  }
+}

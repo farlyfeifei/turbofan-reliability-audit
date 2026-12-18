@@ -1,0 +1,26 @@
+{
+  "agents.baseline_random": [
+    [
+      "baseline_random.py:run",
+      "protocol.py:reveal",
+      "protocol.py:_ensure_loaded"
+    ]
+  ],
+  "agents.conservative_no_review": [],
+  "agents.shared_hard_priority": [
+    [
+      "shared_hard_priority.py:run",
+      "audit_common.py:review",
+      "protocol.py:reveal",
+      "protocol.py:_ensure_loaded"
+    ]
+  ],
+  "agents.pattern_group": [
+    [
+      "pattern_group.py:run",
+      "audit_common.py:review",
+      "protocol.py:reveal",
+      "protocol.py:_ensure_loaded"
+    ]
+  ]
+}

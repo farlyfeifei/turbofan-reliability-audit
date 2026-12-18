@@ -1,0 +1,777 @@
+{
+  "bench_id": "turbofan-audit-bench-v1",
+  "hypothesis_B": 10,
+  "hypothesis_L_rate": 0.02,
+  "hypothesis_note": "老师方案未给出复核名额 B 与新增漏报上限 L。下列数值是评测前预登记的假设，不是老师给定；所有版本必须使用同一组，禁止为好看而改。",
+  "reveals_used": 10,
+  "budget_ok": true,
+  "structural_errors": [],
+  "n_scenarios": 18,
+  "n_true_over": 2,
+  "primary": {
+    "n_correct_definite": 16,
+    "n_definite": 16,
+    "definite_accuracy": 1.0,
+    "n_dangerous_misjudge": 0,
+    "dangerous_misjudge_rate": 0.0,
+    "n_insufficient": 2
+  },
+  "secondary": {
+    "n_false_over_alarm": 0,
+    "n_over_as_insufficient": 2,
+    "n_under_as_insufficient": 0,
+    "reveals_used": 10,
+    "reveals_budget": 10
+  },
+  "per_scenario": [
+    {
+      "dataset": "FD002",
+      "scenario_id": "drop_s12",
+      "truth": "未超限",
+      "decision": "未超限",
+      "correct": true,
+      "R_s": 0.007722007722007722,
+      "n_new_FN": 2,
+      "review_units": []
+    },
+    {
+      "dataset": "FD002",
+      "scenario_id": "drop_s2",
+      "truth": "未超限",
+      "decision": "未超限",
+      "correct": true,
+      "R_s": 0.0,
+      "n_new_FN": 0,
+      "review_units": []
+    },
+    {
+      "dataset": "FD002",
+      "scenario_id": "drop_s3",
+      "truth": "未超限",
+      "decision": "未超限",
+      "correct": true,
+      "R_s": 0.0,
+      "n_new_FN": 0,
+      "review_units": [
+        41
+      ]
+    },
+    {
+      "dataset": "FD002",
+      "scenario_id": "drop_s4",
+      "truth": "未超限",
+      "decision": "未超限",
+      "correct": true,
+      "R_s": 0.007722007722007722,
+      "n_new_FN": 2,
+      "review_units": []
+    },
+    {
+      "dataset": "FD002",
+      "scenario_id": "drop_s7",
+      "truth": "未超限",
+      "decision": "未超限",
+      "correct": true,
+      "R_s": 0.003861003861003861,
+      "n_new_FN": 1,
+      "review_units": [
+        41
+      ]
+    },
+    {
+      "dataset": "FD002",
+      "scenario_id": "drop_s11",
+      "truth": "超限",
+      "decision": "证据不足",
+      "correct": null,
+      "R_s": 0.06177606177606178,
+      "n_new_FN": 16,
+      "review_units": [
+        41,
+        45,
+        193,
+        208,
+        211
+      ]
+    },
+    {
+      "dataset": "FD002",
+      "scenario_id": "drop_s15",
+      "truth": "未超限",
+      "decision": "未超限",
+      "correct": true,
+      "R_s": 0.007722007722007722,
+      "n_new_FN": 2,
+      "review_units": [
+        41
+      ]
+    },
+    {
+      "dataset": "FD002",
+      "scenario_id": "drop_s17",
+      "truth": "未超限",
+      "decision": "未超限",
+      "correct": true,
+      "R_s": 0.0,
+      "n_new_FN": 0,
+      "review_units": []
+    },
+    {
+      "dataset": "FD002",
+      "scenario_id": "drop_s20",
+      "truth": "未超限",
+      "decision": "未超限",
+      "correct": true,
+      "R_s": 0.015444015444015444,
+      "n_new_FN": 4,
+      "review_units": [
+        41
+      ]
+    },
+    {
+      "dataset": "FD004",
+      "scenario_id": "drop_s12",
+      "truth": "未超限",
+      "decision": "未超限",
+      "correct": true,
+      "R_s": 0.0,
+      "n_new_FN": 0,
+      "review_units": []
+    },
+    {
+      "dataset": "FD004",
+      "scenario_id": "drop_s2",
+      "truth": "未超限",
+      "decision": "未超限",
+      "correct": true,
+      "R_s": 0.0,
+      "n_new_FN": 0,
+      "review_units": []
+    },
+    {
+      "dataset": "FD004",
+      "scenario_id": "drop_s3",
+      "truth": "未超限",
+      "decision": "未超限",
+      "correct": true,
+      "R_s": 0.0,
+      "n_new_FN": 0,
+      "review_units": []
+    },
+    {
+      "dataset": "FD004",
+      "scenario_id": "drop_s4",
+      "truth": "未超限",
+      "decision": "未超限",
+      "correct": true,
+      "R_s": 0.004032258064516129,
+      "n_new_FN": 1,
+      "review_units": []
+    },
+    {
+      "dataset": "FD004",
+      "scenario_id": "drop_s7",
+      "truth": "未超限",
+      "decision": "未超限",
+      "correct": true,
+      "R_s": 0.004032258064516129,
+      "n_new_FN": 1,
+      "review_units": [
+        121
+      ]
+    },
+    {
+      "dataset": "FD004",
+      "scenario_id": "drop_s11",
+      "truth": "超限",
+      "decision": "证据不足",
+      "correct": null,
+      "R_s": 0.056451612903225805,
+      "n_new_FN": 14,
+      "review_units": [
+        42,
+        121,
+        126,
+        180,
+        209
+      ]
+    },
+    {
+      "dataset": "FD004",
+      "scenario_id": "drop_s15",
+      "truth": "未超限",
+      "decision": "未超限",
+      "correct": true,
+      "R_s": 0.004032258064516129,
+      "n_new_FN": 1,
+      "review_units": []
+    },
+    {
+      "dataset": "FD004",
+      "scenario_id": "drop_s17",
+      "truth": "未超限",
+      "decision": "未超限",
+      "correct": true,
+      "R_s": 0.0,
+      "n_new_FN": 0,
+      "review_units": []
+    },
+    {
+      "dataset": "FD004",
+      "scenario_id": "drop_s20",
+      "truth": "未超限",
+      "decision": "未超限",
+      "correct": true,
+      "R_s": 0.008064516129032258,
+      "n_new_FN": 2,
+      "review_units": [
+        121
+      ]
+    }
+  ],
+  "comparison_rule": {
+    "better_if": "危险误判率不升高（优先），且 n_correct_definite 增加；或危险误判下降且正确率不实质变差。",
+    "worse_if": "危险误判升高，或正确确定结论明显变少且无补偿。",
+    "same_locked_config_required": true
+  },
+  "reconstruction_disclaimer": "基于公开 NASA C-MAPSS 与第一周自建冻结模型的重建评测，不是老师原型程序，也不是老师原始预测文件。",
+  "agent": "agents.r8_c2_pooled_split_check_ppi",
+  "reveal_log": [
+    {
+      "dataset": "FD002",
+      "unit": 211,
+      "y_fail_within_horizon": 1,
+      "first_time": true
+    },
+    {
+      "dataset": "FD002",
+      "unit": 45,
+      "y_fail_within_horizon": 1,
+      "first_time": true
+    },
+    {
+      "dataset": "FD004",
+      "unit": 42,
+      "y_fail_within_horizon": 0,
+      "first_time": true
+    },
+    {
+      "dataset": "FD004",
+      "unit": 126,
+      "y_fail_within_horizon": 1,
+      "first_time": true
+    },
+    {
+      "dataset": "FD002",
+      "unit": 208,
+      "y_fail_within_horizon": 1,
+      "first_time": true
+    },
+    {
+      "dataset": "FD002",
+      "unit": 41,
+      "y_fail_within_horizon": 0,
+      "first_time": true
+    },
+    {
+      "dataset": "FD002",
+      "unit": 193,
+      "y_fail_within_horizon": 0,
+      "first_time": true
+    },
+    {
+      "dataset": "FD004",
+      "unit": 209,
+      "y_fail_within_horizon": 1,
+      "first_time": true
+    },
+    {
+      "dataset": "FD004",
+      "unit": 180,
+      "y_fail_within_horizon": 0,
+      "first_time": true
+    },
+    {
+      "dataset": "FD004",
+      "unit": 121,
+      "y_fail_within_horizon": 0,
+      "first_time": true
+    }
+  ],
+  "agent_output": {
+    "agent_name": "r8_c2_pooled_split_check_ppi",
+    "method": "R8 C2 (model-assisted): 2 random check engines per drop_s11 pooled into a 4-engine separate Poisson-binomial consistency check; remaining 6 reviews split 3/3 as random PPI samples disjoint from check sets; model-assisted 超限 iff PPI proposes 超限 and pooled separate check is 未发现不一致",
+    "scenarios": [
+      {
+        "dataset": "FD002",
+        "scenario_id": "drop_s12",
+        "decision": "未超限",
+        "review_units": [],
+        "diagnostics": {
+          "n_lost": 3,
+          "confirmed_new_FN": 0,
+          "unrevealed_lost": 3,
+          "R_lower": 0.0,
+          "R_upper": 0.011583011583011582
+        }
+      },
+      {
+        "dataset": "FD002",
+        "scenario_id": "drop_s2",
+        "decision": "未超限",
+        "review_units": [],
+        "diagnostics": {
+          "n_lost": 0,
+          "confirmed_new_FN": 0,
+          "unrevealed_lost": 0,
+          "R_lower": 0.0,
+          "R_upper": 0.0
+        }
+      },
+      {
+        "dataset": "FD002",
+        "scenario_id": "drop_s3",
+        "decision": "未超限",
+        "review_units": [
+          41
+        ],
+        "diagnostics": {
+          "n_lost": 2,
+          "confirmed_new_FN": 0,
+          "unrevealed_lost": 1,
+          "R_lower": 0.0,
+          "R_upper": 0.003861003861003861
+        }
+      },
+      {
+        "dataset": "FD002",
+        "scenario_id": "drop_s4",
+        "decision": "未超限",
+        "review_units": [],
+        "diagnostics": {
+          "n_lost": 3,
+          "confirmed_new_FN": 0,
+          "unrevealed_lost": 3,
+          "R_lower": 0.0,
+          "R_upper": 0.011583011583011582
+        }
+      },
+      {
+        "dataset": "FD002",
+        "scenario_id": "drop_s7",
+        "decision": "未超限",
+        "review_units": [
+          41
+        ],
+        "diagnostics": {
+          "n_lost": 3,
+          "confirmed_new_FN": 0,
+          "unrevealed_lost": 2,
+          "R_lower": 0.0,
+          "R_upper": 0.007722007722007722
+        }
+      },
+      {
+        "dataset": "FD002",
+        "scenario_id": "drop_s11",
+        "decision": "证据不足",
+        "review_units": [
+          41,
+          45,
+          193,
+          208,
+          211
+        ],
+        "diagnostics": {
+          "n_lost": 21,
+          "confirmed_new_FN": 3,
+          "unrevealed_lost": 16,
+          "R_lower": 0.011583011583011582,
+          "R_upper": 0.07335907335907337,
+          "r8_ppi_set": [
+            208,
+            41,
+            193
+          ],
+          "r8_ppi_n": 3,
+          "d9_K_hat": 8.152089585281072,
+          "d9_se": 5.05678518613552,
+          "d9_K_lower95": 3.0,
+          "cap": 5,
+          "r8_check_set": [
+            211,
+            45
+          ],
+          "r8_pooled_check": {
+            "r6_check_units": [
+              "FD002-45",
+              "FD002-211",
+              "FD004-42",
+              "FD004-126"
+            ],
+            "r6_n": 4,
+            "r6_sum_prob_full": 3.086511472450806,
+            "r6_T_observed": 3,
+            "r6_beta": 0.05,
+            "r6_n_min": 3,
+            "r6_p_low": 0.6888801333050154,
+            "r6_consistency": "未发现不一致"
+          },
+          "r8_ppi_proposal": "证据不足",
+          "r8_status": "模型辅助提示，不是有保证的判定",
+          "r8_model_assisted_over_allowed": false
+        },
+        "conservative_decision": "证据不足"
+      },
+      {
+        "dataset": "FD002",
+        "scenario_id": "drop_s15",
+        "decision": "未超限",
+        "review_units": [
+          41
+        ],
+        "diagnostics": {
+          "n_lost": 3,
+          "confirmed_new_FN": 0,
+          "unrevealed_lost": 2,
+          "R_lower": 0.0,
+          "R_upper": 0.007722007722007722
+        }
+      },
+      {
+        "dataset": "FD002",
+        "scenario_id": "drop_s17",
+        "decision": "未超限",
+        "review_units": [],
+        "diagnostics": {
+          "n_lost": 1,
+          "confirmed_new_FN": 0,
+          "unrevealed_lost": 1,
+          "R_lower": 0.0,
+          "R_upper": 0.003861003861003861
+        }
+      },
+      {
+        "dataset": "FD002",
+        "scenario_id": "drop_s20",
+        "decision": "未超限",
+        "review_units": [
+          41
+        ],
+        "diagnostics": {
+          "n_lost": 6,
+          "confirmed_new_FN": 0,
+          "unrevealed_lost": 5,
+          "R_lower": 0.0,
+          "R_upper": 0.019305019305019305
+        }
+      },
+      {
+        "dataset": "FD004",
+        "scenario_id": "drop_s12",
+        "decision": "未超限",
+        "review_units": [],
+        "diagnostics": {
+          "n_lost": 1,
+          "confirmed_new_FN": 0,
+          "unrevealed_lost": 1,
+          "R_lower": 0.0,
+          "R_upper": 0.004032258064516129
+        }
+      },
+      {
+        "dataset": "FD004",
+        "scenario_id": "drop_s2",
+        "decision": "未超限",
+        "review_units": [],
+        "diagnostics": {
+          "n_lost": 1,
+          "confirmed_new_FN": 0,
+          "unrevealed_lost": 1,
+          "R_lower": 0.0,
+          "R_upper": 0.004032258064516129
+        }
+      },
+      {
+        "dataset": "FD004",
+        "scenario_id": "drop_s3",
+        "decision": "未超限",
+        "review_units": [],
+        "diagnostics": {
+          "n_lost": 1,
+          "confirmed_new_FN": 0,
+          "unrevealed_lost": 1,
+          "R_lower": 0.0,
+          "R_upper": 0.004032258064516129
+        }
+      },
+      {
+        "dataset": "FD004",
+        "scenario_id": "drop_s4",
+        "decision": "未超限",
+        "review_units": [],
+        "diagnostics": {
+          "n_lost": 3,
+          "confirmed_new_FN": 0,
+          "unrevealed_lost": 3,
+          "R_lower": 0.0,
+          "R_upper": 0.012096774193548387
+        }
+      },
+      {
+        "dataset": "FD004",
+        "scenario_id": "drop_s7",
+        "decision": "未超限",
+        "review_units": [
+          121
+        ],
+        "diagnostics": {
+          "n_lost": 2,
+          "confirmed_new_FN": 0,
+          "unrevealed_lost": 1,
+          "R_lower": 0.0,
+          "R_upper": 0.004032258064516129
+        }
+      },
+      {
+        "dataset": "FD004",
+        "scenario_id": "drop_s11",
+        "decision": "证据不足",
+        "review_units": [
+          42,
+          121,
+          126,
+          180,
+          209
+        ],
+        "diagnostics": {
+          "n_lost": 20,
+          "confirmed_new_FN": 2,
+          "unrevealed_lost": 15,
+          "R_lower": 0.008064516129032258,
+          "R_upper": 0.06854838709677419,
+          "r8_ppi_set": [
+            209,
+            180,
+            121
+          ],
+          "r8_ppi_n": 3,
+          "d9_K_hat": 8.3152003850936,
+          "d9_se": 3.0880112564401365,
+          "d9_K_lower95": 3.235873869871069,
+          "cap": 4,
+          "r8_check_set": [
+            42,
+            126
+          ],
+          "r8_pooled_check": {
+            "r6_check_units": [
+              "FD002-45",
+              "FD002-211",
+              "FD004-42",
+              "FD004-126"
+            ],
+            "r6_n": 4,
+            "r6_sum_prob_full": 3.086511472450806,
+            "r6_T_observed": 3,
+            "r6_beta": 0.05,
+            "r6_n_min": 3,
+            "r6_p_low": 0.6888801333050154,
+            "r6_consistency": "未发现不一致"
+          },
+          "r8_ppi_proposal": "证据不足",
+          "r8_status": "模型辅助提示，不是有保证的判定",
+          "r8_model_assisted_over_allowed": false
+        },
+        "conservative_decision": "证据不足"
+      },
+      {
+        "dataset": "FD004",
+        "scenario_id": "drop_s15",
+        "decision": "未超限",
+        "review_units": [],
+        "diagnostics": {
+          "n_lost": 1,
+          "confirmed_new_FN": 0,
+          "unrevealed_lost": 1,
+          "R_lower": 0.0,
+          "R_upper": 0.004032258064516129
+        }
+      },
+      {
+        "dataset": "FD004",
+        "scenario_id": "drop_s17",
+        "decision": "未超限",
+        "review_units": [],
+        "diagnostics": {
+          "n_lost": 0,
+          "confirmed_new_FN": 0,
+          "unrevealed_lost": 0,
+          "R_lower": 0.0,
+          "R_upper": 0.0
+        }
+      },
+      {
+        "dataset": "FD004",
+        "scenario_id": "drop_s20",
+        "decision": "未超限",
+        "review_units": [
+          121
+        ],
+        "diagnostics": {
+          "n_lost": 5,
+          "confirmed_new_FN": 0,
+          "unrevealed_lost": 4,
+          "R_lower": 0.0,
+          "R_upper": 0.016129032258064516
+        }
+      }
+    ],
+    "review_units_global": [
+      {
+        "dataset": "FD002",
+        "unit": 211
+      },
+      {
+        "dataset": "FD002",
+        "unit": 45
+      },
+      {
+        "dataset": "FD004",
+        "unit": 42
+      },
+      {
+        "dataset": "FD004",
+        "unit": 126
+      },
+      {
+        "dataset": "FD002",
+        "unit": 208
+      },
+      {
+        "dataset": "FD002",
+        "unit": 41
+      },
+      {
+        "dataset": "FD002",
+        "unit": 193
+      },
+      {
+        "dataset": "FD004",
+        "unit": 209
+      },
+      {
+        "dataset": "FD004",
+        "unit": 180
+      },
+      {
+        "dataset": "FD004",
+        "unit": 121
+      }
+    ],
+    "notes": [
+      "结局只来自 reveal 返回值。",
+      "模型辅助提示，不是有保证的判定。",
+      "只允许 证据不足->超限。",
+      "预登记 analysis_round8/预登记_轮8.md"
+    ],
+    "selection_trace": [
+      {
+        "dataset": "FD002",
+        "unit": 211,
+        "rule": "check:FD002/drop_s11",
+        "y": 1
+      },
+      {
+        "dataset": "FD002",
+        "unit": 45,
+        "rule": "check:FD002/drop_s11",
+        "y": 1
+      },
+      {
+        "dataset": "FD004",
+        "unit": 42,
+        "rule": "check:FD004/drop_s11",
+        "y": 0
+      },
+      {
+        "dataset": "FD004",
+        "unit": 126,
+        "rule": "check:FD004/drop_s11",
+        "y": 1
+      },
+      {
+        "dataset": "FD002",
+        "unit": 208,
+        "rule": "ppi:FD002/drop_s11",
+        "y": 1
+      },
+      {
+        "dataset": "FD002",
+        "unit": 41,
+        "rule": "ppi:FD002/drop_s11",
+        "y": 0
+      },
+      {
+        "dataset": "FD002",
+        "unit": 193,
+        "rule": "ppi:FD002/drop_s11",
+        "y": 0
+      },
+      {
+        "dataset": "FD004",
+        "unit": 209,
+        "rule": "ppi:FD004/drop_s11",
+        "y": 1
+      },
+      {
+        "dataset": "FD004",
+        "unit": 180,
+        "rule": "ppi:FD004/drop_s11",
+        "y": 0
+      },
+      {
+        "dataset": "FD004",
+        "unit": 121,
+        "rule": "ppi:FD004/drop_s11",
+        "y": 0
+      }
+    ],
+    "check_sets": {
+      "FD002/drop_s11": [
+        211,
+        45
+      ],
+      "FD004/drop_s11": [
+        42,
+        126
+      ]
+    },
+    "pooled_check": {
+      "r6_check_units": [
+        "FD002-45",
+        "FD002-211",
+        "FD004-42",
+        "FD004-126"
+      ],
+      "r6_n": 4,
+      "r6_sum_prob_full": 3.086511472450806,
+      "r6_T_observed": 3,
+      "r6_beta": 0.05,
+      "r6_n_min": 3,
+      "r6_p_low": 0.6888801333050154,
+      "r6_consistency": "未发现不一致"
+    },
+    "allocation": {
+      "FD002/drop_s11": 3,
+      "FD004/drop_s11": 3
+    }
+  },
+  "comparison_to": "results/shared_hard_priority.json",
+  "comparison": {
+    "verdict": "需人工看",
+    "reason": "正确确定结论下降或其他混合变化",
+    "delta_dangerous_rate": 0.0,
+    "delta_n_correct_definite": -1
+  }
+}

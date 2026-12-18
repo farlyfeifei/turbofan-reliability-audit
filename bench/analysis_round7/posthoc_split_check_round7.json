@@ -1,0 +1,98 @@
+{
+  "note": "事后审计；读取 labels/ 只为构造合成结局。C1 为模型辅助，不属于有保证判定。",
+  "draws": 4000,
+  "worlds": {
+    "W1_uninformative_boundary": {
+      "FD002": {
+        "draws": 4000,
+        "true_not_over": 2421,
+        "ppi_n_2": 4000,
+        "check_未发现不一致": 1768,
+        "check_不一致": 2232,
+        "true_over": 1579,
+        "false_over_rate": 0.0,
+        "ppi_proposal_false_over_rate": 0.0,
+        "true_over_declared_rate": 0.0
+      },
+      "FD004": {
+        "draws": 4000,
+        "true_not_over": 2491,
+        "ppi_n_2": 4000,
+        "check_不一致": 1879,
+        "true_over": 1509,
+        "check_未发现不一致": 2121,
+        "true_over_declared": 1,
+        "false_over_rate": 0.0,
+        "ppi_proposal_false_over_rate": 0.0,
+        "true_over_declared_rate": 0.0006626905235255136
+      },
+      "overall": {
+        "correct_sum": 61147,
+        "correct_eq_15": 1847,
+        "correct_eq_14": 503,
+        "correct_eq_16": 1650
+      }
+    },
+    "W2_anti_informative": {
+      "FD002": {
+        "draws": 4000,
+        "true_not_over": 2502,
+        "ppi_n_2": 4000,
+        "check_未发现不一致": 1803,
+        "true_over": 1498,
+        "check_不一致": 2197,
+        "false_over_rate": 0.0,
+        "ppi_proposal_false_over_rate": 0.0,
+        "true_over_declared_rate": 0.0
+      },
+      "FD004": {
+        "draws": 4000,
+        "true_not_over": 2502,
+        "ppi_n_2": 4000,
+        "check_不一致": 1957,
+        "true_over": 1498,
+        "check_未发现不一致": 2043,
+        "true_over_declared": 3,
+        "false_over_rate": 0.0,
+        "ppi_proposal_false_over_rate": 0.0,
+        "true_over_declared_rate": 0.0020026702269692926
+      },
+      "overall": {
+        "correct_sum": 59805,
+        "correct_eq_14": 1083,
+        "correct_eq_15": 2029,
+        "correct_eq_16": 888
+      }
+    }
+  },
+  "round6_reference": {
+    "W1_uninformative_boundary": {
+      "FD002": {
+        "false_over_rate_d9": 0.0545,
+        "false_over_rate_g1": 0.0545,
+        "false_over_rate_g2": 0.0264,
+        "true_over_declared_rate_d9": 0.2356
+      },
+      "FD004": {
+        "false_over_rate_d9": 0.0141,
+        "false_over_rate_g1": 0.0141,
+        "false_over_rate_g2": 0.0116,
+        "true_over_declared_rate_d9": 0.1226
+      }
+    },
+    "W2_anti_informative": {
+      "FD002": {
+        "false_over_rate_d9": 0.1263,
+        "false_over_rate_g1": 0.1263,
+        "false_over_rate_g2": 0.1091,
+        "true_over_declared_rate_d9": 0.4473
+      },
+      "FD004": {
+        "false_over_rate_d9": 0.016,
+        "false_over_rate_g1": 0.016,
+        "false_over_rate_g2": 0.0156,
+        "true_over_declared_rate_d9": 0.1549
+      }
+    }
+  }
+}

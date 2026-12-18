@@ -1,0 +1,42 @@
+{
+  "agents.r14c_m1_mix_pm_trunc": {
+    "run1": {
+      "n_correct_definite": 18,
+      "n_definite": 18,
+      "definite_accuracy": 1.0,
+      "n_dangerous_misjudge": 0,
+      "dangerous_misjudge_rate": 0.0,
+      "n_insufficient": 0
+    },
+    "run2": {
+      "n_correct_definite": 18,
+      "n_definite": 18,
+      "definite_accuracy": 1.0,
+      "n_dangerous_misjudge": 0,
+      "dangerous_misjudge_rate": 0.0,
+      "n_insufficient": 0
+    },
+    "identical_primary": true,
+    "identical_reviews": true
+  },
+  "agents.r14c_m2_mix_pm_trunc_mild": {
+    "run1": {
+      "n_correct_definite": 18,
+      "n_definite": 18,
+      "definite_accuracy": 1.0,
+      "n_dangerous_misjudge": 0,
+      "dangerous_misjudge_rate": 0.0,
+      "n_insufficient": 0
+    },
+    "run2": {
+      "n_correct_definite": 18,
+      "n_definite": 18,
+      "definite_accuracy": 1.0,
+      "n_dangerous_misjudge": 0,
+      "dangerous_misjudge_rate": 0.0,
+      "n_insufficient": 0
+    },
+    "identical_primary": true,
+    "identical_reviews": true
+  }
+}

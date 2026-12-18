@@ -1,0 +1,117 @@
+{
+ "note": "public-only planning; model = independent Bernoulli(prob_full); planning truth K>cap under model",
+ "cap": {
+  "FD002": 5,
+  "FD004": 4
+ },
+ "plans": {
+  "anchors_even_split(V1-like)": {
+   "plan_P18": 0.2413920734428267,
+   "plan_E_hard_correct": 2.9179844094441347
+  },
+  "anchors_fixed_split_FD002=0_FD004=8": {
+   "plan_P18": 0.0,
+   "plan_E_hard_correct": 2.375211645462116
+  },
+  "anchors_fixed_split_FD002=1_FD004=7": {
+   "plan_P18": 0.0,
+   "plan_E_hard_correct": 2.3703509729260746
+  },
+  "anchors_fixed_split_FD002=2_FD004=6": {
+   "plan_P18": 0.0,
+   "plan_E_hard_correct": 2.5192256682228593
+  },
+  "anchors_fixed_split_FD002=3_FD004=5": {
+   "plan_P18": 0.17622266576593656,
+   "plan_E_hard_correct": 2.786310846133612
+  },
+  "anchors_fixed_split_FD002=4_FD004=4": {
+   "plan_P18": 0.2413920734428267,
+   "plan_E_hard_correct": 2.9179844094441347
+  },
+  "anchors_fixed_split_FD002=5_FD004=3": {
+   "plan_P18": 0.10809404513852766,
+   "plan_E_hard_correct": 2.587462893199659
+  },
+  "anchors_fixed_split_FD002=6_FD004=2": {
+   "plan_P18": 0.18624055947278115,
+   "plan_E_hard_correct": 2.822566823152944
+  },
+  "anchors_fixed_split_FD002=7_FD004=1": {
+   "plan_P18": 0.0,
+   "plan_E_hard_correct": 2.383025237194077
+  },
+  "anchors_fixed_split_FD002=8_FD004=0": {
+   "plan_P18": 0.0,
+   "plan_E_hard_correct": 2.3537526077873903
+  },
+  "anchors_confirmFD004_cmax1_even": {
+   "plan_P18": 0.2413920734428267,
+   "plan_E_hard_correct": 2.9179844094441347
+  },
+  "anchors_confirmFD004_cmax2_even": {
+   "plan_P18": 0.2413920734428267,
+   "plan_E_hard_correct": 2.9179844094441347
+  },
+  "anchors_confirmFD004_cmax3_even": {
+   "plan_P18": 0.2413920734428267,
+   "plan_E_hard_correct": 2.9179844094441347
+  },
+  "anchors_confirmFD004_cmax4_even": {
+   "plan_P18": 0.20393638906544942,
+   "plan_E_hard_correct": 2.8848475832803246
+  },
+  "anchors_confirmFD004_cmax5_even": {
+   "plan_P18": 0.12706116223677205,
+   "plan_E_hard_correct": 2.8064101629893283
+  },
+  "anchors_confirmFD004_cmax6_even": {
+   "plan_P18": 0.12231461424765265,
+   "plan_E_hard_correct": 2.8396147116394577
+  },
+  "anchors_confirmFD004_cmax7_even": {
+   "plan_P18": 0.12223025496726814,
+   "plan_E_hard_correct": 2.845492685839261
+  },
+  "anchors_confirmFD004_cmax8_even": {
+   "plan_P18": 0.12222982559283581,
+   "plan_E_hard_correct": 2.8496163625372746
+  },
+  "anchors_confirmFD002_cmax1_even": {
+   "plan_P18": 0.2413920734428267,
+   "plan_E_hard_correct": 2.9179844094441347
+  },
+  "anchors_confirmFD002_cmax2_even": {
+   "plan_P18": 0.2413920734428267,
+   "plan_E_hard_correct": 2.9179844094441347
+  },
+  "anchors_confirmFD002_cmax3_even": {
+   "plan_P18": 0.2413920734428267,
+   "plan_E_hard_correct": 2.9179844094441347
+  },
+  "anchors_confirmFD002_cmax4_even": {
+   "plan_P18": 0.2413920734428267,
+   "plan_E_hard_correct": 2.9179844094441347
+  },
+  "anchors_confirmFD002_cmax5_even": {
+   "plan_P18": 0.20665677540453561,
+   "plan_E_hard_correct": 2.7127990978710885
+  },
+  "anchors_confirmFD002_cmax6_even": {
+   "plan_P18": 0.13555478729649884,
+   "plan_E_hard_correct": 2.594018021243836
+  },
+  "anchors_confirmFD002_cmax7_even": {
+   "plan_P18": 0.12846170874271068,
+   "plan_E_hard_correct": 2.6083123622939848
+  },
+  "anchors_confirmFD002_cmax8_even": {
+   "plan_P18": 0.1281564239014184,
+   "plan_E_hard_correct": 2.614983056335759
+  },
+  "noanchor_even_split": {
+   "plan_P18": 0.0867172741112502,
+   "plan_E_hard_correct": 2.517834526749608
+  }
+ }
+}
