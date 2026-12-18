@@ -1,0 +1,210 @@
+{
+  "n_checks": 51,
+  "n_pass": 51,
+  "checks": [
+    {
+      "name": "shared 17/0/1/0/10",
+      "pass": true
+    },
+    {
+      "name": "V1 17/0/1/0/10",
+      "pass": true
+    },
+    {
+      "name": "S1 18/0/0/0/10",
+      "pass": true
+    },
+    {
+      "name": "Q1 18/0/0/0/10",
+      "pass": true
+    },
+    {
+      "name": "Q1 vs shared 更好",
+      "pass": true
+    },
+    {
+      "name": "Q1 vs V1 更好",
+      "pass": true
+    },
+    {
+      "name": "Q1 vs S1 持平",
+      "pass": true
+    },
+    {
+      "name": "Q1 trace",
+      "pass": true
+    },
+    {
+      "name": "Q1 allocation 4/4",
+      "pass": true
+    },
+    {
+      "name": "Q1 FD002 sample/f/gamma",
+      "pass": true
+    },
+    {
+      "name": "Q1 FD002 p 0.0447",
+      "pass": true
+    },
+    {
+      "name": "Q1 FD002 conservative 证据不足 -> 超限",
+      "pass": true
+    },
+    {
+      "name": "Q1 FD002 drop_s20 未超限",
+      "pass": true
+    },
+    {
+      "name": "Q1 FD004 sample/f/gamma",
+      "pass": true
+    },
+    {
+      "name": "Q1 FD004 p 0.0258",
+      "pass": true
+    },
+    {
+      "name": "Q1 FD004 conservative 证据不足 -> 超限",
+      "pass": true
+    },
+    {
+      "name": "Q1 FD004 drop_s20 未超限",
+      "pass": true
+    },
+    {
+      "name": "Q1 M 20/19",
+      "pass": true
+    },
+    {
+      "name": "planning gamma 0",
+      "pass": true
+    },
+    {
+      "name": "planning gamma 0.25",
+      "pass": true
+    },
+    {
+      "name": "planning gamma 0.5",
+      "pass": true
+    },
+    {
+      "name": "planning gamma 1",
+      "pass": true
+    },
+    {
+      "name": "planning gamma 2",
+      "pass": true
+    },
+    {
+      "name": "planning gamma1 FD002 rejection f=4",
+      "pass": true
+    },
+    {
+      "name": "planning gamma0.5 rejection {3,4}",
+      "pass": true
+    },
+    {
+      "name": "planning allocations",
+      "pass": true
+    },
+    {
+      "name": "Q1 design P(16) 2.98%",
+      "pass": true
+    },
+    {
+      "name": "Q1 design P(17) 29.59%",
+      "pass": true
+    },
+    {
+      "name": "Q1 design P(18) 67.43%",
+      "pass": true
+    },
+    {
+      "name": "V1 design P(16) 4.41%",
+      "pass": true
+    },
+    {
+      "name": "V1 design P(17) 34.60%",
+      "pass": true
+    },
+    {
+      "name": "V1 design P(18) 60.99%",
+      "pass": true
+    },
+    {
+      "name": "S1/S3 design P(18)",
+      "pass": true
+    },
+    {
+      "name": "per-dataset FD002",
+      "pass": true
+    },
+    {
+      "name": "per-dataset FD004",
+      "pass": true
+    },
+    {
+      "name": "design dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "Q1 design P(18) > V1",
+      "pass": true
+    },
+    {
+      "name": "seed Q1 66.80%",
+      "pass": true
+    },
+    {
+      "name": "seed V1 61.65%",
+      "pass": true
+    },
+    {
+      "name": "seed S1 57.15% S3 32.35%",
+      "pass": true
+    },
+    {
+      "name": "seed dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "emulation checks all match",
+      "pass": true
+    },
+    {
+      "name": "rejection regions equal",
+      "pass": true
+    },
+    {
+      "name": "size Q1",
+      "pass": true
+    },
+    {
+      "name": "prereg9 hash",
+      "pass": true
+    },
+    {
+      "name": "locked sha",
+      "pass": true
+    },
+    {
+      "name": "reconstruction mismatch stated",
+      "pass": true
+    },
+    {
+      "name": "B/L hypothesis stated",
+      "pass": true
+    },
+    {
+      "name": "design success separated stated",
+      "pass": true
+    },
+    {
+      "name": "references unchanged vs round8",
+      "pass": true
+    },
+    {
+      "name": "figure exists",
+      "pass": true
+    }
+  ]
+}

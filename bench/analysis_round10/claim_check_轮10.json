@@ -1,0 +1,194 @@
+{
+  "n_checks": 47,
+  "n_pass": 47,
+  "checks": [
+    {
+      "name": "Q2 17/0/1/0/10",
+      "pass": true
+    },
+    {
+      "name": "Q1 18/0/0/0/10",
+      "pass": true
+    },
+    {
+      "name": "Q2 vs Q1 evaluator 需人工看",
+      "pass": true
+    },
+    {
+      "name": "Q2 vs V1 持平",
+      "pass": true
+    },
+    {
+      "name": "Q2 vs shared 持平",
+      "pass": true
+    },
+    {
+      "name": "Q2 trace",
+      "pass": true
+    },
+    {
+      "name": "Q2 FD002 sample f=2",
+      "pass": true
+    },
+    {
+      "name": "Q2 FD002 p 0.3138",
+      "pass": true
+    },
+    {
+      "name": "Q2 FD004 sample f=4",
+      "pass": true
+    },
+    {
+      "name": "Q2 FD004 p 0.0006",
+      "pass": true
+    },
+    {
+      "name": "Q2 FD002 drop_s20 未超限",
+      "pass": true
+    },
+    {
+      "name": "Q2 FD004 drop_s20 未超限",
+      "pass": true
+    },
+    {
+      "name": "planning gamma 0.5",
+      "pass": true
+    },
+    {
+      "name": "planning gamma 0.55",
+      "pass": true
+    },
+    {
+      "name": "planning gamma 0.6",
+      "pass": true
+    },
+    {
+      "name": "planning gamma 0.65",
+      "pass": true
+    },
+    {
+      "name": "planning gamma 0.7",
+      "pass": true
+    },
+    {
+      "name": "planning best gamma 0.65",
+      "pass": true
+    },
+    {
+      "name": "planning boundary",
+      "pass": true
+    },
+    {
+      "name": "Q2 design P(16) 2.64%",
+      "pass": true
+    },
+    {
+      "name": "Q2 design P(17) 28.10%",
+      "pass": true
+    },
+    {
+      "name": "Q2 design P(18) 69.26%",
+      "pass": true
+    },
+    {
+      "name": "Q2 design dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "Q1 design P(16) 2.98%",
+      "pass": true
+    },
+    {
+      "name": "Q1 design P(17) 29.59%",
+      "pass": true
+    },
+    {
+      "name": "Q1 design P(18) 67.43%",
+      "pass": true
+    },
+    {
+      "name": "Q1 design dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "V1 design P(16) 4.41%",
+      "pass": true
+    },
+    {
+      "name": "V1 design P(17) 34.60%",
+      "pass": true
+    },
+    {
+      "name": "V1 design P(18) 60.99%",
+      "pass": true
+    },
+    {
+      "name": "V1 design dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "per-dataset FD002",
+      "pass": true
+    },
+    {
+      "name": "per-dataset FD004",
+      "pass": true
+    },
+    {
+      "name": "seed Q2 70.05%",
+      "pass": true
+    },
+    {
+      "name": "seed Q1/V1",
+      "pass": true
+    },
+    {
+      "name": "seed dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "emulation all match",
+      "pass": true
+    },
+    {
+      "name": "rejection regions equal",
+      "pass": true
+    },
+    {
+      "name": "size Q2",
+      "pass": true
+    },
+    {
+      "name": "S1 design",
+      "pass": true
+    },
+    {
+      "name": "prereg10 hash",
+      "pass": true
+    },
+    {
+      "name": "locked sha",
+      "pass": true
+    },
+    {
+      "name": "reconstruction mismatch stated",
+      "pass": true
+    },
+    {
+      "name": "B/L hypothesis stated",
+      "pass": true
+    },
+    {
+      "name": "design success separated stated",
+      "pass": true
+    },
+    {
+      "name": "references unchanged vs round9",
+      "pass": true
+    },
+    {
+      "name": "figure exists",
+      "pass": true
+    }
+  ]
+}

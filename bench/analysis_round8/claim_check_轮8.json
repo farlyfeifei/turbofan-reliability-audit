@@ -1,0 +1,330 @@
+{
+  "n_checks": 81,
+  "n_pass": 81,
+  "checks": [
+    {
+      "name": "shared 17/0/1/0",
+      "pass": true
+    },
+    {
+      "name": "V1 17/0/1/0",
+      "pass": true
+    },
+    {
+      "name": "S1 18/0/0/0/10",
+      "pass": true
+    },
+    {
+      "name": "P1 17/0/1/0/10",
+      "pass": true
+    },
+    {
+      "name": "C2 16/0/2/0/10",
+      "pass": true
+    },
+    {
+      "name": "S3 18/0/0/0/10",
+      "pass": true
+    },
+    {
+      "name": "r8_p1_planned_repair_confirm_excl vs shared_hard_priority = 持平",
+      "pass": true
+    },
+    {
+      "name": "r8_p1_planned_repair_confirm_excl vs r5_v1_anchor_srs_split = 持平",
+      "pass": true
+    },
+    {
+      "name": "r8_p1_planned_repair_confirm_excl vs r7_s1_anchor_stratified = 需人工看",
+      "pass": true
+    },
+    {
+      "name": "r8_s3_exclusive_only_srs vs shared_hard_priority = 更好",
+      "pass": true
+    },
+    {
+      "name": "r8_s3_exclusive_only_srs vs r5_v1_anchor_srs_split = 更好",
+      "pass": true
+    },
+    {
+      "name": "r8_s3_exclusive_only_srs vs r7_s1_anchor_stratified = 持平",
+      "pass": true
+    },
+    {
+      "name": "r8_c2_pooled_split_check_ppi vs shared_hard_priority = 需人工看",
+      "pass": true
+    },
+    {
+      "name": "r8_c2_pooled_split_check_ppi vs r5_v1_anchor_srs_split = 需人工看",
+      "pass": true
+    },
+    {
+      "name": "r8_c2_pooled_split_check_ppi vs r7_s1_anchor_stratified = 需人工看",
+      "pass": true
+    },
+    {
+      "name": "P1 trace",
+      "pass": true
+    },
+    {
+      "name": "P1 repair not triggered",
+      "pass": true
+    },
+    {
+      "name": "P1 FD004 conservative 超限",
+      "pass": true
+    },
+    {
+      "name": "P1 FD002 sample/p",
+      "pass": true
+    },
+    {
+      "name": "P1 FD002 证据不足",
+      "pass": true
+    },
+    {
+      "name": "P1 FD002 drop_s20 未超限",
+      "pass": true
+    },
+    {
+      "name": "P1 FD004 drop_s20 未超限",
+      "pass": true
+    },
+    {
+      "name": "S3 FD002 sample",
+      "pass": true
+    },
+    {
+      "name": "S3 FD002 p 0.00275",
+      "pass": true
+    },
+    {
+      "name": "S3 FD002 超限",
+      "pass": true
+    },
+    {
+      "name": "S3 FD004 sample",
+      "pass": true
+    },
+    {
+      "name": "S3 FD004 p 0.03297",
+      "pass": true
+    },
+    {
+      "name": "S3 FD004 超限",
+      "pass": true
+    },
+    {
+      "name": "C2 check sets",
+      "pass": true
+    },
+    {
+      "name": "C2 pooled check",
+      "pass": true
+    },
+    {
+      "name": "C2 FD002 ppi set",
+      "pass": true
+    },
+    {
+      "name": "C2 FD002 lower 3.00",
+      "pass": true
+    },
+    {
+      "name": "C2 FD002 drop_s11 证据不足",
+      "pass": true
+    },
+    {
+      "name": "C2 FD002 drop_s20 未超限",
+      "pass": true
+    },
+    {
+      "name": "C2 FD004 ppi set",
+      "pass": true
+    },
+    {
+      "name": "C2 FD004 lower 3.24",
+      "pass": true
+    },
+    {
+      "name": "C2 FD004 drop_s11 证据不足",
+      "pass": true
+    },
+    {
+      "name": "C2 FD004 drop_s20 未超限",
+      "pass": true
+    },
+    {
+      "name": "C3 not implemented",
+      "pass": true
+    },
+    {
+      "name": "planning V1-like 0.2414",
+      "pass": true
+    },
+    {
+      "name": "planning best is P1",
+      "pass": true
+    },
+    {
+      "name": "planning tie m2=2",
+      "pass": true
+    },
+    {
+      "name": "planning excl no confirm 0.1482",
+      "pass": true
+    },
+    {
+      "name": "planning combos 16640 / 8320",
+      "pass": true
+    },
+    {
+      "name": "P1 design counts 286/560",
+      "pass": true
+    },
+    {
+      "name": "P1 design P(18) 51.07%",
+      "pass": true
+    },
+    {
+      "name": "P1 design P(17) 48.93%",
+      "pass": true
+    },
+    {
+      "name": "S3 design P(18) 33.24%",
+      "pass": true
+    },
+    {
+      "name": "S3 design P(17) 57.42%",
+      "pass": true
+    },
+    {
+      "name": "S3 design P(16) 9.34%",
+      "pass": true
+    },
+    {
+      "name": "S3 design 825825/2484300",
+      "pass": true
+    },
+    {
+      "name": "S3 per-scenario",
+      "pass": true
+    },
+    {
+      "name": "design dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "seed P1 51.30%",
+      "pass": true
+    },
+    {
+      "name": "seed S3 32.35%",
+      "pass": true
+    },
+    {
+      "name": "seed C2 11.30%",
+      "pass": true
+    },
+    {
+      "name": "seed dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "size P1 FD002 0.0179",
+      "pass": true
+    },
+    {
+      "name": "size S3",
+      "pass": true
+    },
+    {
+      "name": "V1 design P(18) 60.99%",
+      "pass": true
+    },
+    {
+      "name": "V1 design P(17) 34.60%",
+      "pass": true
+    },
+    {
+      "name": "V1 design P(16) 4.41%",
+      "pass": true
+    },
+    {
+      "name": "S1 design P(18) 57.78%",
+      "pass": true
+    },
+    {
+      "name": "S1 design P(17) 36.96%",
+      "pass": true
+    },
+    {
+      "name": "S1 design P(16) 5.26%",
+      "pass": true
+    },
+    {
+      "name": "C2 synth W1_uninformative_boundary FD002",
+      "pass": true
+    },
+    {
+      "name": "C2 synth W1_uninformative_boundary FD004",
+      "pass": true
+    },
+    {
+      "name": "C2 synth W2_anti_informative FD002",
+      "pass": true
+    },
+    {
+      "name": "C2 synth W2_anti_informative FD004",
+      "pass": true
+    },
+    {
+      "name": "C2 synth pooled inconsistent",
+      "pass": true
+    },
+    {
+      "name": "C2 W2 FD002 true over declared 2.27%",
+      "pass": true
+    },
+    {
+      "name": "C2 real blocked share",
+      "pass": true
+    },
+    {
+      "name": "C2 real drop_s20 undecided",
+      "pass": true
+    },
+    {
+      "name": "prereg8 hash",
+      "pass": true
+    },
+    {
+      "name": "prereg8 supplement hash",
+      "pass": true
+    },
+    {
+      "name": "locked sha",
+      "pass": true
+    },
+    {
+      "name": "reconstruction mismatch stated",
+      "pass": true
+    },
+    {
+      "name": "B/L hypothesis stated",
+      "pass": true
+    },
+    {
+      "name": "design success separated stated",
+      "pass": true
+    },
+    {
+      "name": "references unchanged vs round7",
+      "pass": true
+    },
+    {
+      "name": "figure exists",
+      "pass": true
+    }
+  ]
+}

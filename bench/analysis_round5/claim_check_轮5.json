@@ -1,0 +1,167 @@
+{
+  "n_checks": 40,
+  "n_pass": 40,
+  "ref_entries_heuristic": 35,
+  "checks": [
+    {
+      "name": "shared 17/0/1/0",
+      "pass": true
+    },
+    {
+      "name": "d9 18/0/0/0",
+      "pass": true
+    },
+    {
+      "name": "baseline 16/0/2",
+      "pass": true
+    },
+    {
+      "name": "V1 17/0/1/0",
+      "pass": true
+    },
+    {
+      "name": "V2 17/0/1/0",
+      "pass": true
+    },
+    {
+      "name": "V3 16/0/2/0",
+      "pass": true
+    },
+    {
+      "name": "r5_v1_anchor_srs_split vs shared 持平",
+      "pass": true
+    },
+    {
+      "name": "r5_v1_anchor_srs_split vs d9 需人工看",
+      "pass": true
+    },
+    {
+      "name": "r5_v2_conservative_then_srs vs shared 持平",
+      "pass": true
+    },
+    {
+      "name": "r5_v2_conservative_then_srs vs d9 需人工看",
+      "pass": true
+    },
+    {
+      "name": "r5_v3_anytime_srs vs shared 需人工看",
+      "pass": true
+    },
+    {
+      "name": "r5_v3_anytime_srs vs d9 需人工看",
+      "pass": true
+    },
+    {
+      "name": "r5_v1_anchor_srs_split FD002 p 0.0320",
+      "pass": true
+    },
+    {
+      "name": "r5_v1_anchor_srs_split FD002 lb 6",
+      "pass": true
+    },
+    {
+      "name": "r5_v1_anchor_srs_split FD004 p 0.1783",
+      "pass": true
+    },
+    {
+      "name": "r5_v1_anchor_srs_split FD004 lb 3",
+      "pass": true
+    },
+    {
+      "name": "r5_v2_conservative_then_srs FD002 p 0.1404",
+      "pass": true
+    },
+    {
+      "name": "r5_v2_conservative_then_srs FD002 lb 4",
+      "pass": true
+    },
+    {
+      "name": "V2 FD004 confirmed 5",
+      "pass": true
+    },
+    {
+      "name": "seed dist V1 16: 105（5.25%）",
+      "pass": true
+    },
+    {
+      "name": "seed dist V1 17: 662（33.10%）",
+      "pass": true
+    },
+    {
+      "name": "seed dist V1 18: 1233（61.65%）",
+      "pass": true
+    },
+    {
+      "name": "seed dist V2 16: 0（0.00%）",
+      "pass": true
+    },
+    {
+      "name": "seed dist V2 17: 1002（50.10%）",
+      "pass": true
+    },
+    {
+      "name": "seed dist V2 18: 998（49.90%）",
+      "pass": true
+    },
+    {
+      "name": "seed dist V3 16: 788（39.40%）",
+      "pass": true
+    },
+    {
+      "name": "seed dist V3 17: 922（46.10%）",
+      "pass": true
+    },
+    {
+      "name": "seed dist V3 18: 290（14.50%）",
+      "pass": true
+    },
+    {
+      "name": "exact V1 FD002",
+      "pass": true
+    },
+    {
+      "name": "exact V1 FD004",
+      "pass": true
+    },
+    {
+      "name": "exact V1 both",
+      "pass": true
+    },
+    {
+      "name": "exact V2",
+      "pass": true
+    },
+    {
+      "name": "locked conservative ones 11",
+      "pass": true
+    },
+    {
+      "name": "locked conservative lb 13",
+      "pass": true
+    },
+    {
+      "name": "prereg hash prefix",
+      "pass": true
+    },
+    {
+      "name": "locked sha",
+      "pass": true
+    },
+    {
+      "name": "no stale 相对 v4",
+      "pass": true
+    },
+    {
+      "name": "reconstruction mismatch stated",
+      "pass": true
+    },
+    {
+      "name": "B/L hypothesis stated",
+      "pass": true
+    },
+    {
+      "name": "refs count recorded",
+      "pass": true
+    }
+  ]
+}

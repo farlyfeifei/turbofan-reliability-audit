@@ -1,0 +1,430 @@
+{
+  "n_checks": 106,
+  "n_pass": 106,
+  "checks": [
+    {
+      "name": "Q5 18/0/0/0/10",
+      "pass": true
+    },
+    {
+      "name": "Q5 vs Q4 持平",
+      "pass": true
+    },
+    {
+      "name": "Q5 vs r11_q3_anchor_pps_by_dataset_gamma 持平",
+      "pass": true
+    },
+    {
+      "name": "Q5 vs r9_q1_anchor_pps_gamma05 持平",
+      "pass": true
+    },
+    {
+      "name": "Q5 vs r7_s1_anchor_stratified 持平",
+      "pass": true
+    },
+    {
+      "name": "Q5 vs r5_v1_anchor_srs_split 更好",
+      "pass": true
+    },
+    {
+      "name": "Q5 vs shared_hard_priority 更好",
+      "pass": true
+    },
+    {
+      "name": "Q5 allocation (4,4)",
+      "pass": true
+    },
+    {
+      "name": "Q5 reveal log",
+      "pass": true
+    },
+    {
+      "name": "Q5 FD002 sample/f/c/gamma",
+      "pass": true
+    },
+    {
+      "name": "Q5 FD002 p 0.0020",
+      "pass": true
+    },
+    {
+      "name": "Q5 FD002 drop_s20 未超限",
+      "pass": true
+    },
+    {
+      "name": "Q5 FD004 sample/f/c/gamma",
+      "pass": true
+    },
+    {
+      "name": "Q5 FD004 p 0.0496",
+      "pass": true
+    },
+    {
+      "name": "Q5 FD004 drop_s20 未超限",
+      "pass": true
+    },
+    {
+      "name": "Q5 text",
+      "pass": true
+    },
+    {
+      "name": "rerun identical /tmp/r13_rerun/q5.json",
+      "pass": true
+    },
+    {
+      "name": "rerun identical /tmp/r13v_check/q5.json",
+      "pass": true
+    },
+    {
+      "name": "selection (4,4)",
+      "pass": true
+    },
+    {
+      "name": "selection other splits",
+      "pass": true
+    },
+    {
+      "name": "Q5 selected",
+      "pass": true
+    },
+    {
+      "name": "(6,2) joint 0.5464",
+      "pass": true
+    },
+    {
+      "name": "overlap blocks identical",
+      "pass": true
+    },
+    {
+      "name": "Q5 design P(16) 1.45%",
+      "pass": true
+    },
+    {
+      "name": "Q5 design P(17) 21.38%",
+      "pass": true
+    },
+    {
+      "name": "Q5 design P(18) 77.17%",
+      "pass": true
+    },
+    {
+      "name": "Q5 design dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "Q4 design P(16) 1.47%",
+      "pass": true
+    },
+    {
+      "name": "Q4 design P(17) 21.30%",
+      "pass": true
+    },
+    {
+      "name": "Q4 design P(18) 77.23%",
+      "pass": true
+    },
+    {
+      "name": "Q4 design dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "Q3 design P(16) 1.97%",
+      "pass": true
+    },
+    {
+      "name": "Q3 design P(17) 24.25%",
+      "pass": true
+    },
+    {
+      "name": "Q3 design P(18) 73.77%",
+      "pass": true
+    },
+    {
+      "name": "Q3 design dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "Q2 design P(16) 2.64%",
+      "pass": true
+    },
+    {
+      "name": "Q2 design P(17) 28.10%",
+      "pass": true
+    },
+    {
+      "name": "Q2 design P(18) 69.26%",
+      "pass": true
+    },
+    {
+      "name": "Q2 design dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "Q1 design P(16) 2.98%",
+      "pass": true
+    },
+    {
+      "name": "Q1 design P(17) 29.59%",
+      "pass": true
+    },
+    {
+      "name": "Q1 design P(18) 67.43%",
+      "pass": true
+    },
+    {
+      "name": "Q1 design dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "V1 design P(16) 4.41%",
+      "pass": true
+    },
+    {
+      "name": "V1 design P(17) 34.60%",
+      "pass": true
+    },
+    {
+      "name": "V1 design P(18) 60.99%",
+      "pass": true
+    },
+    {
+      "name": "V1 design dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "per-dataset FD002 Q5 86.24%",
+      "pass": true
+    },
+    {
+      "name": "per-dataset FD002 Q4 87.71%",
+      "pass": true
+    },
+    {
+      "name": "per-dataset FD004 Q5 89.49%",
+      "pass": true
+    },
+    {
+      "name": "per-dataset FD004 Q4 88.04%",
+      "pass": true
+    },
+    {
+      "name": "seed Q5 79.25%",
+      "pass": true
+    },
+    {
+      "name": "seed Q4 78.00%",
+      "pass": true
+    },
+    {
+      "name": "seed others",
+      "pass": true
+    },
+    {
+      "name": "seed dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "emulation all match",
+      "pass": true
+    },
+    {
+      "name": "rejection regions Q5",
+      "pass": true
+    },
+    {
+      "name": "size Q5",
+      "pass": true
+    },
+    {
+      "name": "uncertainty status stated",
+      "pass": true
+    },
+    {
+      "name": "14A a1 locked",
+      "pass": true
+    },
+    {
+      "name": "14A a1 P18 76.90%",
+      "pass": true
+    },
+    {
+      "name": "14A a1 typeI <= 0.05",
+      "pass": true
+    },
+    {
+      "name": "14A a1 rerun identical",
+      "pass": true
+    },
+    {
+      "name": "14A a2 locked",
+      "pass": true
+    },
+    {
+      "name": "14A a2 P18 44.47%",
+      "pass": true
+    },
+    {
+      "name": "14A a2 typeI <= 0.05",
+      "pass": true
+    },
+    {
+      "name": "14A a2 rerun identical",
+      "pass": true
+    },
+    {
+      "name": "14A a3 locked",
+      "pass": true
+    },
+    {
+      "name": "14A a3 P18 72.56%",
+      "pass": true
+    },
+    {
+      "name": "14A a3 typeI <= 0.05",
+      "pass": true
+    },
+    {
+      "name": "14A a3 rerun identical",
+      "pass": true
+    },
+    {
+      "name": "14A a1 typeI text",
+      "pass": true
+    },
+    {
+      "name": "14A a2 typeI text",
+      "pass": true
+    },
+    {
+      "name": "14A a3 typeI text",
+      "pass": true
+    },
+    {
+      "name": "14A A2 FD002 50.44%",
+      "pass": true
+    },
+    {
+      "name": "14A A2 FD002 rej [4]",
+      "pass": true
+    },
+    {
+      "name": "14A a1 distribution",
+      "pass": true
+    },
+    {
+      "name": "14A a2 distribution",
+      "pass": true
+    },
+    {
+      "name": "14A a3 distribution",
+      "pass": true
+    },
+    {
+      "name": "14A A3 FD002 f=2 p",
+      "pass": true
+    },
+    {
+      "name": "14A planning joints",
+      "pass": true
+    },
+    {
+      "name": "14A compliance",
+      "pass": true
+    },
+    {
+      "name": "14A prereg hash",
+      "pass": true
+    },
+    {
+      "name": "14C M1 locked 18/0/0/0/10",
+      "pass": true
+    },
+    {
+      "name": "14C M1 P18 76.18%",
+      "pass": true
+    },
+    {
+      "name": "14C M1 typeI",
+      "pass": true
+    },
+    {
+      "name": "14C M2 locked 18/0/0/0/10",
+      "pass": true
+    },
+    {
+      "name": "14C M2 P18 76.08%",
+      "pass": true
+    },
+    {
+      "name": "14C M2 typeI",
+      "pass": true
+    },
+    {
+      "name": "14C per-ds M1",
+      "pass": true
+    },
+    {
+      "name": "14C per-ds M2",
+      "pass": true
+    },
+    {
+      "name": "14C per-ds Q4",
+      "pass": true
+    },
+    {
+      "name": "14C M1 samples",
+      "pass": true
+    },
+    {
+      "name": "14C M2 samples",
+      "pass": true
+    },
+    {
+      "name": "14C fstar2 bounds",
+      "pass": true
+    },
+    {
+      "name": "14C prereg hash",
+      "pass": true
+    },
+    {
+      "name": "14B not reported as complete",
+      "pass": true
+    },
+    {
+      "name": "prereg13 hash",
+      "pass": true
+    },
+    {
+      "name": "rule13 hash",
+      "pass": true
+    },
+    {
+      "name": "locked sha",
+      "pass": true
+    },
+    {
+      "name": "reconstruction stated",
+      "pass": true
+    },
+    {
+      "name": "reconstruction mismatch stated",
+      "pass": true
+    },
+    {
+      "name": "B/L hypothesis stated",
+      "pass": true
+    },
+    {
+      "name": "references unchanged vs round12",
+      "pass": true
+    },
+    {
+      "name": "round12 content retained",
+      "pass": true
+    },
+    {
+      "name": "figure exists",
+      "pass": true
+    }
+  ]
+}

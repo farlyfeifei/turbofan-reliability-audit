@@ -1,0 +1,330 @@
+{
+  "n_checks": 81,
+  "n_pass": 81,
+  "checks": [
+    {
+      "name": "shared 17/0/1/0",
+      "pass": true
+    },
+    {
+      "name": "V1 17/0/1/0",
+      "pass": true
+    },
+    {
+      "name": "d9 18/0/0/0",
+      "pass": true
+    },
+    {
+      "name": "S1 18/0/0/0/10",
+      "pass": true
+    },
+    {
+      "name": "S2 18/0/0/0/10",
+      "pass": true
+    },
+    {
+      "name": "C1 15/0/3/0/10",
+      "pass": true
+    },
+    {
+      "name": "r7_s1_anchor_stratified vs shared 更好",
+      "pass": true
+    },
+    {
+      "name": "r7_s1_anchor_stratified vs V1 更好",
+      "pass": true
+    },
+    {
+      "name": "r7_s2_stratified_anchor_in_sample vs shared 更好",
+      "pass": true
+    },
+    {
+      "name": "r7_s2_stratified_anchor_in_sample vs V1 更好",
+      "pass": true
+    },
+    {
+      "name": "C1 vs shared worse (需人工看)",
+      "pass": true
+    },
+    {
+      "name": "r7_s1_anchor_stratified FD002 p 0.00179 in paper",
+      "pass": true
+    },
+    {
+      "name": "r7_s1_anchor_stratified FD002 fraction in paper",
+      "pass": true
+    },
+    {
+      "name": "r7_s1_anchor_stratified FD002 T 20",
+      "pass": true
+    },
+    {
+      "name": "r7_s1_anchor_stratified FD002 samples",
+      "pass": true
+    },
+    {
+      "name": "r7_s1_anchor_stratified FD002 decision 超限",
+      "pass": true
+    },
+    {
+      "name": "r7_s1_anchor_stratified FD004 p 0.00055 in paper",
+      "pass": true
+    },
+    {
+      "name": "r7_s1_anchor_stratified FD004 fraction in paper",
+      "pass": true
+    },
+    {
+      "name": "r7_s1_anchor_stratified FD004 T 19",
+      "pass": true
+    },
+    {
+      "name": "r7_s1_anchor_stratified FD004 samples",
+      "pass": true
+    },
+    {
+      "name": "r7_s1_anchor_stratified FD004 decision 超限",
+      "pass": true
+    },
+    {
+      "name": "r7_s2_stratified_anchor_in_sample FD002 p 0.00582 in paper",
+      "pass": true
+    },
+    {
+      "name": "r7_s2_stratified_anchor_in_sample FD002 fraction in paper",
+      "pass": true
+    },
+    {
+      "name": "r7_s2_stratified_anchor_in_sample FD002 T 16",
+      "pass": true
+    },
+    {
+      "name": "r7_s2_stratified_anchor_in_sample FD002 samples",
+      "pass": true
+    },
+    {
+      "name": "r7_s2_stratified_anchor_in_sample FD002 decision 超限",
+      "pass": true
+    },
+    {
+      "name": "r7_s2_stratified_anchor_in_sample FD004 p 0.00176 in paper",
+      "pass": true
+    },
+    {
+      "name": "r7_s2_stratified_anchor_in_sample FD004 fraction in paper",
+      "pass": true
+    },
+    {
+      "name": "r7_s2_stratified_anchor_in_sample FD004 T 15",
+      "pass": true
+    },
+    {
+      "name": "r7_s2_stratified_anchor_in_sample FD004 samples",
+      "pass": true
+    },
+    {
+      "name": "r7_s2_stratified_anchor_in_sample FD004 decision 超限",
+      "pass": true
+    },
+    {
+      "name": "S2 FD002 drop_s20 未超限",
+      "pass": true
+    },
+    {
+      "name": "S2 FD004 drop_s20 未超限",
+      "pass": true
+    },
+    {
+      "name": "C1 check sets",
+      "pass": true
+    },
+    {
+      "name": "C1 FD002 drop_s20 证据不足",
+      "pass": true
+    },
+    {
+      "name": "C1 FD002 ppi n=2 and no proposal",
+      "pass": true
+    },
+    {
+      "name": "C1 FD004 ppi n=2 and no proposal",
+      "pass": true
+    },
+    {
+      "name": "S3 not implemented",
+      "pass": true
+    },
+    {
+      "name": "strata FD002",
+      "pass": true
+    },
+    {
+      "name": "strata FD004",
+      "pass": true
+    },
+    {
+      "name": "public means",
+      "pass": true
+    },
+    {
+      "name": "design model power V1",
+      "pass": true
+    },
+    {
+      "name": "design model power S1",
+      "pass": true
+    },
+    {
+      "name": "design model power S2",
+      "pass": true
+    },
+    {
+      "name": "S1 exact FD002 1846/2240",
+      "pass": true
+    },
+    {
+      "name": "S1 exact FD004 1276/1820",
+      "pass": true
+    },
+    {
+      "name": "S1 design P(18) 57.78%",
+      "pass": true
+    },
+    {
+      "name": "S1 design P(17) 36.96%",
+      "pass": true
+    },
+    {
+      "name": "S1 design P(16) 5.26%",
+      "pass": true
+    },
+    {
+      "name": "S2 design P(18) 7.98%",
+      "pass": true
+    },
+    {
+      "name": "S2 design P(17) 46.34%",
+      "pass": true
+    },
+    {
+      "name": "S2 design P(16) 41.41%",
+      "pass": true
+    },
+    {
+      "name": "S2 design P(15) 4.25%",
+      "pass": true
+    },
+    {
+      "name": "S2 design P(14) 0.03%",
+      "pass": true
+    },
+    {
+      "name": "S2 s20 correct rates",
+      "pass": true
+    },
+    {
+      "name": "S2 s11 correct rates",
+      "pass": true
+    },
+    {
+      "name": "seed share S1 57.15%",
+      "pass": true
+    },
+    {
+      "name": "seed share S2 7.90%",
+      "pass": true
+    },
+    {
+      "name": "seed C1 max 16",
+      "pass": true
+    },
+    {
+      "name": "seed dangerous/false_over 0",
+      "pass": true
+    },
+    {
+      "name": "V1 design P(18) 60.99%",
+      "pass": true
+    },
+    {
+      "name": "V1 design P(17) 34.60%",
+      "pass": true
+    },
+    {
+      "name": "V1 design P(16) 4.41%",
+      "pass": true
+    },
+    {
+      "name": "size S1 FD002 0.0393",
+      "pass": true
+    },
+    {
+      "name": "size S1 FD004 0.0220",
+      "pass": true
+    },
+    {
+      "name": "size S2 FD002 0.0058",
+      "pass": true
+    },
+    {
+      "name": "size S2 FD004 0.0378",
+      "pass": true
+    },
+    {
+      "name": "C1 synth W1_uninformative_boundary FD002 ppi n=2 always",
+      "pass": true
+    },
+    {
+      "name": "C1 synth W1_uninformative_boundary FD004 ppi n=2 always",
+      "pass": true
+    },
+    {
+      "name": "C1 synth W2_anti_informative FD002 ppi n=2 always",
+      "pass": true
+    },
+    {
+      "name": "C1 synth W2_anti_informative FD004 ppi n=2 always",
+      "pass": true
+    },
+    {
+      "name": "C1 synth check inconsistent W2 FD002 2197",
+      "pass": true
+    },
+    {
+      "name": "C1 synth check inconsistent W1 FD002 2232",
+      "pass": true
+    },
+    {
+      "name": "C1 synth FD004 conservative over 1/3",
+      "pass": true
+    },
+    {
+      "name": "prereg7 hash",
+      "pass": true
+    },
+    {
+      "name": "locked sha",
+      "pass": true
+    },
+    {
+      "name": "reconstruction mismatch stated",
+      "pass": true
+    },
+    {
+      "name": "B/L hypothesis stated",
+      "pass": true
+    },
+    {
+      "name": "design success separated stated",
+      "pass": true
+    },
+    {
+      "name": "references unchanged vs round6",
+      "pass": true
+    },
+    {
+      "name": "figure exists",
+      "pass": true
+    }
+  ]
+}

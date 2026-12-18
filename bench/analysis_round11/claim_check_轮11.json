@@ -1,0 +1,222 @@
+{
+  "n_checks": 54,
+  "n_pass": 54,
+  "checks": [
+    {
+      "name": "Q3 18/0/0/0/10",
+      "pass": true
+    },
+    {
+      "name": "Q3 vs Q1 持平",
+      "pass": true
+    },
+    {
+      "name": "Q3 vs r10_q2_anchor_pps_gamma065 更好",
+      "pass": true
+    },
+    {
+      "name": "Q3 vs r5_v1_anchor_srs_split 更好",
+      "pass": true
+    },
+    {
+      "name": "Q3 vs r7_s1_anchor_stratified 持平",
+      "pass": true
+    },
+    {
+      "name": "Q3 vs shared_hard_priority 更好",
+      "pass": true
+    },
+    {
+      "name": "Q3 trace",
+      "pass": true
+    },
+    {
+      "name": "Q3 FD002 sample/f/gamma",
+      "pass": true
+    },
+    {
+      "name": "Q3 FD002 p 0.0488",
+      "pass": true
+    },
+    {
+      "name": "Q3 FD002 drop_s20 未超限",
+      "pass": true
+    },
+    {
+      "name": "Q3 FD004 sample/f/gamma",
+      "pass": true
+    },
+    {
+      "name": "Q3 FD004 p 0.0488",
+      "pass": true
+    },
+    {
+      "name": "Q3 FD004 drop_s20 未超限",
+      "pass": true
+    },
+    {
+      "name": "p 0.0488 in paper",
+      "pass": true
+    },
+    {
+      "name": "FD002 selected 0.65",
+      "pass": true
+    },
+    {
+      "name": "FD002 gamma 0.70",
+      "pass": true
+    },
+    {
+      "name": "FD004 selected 1.25",
+      "pass": true
+    },
+    {
+      "name": "FD004 gamma 1.30",
+      "pass": true
+    },
+    {
+      "name": "joint planning 0.6533",
+      "pass": true
+    },
+    {
+      "name": "FD004 boundary p 0.0488",
+      "pass": true
+    },
+    {
+      "name": "Q3 design P(16) 1.97%",
+      "pass": true
+    },
+    {
+      "name": "Q3 design P(17) 24.25%",
+      "pass": true
+    },
+    {
+      "name": "Q3 design P(18) 73.77%",
+      "pass": true
+    },
+    {
+      "name": "Q3 design dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "Q2 design P(16) 2.64%",
+      "pass": true
+    },
+    {
+      "name": "Q2 design P(17) 28.10%",
+      "pass": true
+    },
+    {
+      "name": "Q2 design P(18) 69.26%",
+      "pass": true
+    },
+    {
+      "name": "Q2 design dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "Q1 design P(16) 2.98%",
+      "pass": true
+    },
+    {
+      "name": "Q1 design P(17) 29.59%",
+      "pass": true
+    },
+    {
+      "name": "Q1 design P(18) 67.43%",
+      "pass": true
+    },
+    {
+      "name": "Q1 design dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "V1 design P(16) 4.41%",
+      "pass": true
+    },
+    {
+      "name": "V1 design P(17) 34.60%",
+      "pass": true
+    },
+    {
+      "name": "V1 design P(18) 60.99%",
+      "pass": true
+    },
+    {
+      "name": "V1 design dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "per-dataset FD002 Q3 87.17%",
+      "pass": true
+    },
+    {
+      "name": "per-dataset FD002 Q1 86.45%",
+      "pass": true
+    },
+    {
+      "name": "per-dataset FD004 Q3 84.63%",
+      "pass": true
+    },
+    {
+      "name": "per-dataset FD004 Q2 79.45%",
+      "pass": true
+    },
+    {
+      "name": "per-dataset FD004 Q1 78.01%",
+      "pass": true
+    },
+    {
+      "name": "seed Q3 73.25%",
+      "pass": true
+    },
+    {
+      "name": "seed others",
+      "pass": true
+    },
+    {
+      "name": "seed dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "emulation all match",
+      "pass": true
+    },
+    {
+      "name": "rejection regions equal",
+      "pass": true
+    },
+    {
+      "name": "size Q3",
+      "pass": true
+    },
+    {
+      "name": "prereg11 hash",
+      "pass": true
+    },
+    {
+      "name": "locked sha",
+      "pass": true
+    },
+    {
+      "name": "reconstruction mismatch stated",
+      "pass": true
+    },
+    {
+      "name": "B/L hypothesis stated",
+      "pass": true
+    },
+    {
+      "name": "design success separated stated",
+      "pass": true
+    },
+    {
+      "name": "references unchanged vs round10",
+      "pass": true
+    },
+    {
+      "name": "figure exists",
+      "pass": true
+    }
+  ]
+}

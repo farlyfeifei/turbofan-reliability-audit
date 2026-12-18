@@ -1,0 +1,298 @@
+{
+  "n_checks": 73,
+  "n_pass": 72,
+  "checks": [
+    {
+      "name": "Q4 18/0/0/0/10",
+      "pass": true
+    },
+    {
+      "name": "Q4 vs Q3 持平",
+      "pass": true
+    },
+    {
+      "name": "Q4 vs r10_q2_anchor_pps_gamma065 更好",
+      "pass": true
+    },
+    {
+      "name": "Q4 vs r5_v1_anchor_srs_split 更好",
+      "pass": true
+    },
+    {
+      "name": "Q4 vs r7_s1_anchor_stratified 持平",
+      "pass": true
+    },
+    {
+      "name": "Q4 vs r9_q1_anchor_pps_gamma05 持平",
+      "pass": true
+    },
+    {
+      "name": "Q4 vs shared_hard_priority 更好",
+      "pass": true
+    },
+    {
+      "name": "Q4 trace",
+      "pass": true
+    },
+    {
+      "name": "trace text in paper",
+      "pass": true
+    },
+    {
+      "name": "Q4 FD002 sample/f/gamma/c",
+      "pass": true
+    },
+    {
+      "name": "Q4 FD002 p 0.0020",
+      "pass": true
+    },
+    {
+      "name": "Q4 FD002 drop_s20 未超限",
+      "pass": true
+    },
+    {
+      "name": "Q4 FD004 sample/f/gamma/c",
+      "pass": true
+    },
+    {
+      "name": "Q4 FD004 p 0.0014",
+      "pass": true
+    },
+    {
+      "name": "Q4 FD004 drop_s20 未超限",
+      "pass": true
+    },
+    {
+      "name": "FD002 selected trunc 0.8/1.35",
+      "pass": true
+    },
+    {
+      "name": "FD004 selected trunc 0.8/2.30",
+      "pass": true
+    },
+    {
+      "name": "FD002 Q3 plan 0.8571",
+      "pass": true
+    },
+    {
+      "name": "FD002 power best",
+      "pass": true
+    },
+    {
+      "name": "FD002 rank best",
+      "pass": false
+    },
+    {
+      "name": "FD004 Q3 plan 0.7622",
+      "pass": true
+    },
+    {
+      "name": "FD004 power best",
+      "pass": true
+    },
+    {
+      "name": "FD004 rank best",
+      "pass": true
+    },
+    {
+      "name": "c=0.9 bests",
+      "pass": true
+    },
+    {
+      "name": "joint planning 0.6941",
+      "pass": true
+    },
+    {
+      "name": "next gamma shrinks region",
+      "pass": true
+    },
+    {
+      "name": "design file hashes",
+      "pass": true
+    },
+    {
+      "name": "Q4 design P(16) 1.47%",
+      "pass": true
+    },
+    {
+      "name": "Q4 design P(17) 21.30%",
+      "pass": true
+    },
+    {
+      "name": "Q4 design P(18) 77.23%",
+      "pass": true
+    },
+    {
+      "name": "Q4 design dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "Q3 design P(16) 1.97%",
+      "pass": true
+    },
+    {
+      "name": "Q3 design P(17) 24.25%",
+      "pass": true
+    },
+    {
+      "name": "Q3 design P(18) 73.77%",
+      "pass": true
+    },
+    {
+      "name": "Q3 design dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "Q2 design P(16) 2.64%",
+      "pass": true
+    },
+    {
+      "name": "Q2 design P(17) 28.10%",
+      "pass": true
+    },
+    {
+      "name": "Q2 design P(18) 69.26%",
+      "pass": true
+    },
+    {
+      "name": "Q2 design dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "Q1 design P(16) 2.98%",
+      "pass": true
+    },
+    {
+      "name": "Q1 design P(17) 29.59%",
+      "pass": true
+    },
+    {
+      "name": "Q1 design P(18) 67.43%",
+      "pass": true
+    },
+    {
+      "name": "Q1 design dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "V1 design P(16) 4.41%",
+      "pass": true
+    },
+    {
+      "name": "V1 design P(17) 34.60%",
+      "pass": true
+    },
+    {
+      "name": "V1 design P(18) 60.99%",
+      "pass": true
+    },
+    {
+      "name": "V1 design dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "per-dataset FD002 Q4 87.71%",
+      "pass": true
+    },
+    {
+      "name": "per-dataset FD002 Q3 87.17%",
+      "pass": true
+    },
+    {
+      "name": "per-dataset FD002 Q1 86.45%",
+      "pass": true
+    },
+    {
+      "name": "per-dataset FD004 Q4 88.04%",
+      "pass": true
+    },
+    {
+      "name": "per-dataset FD004 Q3 84.63%",
+      "pass": true
+    },
+    {
+      "name": "per-dataset FD004 Q1 78.01%",
+      "pass": true
+    },
+    {
+      "name": "seed Q4 78.00%",
+      "pass": true
+    },
+    {
+      "name": "seed others",
+      "pass": true
+    },
+    {
+      "name": "seed dangerous/false 0",
+      "pass": true
+    },
+    {
+      "name": "emulation all match",
+      "pass": true
+    },
+    {
+      "name": "rejection regions equal",
+      "pass": true
+    },
+    {
+      "name": "size Q4",
+      "pass": true
+    },
+    {
+      "name": "uncertainty n 2000",
+      "pass": true
+    },
+    {
+      "name": "Q4-Q3 diff",
+      "pass": true
+    },
+    {
+      "name": "Q4-Q1 diff",
+      "pass": true
+    },
+    {
+      "name": "Q3-Q1 diff",
+      "pass": true
+    },
+    {
+      "name": "sensitivity caveat stated",
+      "pass": true
+    },
+    {
+      "name": "v2 reason stated",
+      "pass": true
+    },
+    {
+      "name": "prereg12 hash",
+      "pass": true
+    },
+    {
+      "name": "locked sha",
+      "pass": true
+    },
+    {
+      "name": "reconstruction stated",
+      "pass": true
+    },
+    {
+      "name": "reconstruction mismatch stated",
+      "pass": true
+    },
+    {
+      "name": "B/L hypothesis stated",
+      "pass": true
+    },
+    {
+      "name": "design success separated stated",
+      "pass": true
+    },
+    {
+      "name": "references unchanged vs round11",
+      "pass": true
+    },
+    {
+      "name": "figure exists",
+      "pass": true
+    }
+  ]
+}

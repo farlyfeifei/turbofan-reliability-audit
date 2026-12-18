@@ -1,0 +1,306 @@
+{
+  "n_checks": 75,
+  "n_pass": 75,
+  "checks": [
+    {
+      "name": "shared 17/0/1/0",
+      "pass": true
+    },
+    {
+      "name": "d9 18/0/0/0",
+      "pass": true
+    },
+    {
+      "name": "V1 17/0/1/0",
+      "pass": true
+    },
+    {
+      "name": "r6_g1_d9_scene_consistency 18/0/0/0/10",
+      "pass": true
+    },
+    {
+      "name": "r6_g1_d9_scene_consistency vs shared 更好",
+      "pass": true
+    },
+    {
+      "name": "r6_g1_d9_scene_consistency vs d9 持平",
+      "pass": true
+    },
+    {
+      "name": "r6_g1_d9_scene_consistency vs V1 更好",
+      "pass": true
+    },
+    {
+      "name": "r6_g2_d9_global_consistency 18/0/0/0/10",
+      "pass": true
+    },
+    {
+      "name": "r6_g2_d9_global_consistency vs shared 更好",
+      "pass": true
+    },
+    {
+      "name": "r6_g2_d9_global_consistency vs d9 持平",
+      "pass": true
+    },
+    {
+      "name": "r6_g2_d9_global_consistency vs V1 更好",
+      "pass": true
+    },
+    {
+      "name": "r6_g3_r5v1_then_gated_ppi 18/0/0/0/10",
+      "pass": true
+    },
+    {
+      "name": "r6_g3_r5v1_then_gated_ppi vs shared 更好",
+      "pass": true
+    },
+    {
+      "name": "r6_g3_r5v1_then_gated_ppi vs d9 持平",
+      "pass": true
+    },
+    {
+      "name": "r6_g3_r5v1_then_gated_ppi vs V1 更好",
+      "pass": true
+    },
+    {
+      "name": "r6_g1_d9_scene_consistency FD002 p_low 0.5748 in paper",
+      "pass": true
+    },
+    {
+      "name": "r6_g1_d9_scene_consistency FD002 sum 3.307 in paper",
+      "pass": true
+    },
+    {
+      "name": "r6_g1_d9_scene_consistency FD002 T 3",
+      "pass": true
+    },
+    {
+      "name": "r6_g1_d9_scene_consistency FD004 p_low 0.5613 in paper",
+      "pass": true
+    },
+    {
+      "name": "r6_g1_d9_scene_consistency FD004 sum 3.283 in paper",
+      "pass": true
+    },
+    {
+      "name": "r6_g1_d9_scene_consistency FD004 T 3",
+      "pass": true
+    },
+    {
+      "name": "r6_g2_d9_global_consistency FD002 p_low 0.4626 in paper",
+      "pass": true
+    },
+    {
+      "name": "r6_g2_d9_global_consistency FD002 sum 6.590 in paper",
+      "pass": true
+    },
+    {
+      "name": "r6_g2_d9_global_consistency FD002 T 6",
+      "pass": true
+    },
+    {
+      "name": "r6_g3_r5v1_then_gated_ppi FD004 p_low 0.3874 in paper",
+      "pass": true
+    },
+    {
+      "name": "r6_g3_r5v1_then_gated_ppi FD004 sum 2.800 in paper",
+      "pass": true
+    },
+    {
+      "name": "r6_g3_r5v1_then_gated_ppi FD004 T 2",
+      "pass": true
+    },
+    {
+      "name": "G3 FD004 PPI lb 5.15",
+      "pass": true
+    },
+    {
+      "name": "G3 r5 p",
+      "pass": true
+    },
+    {
+      "name": "oracle FD002/drop_s11 0.5794",
+      "pass": true
+    },
+    {
+      "name": "oracle FD004/drop_s11 0.6246",
+      "pass": true
+    },
+    {
+      "name": "oracle K",
+      "pass": true
+    },
+    {
+      "name": "W1_uninformative_boundary FD002 d9 rate 5.45% in paper",
+      "pass": true
+    },
+    {
+      "name": "W1_uninformative_boundary FD002 g1 rate 5.45% in paper",
+      "pass": true
+    },
+    {
+      "name": "W1_uninformative_boundary FD002 g2 rate 2.64% in paper",
+      "pass": true
+    },
+    {
+      "name": "W1_uninformative_boundary FD002 g1 block 0.00% in paper",
+      "pass": true
+    },
+    {
+      "name": "W1_uninformative_boundary FD002 g2 block 51.52% in paper",
+      "pass": true
+    },
+    {
+      "name": "W1_uninformative_boundary FD002 true_not_over",
+      "pass": true
+    },
+    {
+      "name": "W1_uninformative_boundary FD004 d9 rate 1.41% in paper",
+      "pass": true
+    },
+    {
+      "name": "W1_uninformative_boundary FD004 g1 rate 1.41% in paper",
+      "pass": true
+    },
+    {
+      "name": "W1_uninformative_boundary FD004 g2 rate 1.16% in paper",
+      "pass": true
+    },
+    {
+      "name": "W1_uninformative_boundary FD004 g1 block 0.00% in paper",
+      "pass": true
+    },
+    {
+      "name": "W1_uninformative_boundary FD004 g2 block 17.14% in paper",
+      "pass": true
+    },
+    {
+      "name": "W1_uninformative_boundary FD004 true_not_over",
+      "pass": true
+    },
+    {
+      "name": "W2_anti_informative FD002 d9 rate 12.63% in paper",
+      "pass": true
+    },
+    {
+      "name": "W2_anti_informative FD002 g1 rate 12.63% in paper",
+      "pass": true
+    },
+    {
+      "name": "W2_anti_informative FD002 g2 rate 10.91% in paper",
+      "pass": true
+    },
+    {
+      "name": "W2_anti_informative FD002 g1 block 0.00% in paper",
+      "pass": true
+    },
+    {
+      "name": "W2_anti_informative FD002 g2 block 13.61% in paper",
+      "pass": true
+    },
+    {
+      "name": "W2_anti_informative FD002 true_not_over",
+      "pass": true
+    },
+    {
+      "name": "W2_anti_informative FD004 d9 rate 1.60% in paper",
+      "pass": true
+    },
+    {
+      "name": "W2_anti_informative FD004 g1 rate 1.60% in paper",
+      "pass": true
+    },
+    {
+      "name": "W2_anti_informative FD004 g2 rate 1.56% in paper",
+      "pass": true
+    },
+    {
+      "name": "W2_anti_informative FD004 g1 block 0.00% in paper",
+      "pass": true
+    },
+    {
+      "name": "W2_anti_informative FD004 g2 block 2.50% in paper",
+      "pass": true
+    },
+    {
+      "name": "W2_anti_informative FD004 true_not_over",
+      "pass": true
+    },
+    {
+      "name": "G2 W2 FD002 ratio 0.86",
+      "pass": true
+    },
+    {
+      "name": "G2 W2 FD002 blocks true over 9.40%",
+      "pass": true
+    },
+    {
+      "name": "G2 W1 FD002 blocks true over 29.84%",
+      "pass": true
+    },
+    {
+      "name": "criterion not met",
+      "pass": true
+    },
+    {
+      "name": "mechanism min p_low FD002 0.1831",
+      "pass": true
+    },
+    {
+      "name": "mechanism min p_low FD004 0.5613",
+      "pass": true
+    },
+    {
+      "name": "W2 FD002 scene inconsistent 1990/4000",
+      "pass": true
+    },
+    {
+      "name": "power row FD002/drop_s11/n=3: | 1330 | 0.45% | 1.40% | 56.42% | 54.62% |",
+      "pass": true
+    },
+    {
+      "name": "power row FD002/drop_s11/n=5: | 20349 | 0.72% | 1.81% | 77.82% | 75.13% |",
+      "pass": true
+    },
+    {
+      "name": "power row FD002/drop_s11/n=6: | 54264 | 0.65% | 1.93% | 84.41% | 82.19% |",
+      "pass": true
+    },
+    {
+      "name": "power row FD004/drop_s11/n=3: | 1140 | 0.00% | 1.29% | 45.52% | 47.22% |",
+      "pass": true
+    },
+    {
+      "name": "power row FD004/drop_s11/n=5: | 15504 | 0.25% | 1.82% | 68.26% | 67.45% |",
+      "pass": true
+    },
+    {
+      "name": "power row FD004/drop_s11/n=6: | 38760 | 0.22% | 1.98% | 76.33% | 74.53% |",
+      "pass": true
+    },
+    {
+      "name": "prereg6 hash prefix",
+      "pass": true
+    },
+    {
+      "name": "locked sha",
+      "pass": true
+    },
+    {
+      "name": "reconstruction mismatch stated",
+      "pass": true
+    },
+    {
+      "name": "B/L hypothesis stated",
+      "pass": true
+    },
+    {
+      "name": "model-assisted positioning stated",
+      "pass": true
+    },
+    {
+      "name": "references unchanged vs round5",
+      "pass": true
+    }
+  ]
+}

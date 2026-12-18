@@ -1,0 +1,431 @@
+{
+ "n_checks": 85,
+ "n_fail": 0,
+ "checks": [
+  {
+   "name": "shared 17/0/1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "d9 more labels 18/0/0",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "r4_d9_order_unit_desc correct=18",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "r4_d9_order_unit_desc compare vs d9",
+   "pass": true,
+   "detail": "持平"
+  },
+  {
+   "name": "r4_d9_order_unit_desc compare vs shared",
+   "pass": true,
+   "detail": "更好"
+  },
+  {
+   "name": "r4_d9_order_prob_desc correct=18",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "r4_d9_order_prob_desc compare vs d9",
+   "pass": true,
+   "detail": "持平"
+  },
+  {
+   "name": "r4_d9_order_prob_desc compare vs shared",
+   "pass": true,
+   "detail": "更好"
+  },
+  {
+   "name": "r4_d9_order_prob_asc correct=18",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "r4_d9_order_prob_asc compare vs d9",
+   "pass": true,
+   "detail": "持平"
+  },
+  {
+   "name": "r4_d9_order_prob_asc compare vs shared",
+   "pass": true,
+   "detail": "更好"
+  },
+  {
+   "name": "r4_d9_order_spread correct=17",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "r4_d9_order_spread compare vs d9",
+   "pass": true,
+   "detail": "需人工看"
+  },
+  {
+   "name": "r4_d9_order_spread compare vs shared",
+   "pass": true,
+   "detail": "持平"
+  },
+  {
+   "name": "r4_d9_order_unit_hash correct=18",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "r4_d9_order_unit_hash compare vs d9",
+   "pass": true,
+   "detail": "持平"
+  },
+  {
+   "name": "r4_d9_order_unit_hash compare vs shared",
+   "pass": true,
+   "detail": "更好"
+  },
+  {
+   "name": "lower r3_d9_ppi_more_labels FD002/drop_s11 8.02 in paper",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "lower r3_d9_ppi_more_labels FD004/drop_s11 6.13 in paper",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "lower r4_d9_order_unit_desc FD002/drop_s11 12.72 in paper",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "lower r4_d9_order_unit_desc FD004/drop_s11 10.21 in paper",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "lower r4_d9_order_prob_desc FD002/drop_s11 12.65 in paper",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "lower r4_d9_order_prob_desc FD004/drop_s11 9.52 in paper",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "lower r4_d9_order_prob_asc FD002/drop_s11 13.36 in paper",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "lower r4_d9_order_prob_asc FD004/drop_s11 5.77 in paper",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "lower r4_d9_order_spread FD002/drop_s11 4.18 in paper",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "lower r4_d9_order_spread FD004/drop_s11 7.84 in paper",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "lower r4_d9_order_unit_hash FD002/drop_s11 13.55 in paper",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "lower r4_d9_order_unit_hash FD004/drop_s11 6.75 in paper",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "coverage FD002/drop_s11 n=3 undercoverage_rate_lower_gt_trueK 33.61%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "coverage FD002/drop_s11 n=3 t_interval_undercoverage_rate 14.44%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "coverage FD002/drop_s11 n=4 undercoverage_rate_lower_gt_trueK 27.80%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "coverage FD002/drop_s11 n=4 t_interval_undercoverage_rate 16.01%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "coverage FD002/drop_s11 n=5 undercoverage_rate_lower_gt_trueK 21.33%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "coverage FD002/drop_s11 n=5 t_interval_undercoverage_rate 16.33%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "coverage FD002/drop_s11 n=6 undercoverage_rate_lower_gt_trueK 15.26%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "coverage FD002/drop_s11 n=6 t_interval_undercoverage_rate 14.27%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "coverage FD002/drop_s11 n=8 undercoverage_rate_lower_gt_trueK 10.76%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "coverage FD002/drop_s11 n=8 t_interval_undercoverage_rate 8.40%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "coverage FD004/drop_s11 n=3 undercoverage_rate_lower_gt_trueK 26.14%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "coverage FD004/drop_s11 n=3 t_interval_undercoverage_rate 9.56%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "coverage FD004/drop_s11 n=4 undercoverage_rate_lower_gt_trueK 19.81%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "coverage FD004/drop_s11 n=4 t_interval_undercoverage_rate 14.24%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "coverage FD004/drop_s11 n=5 undercoverage_rate_lower_gt_trueK 13.01%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "coverage FD004/drop_s11 n=5 t_interval_undercoverage_rate 12.19%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "coverage FD004/drop_s11 n=6 undercoverage_rate_lower_gt_trueK 8.98%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "coverage FD004/drop_s11 n=6 t_interval_undercoverage_rate 7.88%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "coverage FD004/drop_s11 n=8 undercoverage_rate_lower_gt_trueK 9.24%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "coverage FD004/drop_s11 n=8 t_interval_undercoverage_rate 6.36%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "random orders 1514",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "random orders 448",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "random orders 38",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "random orders conservative all 16",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "predictor-only 18",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "sum prob FD002 16.127",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "sum prob FD004 13.872",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "only two scenarios sum>cap",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "true K FD002/drop_s11",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "true K FD004/drop_s11",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "distfree FD004 n=5 12.91%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "distfree FD002 n=6 14.76%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "distfree FD002 n=5 none",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "F1 FD002 3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "F1 FD004 0",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "miscal W1_uninformative_boundary FD002 5.45%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "miscal counts W1_uninformative_boundary FD002",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "miscal W1_uninformative_boundary FD004 1.41%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "miscal counts W1_uninformative_boundary FD004",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "miscal W2_anti_informative FD002 12.63%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "miscal counts W2_anti_informative FD002",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "miscal W2_anti_informative FD004 1.60%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "miscal counts W2_anti_informative FD004",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "mech FD002/drop_s11 population_residual_sd 0.381",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "mech FD002/drop_s11 n_subsets_lower_gt_trueK 4341",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "mech FD002/drop_s11 median_sample_residual_sd_when_lower_gt_trueK 0.221",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "mech FD002/drop_s11 median_sample_residual_sd_when_covered 0.415",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "mech FD004/drop_s11 population_residual_sd 0.387",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "mech FD004/drop_s11 n_subsets_lower_gt_trueK 2017",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "mech FD004/drop_s11 median_sample_residual_sd_when_lower_gt_trueK 0.188",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "mech FD004/drop_s11 median_sample_residual_sd_when_covered 0.411",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "reliability sums",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "reconstruction statement",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "hypothesis statement",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "no deleted refs 79/80 entries",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "refs count 35",
+   "pass": true,
+   "detail": "35"
+  }
+ ]
+}
